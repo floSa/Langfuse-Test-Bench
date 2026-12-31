@@ -9,9 +9,23 @@ A="${1:?usage : service/restaurer.sh donnees/sauvegardes/${SOLUTION}-….tar.gz}
 [[ "$A" == donnees/sauvegardes/* && -f "$A" ]] || { echo "archive introuvable dans donnees/sauvegardes/ : $A" >&2; exit 1; }
 contenu="$(tar -tzf "$A")" || { echo "archive illisible : $A" >&2; exit 1; }
 for v in env $VOLUMES; do grep -qE "^$v(/|$)" <<<"$contenu" || { echo "il manque « $v » dans $A : rien n'a été modifié" >&2; exit 1; }; done
-echo "sauvegarde des données actuelles…"
-service/arreter.sh >/dev/null
-service/sauvegarder.sh
+# machine neuve ou données perdues : rien à sauvegarder d'abord, les volumes manquants sont créés
+complet=1; [ -f "donnees/$SOLUTION/.env" ] || complet=0
+for v in $VOLUMES; do docker volume inspect "${PROJET}_$v" >/dev/null 2>&1 || complet=0; done
+SECOURS=""
+if [ $complet = 1 ]; then
+  echo "sauvegarde des données actuelles…"
+  SECOURS="$(service/sauvegarder.sh | cut -d' ' -f1)"
+  echo "$SECOURS"
+else
+  echo "pas d'installation complète à sauvegarder : restauration directe"
+fi
+trap '[ $? = 0 ] || echo "ÉCHEC de la restauration.${SECOURS:+ Données d’avant : service/restaurer.sh $SECOURS}" >&2' EXIT
+mkdir -p "donnees/$SOLUTION"
+[ -f "donnees/$SOLUTION/.env" ] || (umask 077; tar -xzOf "$A" env > "donnees/$SOLUTION/.env")
+# créer conteneurs et volumes sans démarrer, puis retirer les conteneurs : les volumes restent
+docker network inspect "$RESEAU" >/dev/null 2>&1 || docker network create "$RESEAU" >/dev/null
+service/compose.sh create --quiet-pull >/dev/null 2>&1
 service/compose.sh down >/dev/null 2>&1
 montages=(); for v in $VOLUMES; do montages+=(-v "${PROJET}_$v:/s/$v"); done
 docker run --rm --user 0:0 --entrypoint sh "${montages[@]}" -v "$PWD/donnees:/d" "$IMAGE_OUTIL" -c "

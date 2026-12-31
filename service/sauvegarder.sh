@@ -10,10 +10,11 @@ umask 077
 mkdir -p donnees/sauvegardes
 A="${SOLUTION}-$(date +%Y%m%d-%H%M%S).tar.gz"
 etait_en_marche=$(docker ps -q --filter "name=^${PREFIXE}-${SOLUTION}-web$")
+trap 'rm -f "donnees/sauvegardes/$A.partiel"; [ -z "$etait_en_marche" ] || service/demarrer.sh >/dev/null' EXIT
 service/arreter.sh >/dev/null
-trap '[ -z "$etait_en_marche" ] || service/demarrer.sh >/dev/null' EXIT
 montages=(); for v in $VOLUMES; do docker volume inspect "${PROJET}_$v" >/dev/null; montages+=(-v "${PROJET}_$v:/s/$v:ro"); done
 docker run --rm --user 0:0 --entrypoint sh "${montages[@]}" -v "$PWD/donnees/$SOLUTION/.env:/s/env:ro" -v "$PWD/donnees/sauvegardes:/d" \
-  "$IMAGE_OUTIL" -c "tar -czf /d/$A -C /s env $VOLUMES && chown $(id -u):$(id -g) /d/$A && chmod 600 /d/$A"
-gzip -t "donnees/sauvegardes/$A"
+  "$IMAGE_OUTIL" -c "tar -czf /d/$A.partiel -C /s env $VOLUMES && chown $(id -u):$(id -g) /d/$A.partiel && chmod 600 /d/$A.partiel"
+gzip -t "donnees/sauvegardes/$A.partiel"
+mv "donnees/sauvegardes/$A.partiel" "donnees/sauvegardes/$A"
 echo "donnees/sauvegardes/$A ($(du -h "donnees/sauvegardes/$A" | cut -f1))"

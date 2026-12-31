@@ -7,7 +7,7 @@
 set -euo pipefail
 cd "$(dirname "$0")/../.."
 set -a; . banc-essai/communs/banc.env; set +a
-projet="${PREFIXE}-${SOLUTION}"
+projet="${PREFIXE:?}-${SOLUTION:?}"
 [[ "$projet" =~ ^[a-z0-9-]+$ ]] || { echo "nom de projet invalide : $projet"; exit 1; }
 tout=0; oui=0
 for a in "$@"; do case "$a" in --tout) tout=1;; --oui) oui=1;; esac; done
@@ -16,7 +16,8 @@ echo "À supprimer : projet compose $projet (conteneurs, volumes, réseaux cré�
 [ $tout = 1 ] && echo "              et donnees/playwright/ et le réseau $RESEAU s'il n'est plus utilisé"
 if [ $oui = 0 ]; then read -r -p "Confirmer (oui/non) ? " r; [ "$r" = oui ] || exit 1; fi
 
-[ -x service/compose.sh ] && service/compose.sh down -v --remove-orphans || true
+# si cette étape échoue, s'arrêter : effacer les secrets alors que des volumes restent les rendrait inutilisables
+if [ -f "donnees/$SOLUTION/.env" ]; then service/compose.sh down -v --remove-orphans; fi
 # Les fichiers créés par les conteneurs appartiennent parfois à root : suppression par un conteneur jetable,
 # fait de l'image de l'application (déjà présente, donc sans téléchargement).
 if [ -d "donnees/$SOLUTION" ]; then

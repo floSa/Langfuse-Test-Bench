@@ -1,0 +1,14 @@
+$ banc-essai/communs/nettoyer.sh --oui
+Terminé.
+volumes restants : 0
+conteneurs restants : 0
+$ service/restaurer.sh donnees/sauvegardes/langfuse-20261224-210248.tar.gz   (aucune installation présente)
+pas d'installation complète à sauvegarder : restauration directe
+Interface : http://127.0.0.1:3210
+restauré depuis donnees/sauvegardes/langfuse-20261224-210248.tar.gz
+traces : 76
+prompts : 3
+dataset_items : 21
+users : 2
+api_keys : 1
+llm_api_keys : 1

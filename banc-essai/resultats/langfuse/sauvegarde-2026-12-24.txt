@@ -1,0 +1,16 @@
+sauvegarde des données actuelles…
+donnees/sauvegardes/langfuse-20261224-210028.tar.gz (369M)
+Interface : http://127.0.0.1:3210
+restauré depuis donnees/sauvegardes/langfuse-20261224-205249.tar.gz
+avant : 3 traces « devis-livraison », 3 versions de consigne
+donnees/sauvegardes/langfuse-20261224-210248.tar.gz (269M)
+sauvegarde : 123 s
+{'article': 'roue avant', 'livraison': 12.2}
+trace envoyée
+après une trace de plus : 4 traces
+sauvegarde des données actuelles…
+donnees/sauvegardes/langfuse-20261224-210532.tar.gz (289M)
+Interface : http://127.0.0.1:3210
+restauré depuis donnees/sauvegardes/langfuse-20261224-210248.tar.gz
+restauration : 181 s
+après restauration : 3 traces « devis-livraison », 3 versions de consigne

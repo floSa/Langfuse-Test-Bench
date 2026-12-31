@@ -18,9 +18,15 @@ echo "a1abd7f9985171529fc61e473bbf447dfb49f3cc1c49a8573fca0427d86357ee  $OFF" | 
 
 # 2. secrets générés une seule fois, jamais affichés
 if [ ! -f "$D/.env" ]; then
+  # des données sans leurs secrets : en fabriquer de nouveaux rendrait l'installation existante inutilisable
+  if docker volume ls -q | grep -q "^${PREFIXE}-${SOLUTION}_"; then
+    echo "ÉCHEC : des données de Langfuse existent, mais donnees/$SOLUTION/.env manque. Rien n'a été modifié."
+    echo "Restaurer une sauvegarde (service/restaurer.sh), ou tout supprimer avec banc-essai/communs/nettoyer.sh."
+    exit 1
+  fi
   umask 077
   PG=$(openssl rand -hex 16); CH=$(openssl rand -hex 16); MI=$(openssl rand -hex 16)
-  cat > "$D/.env" <<EOT
+  cat > "$D/.env.partiel" <<EOT
 NEXTAUTH_URL=$URL_UI
 NEXTAUTH_SECRET=$(openssl rand -hex 32)
 SALT=$(openssl rand -hex 32)
@@ -40,6 +46,7 @@ TELEMETRY_ENABLED=false
 # serveurs de modèles privés que Langfuse a le droit d'appeler (Playground, évaluations)
 LANGFUSE_LLM_CONNECTION_WHITELISTED_HOST=host.docker.internal,banc-modele
 EOT
+  mv "$D/.env.partiel" "$D/.env"
 fi
 
 # 3. réseau, démarrage, attente
@@ -55,6 +62,7 @@ if [ "$(tableaux)" = 0 ]; then
   echo "premier lancement : redémarrage des tâches de fond"
   service/compose.sh restart langfuse-worker >/dev/null 2>&1
   for _ in $(seq 60); do [ "$(tableaux)" != 0 ] && break; sleep 2; done
+  [ "$(tableaux)" != 0 ] || echo "ATTENTION : modèles de tableaux de bord toujours absents ; relancer service/installer.sh"
 fi
 echo "modèles de tableaux de bord : $(tableaux)"
 echo "santé : $(curl -s "$URL_UI/api/public/health")"

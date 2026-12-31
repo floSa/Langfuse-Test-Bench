@@ -1,0 +1,9 @@
+$ service/restaurer.sh … (installation présente)
+sauvegarde des données actuelles…
+donnees/sauvegardes/langfuse-20261224-211253.tar.gz
+Interface : http://127.0.0.1:3210
+restauré depuis donnees/sauvegardes/langfuse-20261224-210248.tar.gz
+langfuse-20261224-210248.tar.gz
+langfuse-20261224-211253.tar.gz
+Terminé.
+0
