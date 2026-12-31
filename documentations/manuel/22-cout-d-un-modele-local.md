@@ -9,7 +9,7 @@
 | Mesure | Langfuse la donne seul ? | Ce qu'il faut fournir |
 |---|---|---|
 | Durée d'un appel | oui | rien, si l'appel passe par la bibliothèque |
-| Délai du premier mot | oui, si la réponse arrive mot à mot (`stream=True`) | rien de plus |
+| Délai du premier mot | oui, si la réponse arrive mot à mot (`stream=True`) : 0,12 à 0,17 s ici, modèle déjà chargé, réflexion comprise | rien de plus |
 | Jetons lus et écrits | oui, si le serveur de modèles les renvoie | sinon, les compter ; Langfuse n'estime plus rien |
 | Coût d'un modèle connu | oui, pour une liste de modèles d'OpenAI, Anthropic et Google | rien |
 | Coût d'un modèle local | **non** : « no cost » | un prix par jeton, ou le coût calculé soi-même |
@@ -31,7 +31,15 @@ Un coût envoyé passe toujours avant un prix déclaré.
 **Étape 1. Relever la puissance**
 [`03_comparer_en_direct.py`](../../banc-essai/modeles/03_comparer_en_direct.py) lit la puissance de la carte deux fois par seconde pendant que le modèle répond.
 
-@@WATTS@@
+*Résultat*, sur six questions, avec la consigne 3 :
+
+| Modèle | Puissance moyenne en répondant | Carte au repos, modèle chargé |
+|---|---|---|
+| `chat` | 113,5 W | 24,5 W |
+| `gemma-4-e4b` | 114,1 W | 25,3 W |
+| `gemma-4-26b-lite` | 111,5 W | 31,0 W |
+
+La puissance est presque la même pour les trois : c'est la durée qui fait la différence de coût.
 
 **Étape 2. Convertir**
 Le calcul tient en une ligne : puissance × durée × prix du kilowattheure.
@@ -56,7 +64,15 @@ La même question moyenne de `chat` est envoyée trois fois : sans prix, avec un
 uv run --env-file banc-essai/exemples/.env python banc-essai/modeles/prix.py
 ```
 
-@@PRIX@@
+*Résultat* ([sortie brute](../../banc-essai/resultats/modeles/prix.txt)) :
+
+| Envoi | Coût affiché |
+|---|---|
+| sans prix | aucun |
+| prix par jeton | 0,003226 $ |
+| coût d'électricité envoyé | 0,000084 $, soit environ un demi-centime pour 60 questions |
+
+Les deux coûts sont égaux au calcul fait à la main. Le prix par jeton est inventé pour l'exemple.
 
 ## Lire le coût
 
@@ -74,6 +90,7 @@ Comparer la colonne « Cost ($) » (pastille 2) des trois lignes.
 ## Bon à savoir
 
 - La puissance relevée est celle de toute la carte. Le reste de l'ordinateur n'est pas compté, ni l'électricité au repos, ni le prix d'achat.
+- **Un modèle qui réfléchit avant de répondre fausse « output ».** Langfuse range ses jetons de réflexion à part : un appel de 200 jetons écrits a affiché `output` à 0 et `output_reasoning_tokens` à 200. Un prix par jeton posé sur « output » seul les oublierait. Lire « total », ou additionner les lignes `output…`.
 - Pour comparer un modèle local et un modèle en ligne, le coût seul trompe : ajouter l'achat de la machine et le temps d'entretien.
 - Les programmes ne peuvent pas déclarer un prix avec une clé « Developer » : l'API répond 403. L'écran, lui, le permet.
 

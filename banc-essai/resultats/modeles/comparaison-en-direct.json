@@ -1,1 +1,56 @@
-{"chat v3":{"watts_moyens":100}}
+{
+ "chat v3": {
+  "prix_justes": 6,
+  "sur": 6,
+  "secondes_mediane": 5.13,
+  "secondes_total": 31.3,
+  "watts_moyens": 113.5,
+  "watts_au_repos": 24.5,
+  "carte_mio": 7573.0
+ },
+ "chat v1": {
+  "prix_justes": 4,
+  "sur": 6,
+  "secondes_mediane": 5.51,
+  "secondes_total": 33.7,
+  "watts_moyens": 110.3,
+  "watts_au_repos": 24.5,
+  "carte_mio": 7573.0
+ },
+ "gemma-4-e4b v1": {
+  "prix_justes": 6,
+  "sur": 6,
+  "secondes_mediane": 9.45,
+  "secondes_total": 56.5,
+  "watts_moyens": 111.8,
+  "watts_au_repos": 25.3,
+  "carte_mio": 12756.0
+ },
+ "gemma-4-e4b v3": {
+  "prix_justes": 6,
+  "sur": 6,
+  "secondes_mediane": 7.2,
+  "secondes_total": 47.0,
+  "watts_moyens": 114.1,
+  "watts_au_repos": 25.3,
+  "carte_mio": 12756.0
+ },
+ "gemma-4-26b-lite v1": {
+  "prix_justes": 6,
+  "sur": 6,
+  "secondes_mediane": 5.99,
+  "secondes_total": 36.3,
+  "watts_moyens": 108.1,
+  "watts_au_repos": 31.0,
+  "carte_mio": 15818.0
+ },
+ "gemma-4-26b-lite v3": {
+  "prix_justes": 6,
+  "sur": 6,
+  "secondes_mediane": 5.9,
+  "secondes_total": 36.3,
+  "watts_moyens": 111.5,
+  "watts_au_repos": 31.0,
+  "carte_mio": 15815.0
+ }
+}

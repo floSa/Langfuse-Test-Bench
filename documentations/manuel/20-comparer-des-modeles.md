@@ -100,7 +100,15 @@ Le programme [`03_comparer_en_direct.py`](../../banc-essai/modeles/03_comparer_e
 uv run --env-file banc-essai/exemples/.env --env-file donnees/langfuse/llm-service.env python banc-essai/modeles/03_comparer_en_direct.py
 ```
 
-@@DIRECT@@
+*Résultat*, sur les six questions du jeu « livraisons » (chapitre 13), une seule fois chacune :
+
+| Modèle | Prix justes, consigne 1 | Prix justes, consigne 3 | Secondes par question, médiane, consigne 1 puis 3 |
+|---|---|---|---|
+| `chat` | 4 sur 6 | 6 sur 6 | 5,5 puis 5,1 |
+| `gemma-4-e4b` | 6 sur 6 | 6 sur 6 | 9,5 puis 7,2 |
+| `gemma-4-26b-lite` | 6 sur 6 | 6 sur 6 | 6,0 puis 5,9 |
+
+La consigne 3 semble aider le plus petit modèle. Six questions ne suffisent pas pour l'affirmer, ni pour choisir : seul le score sur 60 compte ici. Les six expériences se comparent à l'écran comme ci-dessus, avec la recherche `name:*consigne*`.
 
 ## Bloquer une mauvaise version
 

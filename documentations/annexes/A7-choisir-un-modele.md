@@ -31,7 +31,7 @@ Dans [`banc-essai/modeles/`](../../banc-essai/modeles/), résultats dans [`banc-
 | `06_importer_resultats.py` | résultats de promptfoo, DeepEval, EvalScope | non | 24 |
 | `07_seuil.py` | échoue sous 54 justes | non | 20 |
 | `prix.py` | trois façons de donner un prix | non | 22 |
-| `lot_carte.sh` | les essais de la carte, en deux morceaux de moins de 10 minutes | oui | |
+| `lot_carte.sh` | les essais de la carte, en morceaux de moins de 10 minutes | oui | |
 | `faux_modele.py` | un faux serveur, pour essayer le branchement du juge | non | |
 
 ## 2. Cas commun
@@ -82,8 +82,11 @@ Les 240 verdicts connus sont retrouvés un par un. Fiche complète, avec les lig
 | 7 | « Latency » de 0,0002 s | durée de l'import | garder la durée d'origine dans une note |
 | 8 | le coût d'électricité affiché vaut « $0.0 » | un grand chiffre du tableau de bord est arrondi | un graphique en barres, ou l'API |
 | 9 | une trace supprimée reste comptée quelques minutes | suppression différée, « up to 24 hours » selon l'écran | attendre avant de compter |
+| 10 | `output` vaut 0 alors que le modèle a écrit 200 jetons | les jetons de réflexion sont rangés à part, dans `output_reasoning_tokens` | lire « total » |
+| 11 | créer un juge par programme échoue avec `ReadTimeout`, mais le juge existe | Langfuse interroge le modèle à la création ; il n'était pas encore chargé | charger le modèle avant, `LANGFUSE_TIMEOUT=90` |
+| 12 | un juge en service accepté, mais aucune note sur 20 réponses | la connexion au modèle n'existait pas encore ; rien ne le signale | créer la connexion d'abord, puis vérifier qu'une note arrive |
 
-[Vérifié] pour les neuf, pendant les essais ; les pièges 1, 7 et 9 se voient à l'écran, les autres dans les réponses de l'API.
+[Vérifié] pour les douze, pendant les essais ; les pièges 1, 7 et 9 se voient à l'écran, les autres dans les réponses de l'API.
 
 ## 6. Non couvert et non vérifié
 
