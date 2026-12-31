@@ -4,7 +4,7 @@ Ce manuel apprend à installer et à utiliser Langfuse 4.105.0, un outil qui mon
 
 | Version décrite | Date des essais | Machine d'essai | Langue de l'interface |
 |---|---|---|---|
-| Langfuse 4.105.0, version gratuite installée chez soi | 24 décembre 2026 | AMD Ryzen 5 9600X, 32 Go, RTX 4060 Ti 16 Go, WSL2 | anglais (seule langue proposée) |
+| Langfuse 4.105.0, version gratuite installée chez soi | 24 et 28 décembre 2026 | AMD Ryzen 5 9600X, 32 Go, RTX 4060 Ti 16 Go, WSL2 | anglais (seule langue proposée) |
 
 ## Partie 1. Manuel utilisateur
 
