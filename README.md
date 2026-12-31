@@ -1,71 +1,60 @@
-# Langfuse — service, banc d'essai et manuel utilisateur
+# Langfuse : service, banc d'essai et manuel utilisateur
 
-**(Une phrase en gras : ce que fait l'outil.)** Ce dépôt contient le service (`service/`, pour lancer Langfuse sous Docker), le banc d'essai (`banc-essai/`) et la documentation avec le manuel utilisateur (`documentations/`).
+**Langfuse montre, étape par étape, ce que font des agents IA : appels au modèle, outils, durées, coûts, erreurs.** Ce dépôt l'installe sur sa propre machine, le met à l'essai et explique comment s'en servir.
+
+Commencer par le **[manuel utilisateur](documentations/README.md)**. Le chapitre central est [Brancher Langfuse sur un agent](documentations/manuel/05-brancher-un-agent.md) : LangGraph, Deep Agents, code écrit à la main, et tout autre outil par OpenTelemetry.
 
 ![Docker](https://img.shields.io/badge/docker-compose-2496ED)
 ![Langfuse](https://img.shields.io/badge/langfuse-4.105.0-informational)
+![Python](https://img.shields.io/badge/python-uv-informational)
 ![Licence](https://img.shields.io/badge/licence-MIT-green)
-
-(Bandeau limité aux briques réellement utilisées, versions lues dans le projet.)
 
 ```text
 Langfuse-Test-Bench/
-├── README.md
-├── LICENSE
-│
-├── service/                 lancer Langfuse (Docker)
-│   ├── installer.sh         première installation
-│   ├── demarrer.sh
-│   ├── arreter.sh
-│   └── …                    état, sauvegarde, restauration
-│
-├── banc-essai/              rejouer les tests
-│   ├── communs/             outils partagés : captures, vérification, versions, mesures
-│   ├── langfuse/            scripts du banc et des captures propres à Langfuse
-│   ├── exemples/            appels à l'API ou à la ligne de commande, avec leurs sorties vérifiées
-│   └── resultats/           mesures et preuves brutes
-│
-└── documentations/          lire
-    ├── README.md            sommaire du manuel
-    ├── manuel/              le guide, chapitre par chapitre
-    ├── annexes/             évaluation, matériel, API, exploitation
-    ├── img/                 captures d'écran
-    ├── fiche-technique.md   architecture, réglages, versions, licences
-    ├── rapport.md           bilan
-    └── journal.md           avancement
+├── service/            installer, démarrer, arrêter, sauvegarder, restaurer
+├── banc-essai/
+│   ├── exemples/       les trois agents et les autres programmes du manuel, avec leurs sorties
+│   ├── langfuse/       mesures et captures d'écran
+│   ├── communs/        outils partagés
+│   └── resultats/      résultats bruts
+└── documentations/
+    ├── manuel/         19 chapitres
+    ├── annexes/        mesures, matériel, API, exploitation, essais
+    └── img/            captures annotées
 ```
 
-Les fichiers locaux, ignorés par git, restent à la racine : `donnees/` (volumes et identifiants).
+Les données, les mots de passe et les sauvegardes restent dans `donnees/`, ignoré par git.
 
-## Lancer le service
+## Lancer Langfuse
 
-Prérequis : Docker, (autres prérequis).
+Il faut Docker et [uv](https://docs.astral.sh/uv/).
 
 ```bash
-cd service
-./installer.sh     # première fois seulement
-./demarrer.sh
-./arreter.sh
+service/installer.sh
 ```
 
-## Rejouer le banc
+Ouvrir ensuite `http://127.0.0.1:3210`. L'adresse n'est accessible que depuis la machine. Arrêt et redémarrage : `service/arreter.sh`, `service/demarrer.sh`.
 
-Le service doit tourner.
+## Rejouer les essais
+
+Après avoir créé une clé et rempli `banc-essai/exemples/.env` ([chapitre 03](documentations/manuel/03-premiers-pas.md)) :
 
 ```bash
-uv run python banc-essai/langfuse/banc.py --etiquette defaut
+banc-essai/exemples/lancer_tous.sh
 ```
 
-## Lire la documentation
-
-| Besoin | Page |
-|---|---|
-| Utiliser Langfuse pas à pas | [Manuel](documentations/README.md) |
-| Installer | [Chapitre 02](documentations/manuel/02-installer-langfuse.md) |
-| Résultats détaillés du banc | [Annexe A1](documentations/annexes/A1-evaluation.md) |
-| Architecture, réglages, versions, licences | [Fiche technique](documentations/fiche-technique.md) |
-| Bilan | [Rapport](documentations/rapport.md) |
+```bash
+uv run --env-file banc-essai/exemples/.env python banc-essai/langfuse/banc.py
+```
 
 ## Résultats
 
-(Tableau court des mesures du banc, repris des résultats bruts ; renvoi vers l'annexe A1 et l'annexe A6.)
+| Mesure | Valeur |
+|---|---|
+| Délai avant de voir une trace | environ 1 seconde |
+| Temps ajouté à une fonction suivie | environ 0,3 ms |
+| Mémoire | environ 2,2 Go au repos, 3 Go en pic |
+| Lignes à ajouter pour suivre un agent | 5 à 6 |
+| Prix justes de l'agent d'exemple, avant et après correction de la consigne | 1 sur 6, puis 6 sur 6 |
+
+Détail : [annexe A1](documentations/annexes/A1-evaluation.md). Bilan : [rapport](documentations/rapport.md). Versions et licences : [fiche technique](documentations/fiche-technique.md).
