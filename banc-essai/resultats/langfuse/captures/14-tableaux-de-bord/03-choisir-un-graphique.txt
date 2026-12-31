@@ -1,0 +1,66 @@
+assistant-atelier
+/
+Dashboards
+1d
+Past 1 day
+ 
+Env
+default
+sdk-experiment
+Filters
+
+No widgets yet
+
+Add your first widget
+Atelier Vélo
+Go to...
+Ctrl
+K
+Home
+Dashboards
+Observability
+Tracing
+Sessions
+Users
+Topics
+BETA
+Alerts
+Context management
+Skills
+Prompts
+Evaluation
+Playground
+Scores
+Evaluators
+Human annotation
+Datasets
+Experiments
+Infrastructure
+AI Gateway
+Settings
+Book a call
+Support
+CM
+Camille Martin
+v4.105.0 OSS
+Add widget
+Close
+Start from scratch
+Bar chart
+Top list
+Line chart
+Area chart
+Table
+Pie chart
+68
+Big number
+Histogram
+.md
+Markdown
+Start from a template
+12 templates
+Add one of your widgets
+30 widgets
+Cancel
+
+Dashboards | Langfuse

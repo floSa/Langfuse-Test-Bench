@@ -1,0 +1,87 @@
+assistant-atelier
+/
+Traces
+Trace
+Session
+313c2fa7a72102563e2fe9203455d651
+Add to
+Annotate
+Comment
+3.13s
+1k tokens
+Trace
+Messages
+agent-maison
+Add to
+Annotate
+Comment
+2026-12-24 19:56:24.545
+3.13s
+1k tokens
+Preview
+Metadata
+Scores
+Log View
+Formatted
+Raw
+Input
+Path	Value
+args
+	
+["Où en est la commande C-102, et combien coûte sa livraison à Lyon ?"]
+
+
+kwargs
+	
+empty object
+Output
+
+La commande C-102, qui concerne une roue avant, est actuellement en préparation. Le coût de la livraison pour ce poids à Lyon s'élève à 12,50 euros.
+
+Annotate
+Add score
+Saving…
+Saved
+Could not save
+pass or fail
+Pass
+Fail
+S
+select score
+1
+…
+9
+select option
+Atelier Vélo
+Go to...
+Ctrl
+K
+Home
+Dashboards
+Observability
+Tracing
+Sessions
+Users
+Topics
+BETA
+Alerts
+Context management
+Skills
+Prompts
+Evaluation
+Playground
+Scores
+Evaluators
+Human annotation
+Datasets
+Experiments
+Infrastructure
+AI Gateway
+Settings
+Book a call
+Support
+CM
+Camille Martin
+v4.105.0 OSS
+
+Tracing | Langfuse

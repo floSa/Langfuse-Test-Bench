@@ -1,0 +1,527 @@
+assistant-atelier
+1d
+Past 1 day
+Scores 
+Scores
+Analytics
+Search — e.g. name:helpfulness, name:("Rouge Score" OR confidence), source:EVAL, value:<0.5
+Press Enter or Space to edit values. Use Left and Right Arrow to return to the query.
+My Views
+0
+Table
+Chart
+Columns
+8/20
+Count
+22:00
+01:00
+04:00
+07:00
+10:00
+13:00
+16:00
+19:00
+20
+5
+							
+
+	
+Timestamp
+sorted descending
+	
+Name
+	
+Value
+	
+Comment
+	
+Trace
+	
+Observation
+	
+Session
+
+
+	
+2026-12-24 20:33:39
+	
+politesse-juge
+	
+0.20
+	
+La réponse fournit les informations demandées de manière directe et concise. Cependant, elle manque totalement de formules de politesse (comme 'Bonjour', 'Merci', 'Cordialement') et de ton empathique ou serviable. Le style est neutre, voire sec, ce qui correspond à un niveau de politesse très bas sur l'échelle proposée.
+	
+2d8bb30d26e1d2cd1c8d1003d47042f2
+	
+1bab647deb0fc259
+	
+
+
+	
+2026-12-24 20:33:32
+	
+politesse-juge
+	
+1.00
+	
+La réponse est très courtoise. Elle commence par une formule d'appel respectueuse (« Bonjour »), utilise un ton poli et serviable (« Je vous informe »), structure l'information de manière claire et bienveillante, et se termine par une formule de politesse standard (« Cordialement »). Le niveau de courtoisie est élevé.
+	
+1e53ebde976a253fb0f26cbc8ff428f8
+	
+a348f2ad11ffc5e5
+	
+
+
+	
+2026-12-24 20:32:21
+	
+pass or fail
+	
+Pass
+	
+—
+No value
+	
+b7121ab6790849157d7963d1895ef337
+	
+	
+
+
+	
+2026-12-24 20:25:25
+	
+pass or fail
+	
+Fail
+	
+—
+No value
+	
+313c2fa7a72102563e2fe9203455d651
+	
+	
+
+
+	
+2026-12-24 20:21:12
+	
+taux-de-prix-justes
+	
+1.00
+	
+—
+No value
+	
+	
+	
+
+
+	
+2026-12-24 20:21:12
+	
+prix-juste
+	
+True
+	
+attendu 7.7
+	
+23ac3cf256fa78179033045373ea74a1
+	
+f2ef3c2f2f68fa17
+	
+
+
+	
+2026-12-24 20:21:10
+	
+prix-juste
+	
+True
+	
+attendu 8.15
+	
+689f8f67a2a6eb99bf73247045324b2a
+	
+e5d9f55f7379445d
+	
+
+
+	
+2026-12-24 20:21:08
+	
+prix-juste
+	
+True
+	
+attendu 12.2
+	
+c9f12b8e6132ad06f4f194f95781ea81
+	
+823e1704586ba829
+	
+
+
+	
+2026-12-24 20:21:06
+	
+prix-juste
+	
+True
+	
+attendu 13.4
+	
+a6d19325ee4d689826da5e5a7fea8e21
+	
+b10934b521ca8b77
+	
+
+
+	
+2026-12-24 20:21:04
+	
+prix-juste
+	
+True
+	
+attendu 7.1
+	
+b42ddf9f5a982f47ca72a251e4ec8760
+	
+5a985e81e644c568
+	
+
+
+	
+2026-12-24 20:21:02
+	
+prix-juste
+	
+True
+	
+attendu 7.45
+	
+29ed12727f729f6bd827656a3d44a0bf
+	
+e3f023c3920e1062
+	
+
+
+	
+2026-12-24 20:20:58
+	
+taux-de-prix-justes
+	
+0.17
+	
+—
+No value
+	
+	
+	
+
+
+	
+2026-12-24 20:20:58
+	
+prix-juste
+	
+False
+	
+attendu 7.7
+	
+31c86e7ca2adbfaa4f9fa0100641d53d
+	
+114ef2b0efc0a044
+	
+
+
+	
+2026-12-24 20:20:56
+	
+prix-juste
+	
+False
+	
+attendu 8.15
+	
+c7f60acf7d708ebc77def94eecb3e0a0
+	
+146209a15a118c1c
+	
+
+
+	
+2026-12-24 20:20:55
+	
+prix-juste
+	
+False
+	
+attendu 12.2
+	
+0a5f74a363f4ec4e17651b62b0445c0f
+	
+1147995a18a58d9d
+	
+
+
+	
+2026-12-24 20:20:54
+	
+prix-juste
+	
+False
+	
+attendu 13.4
+	
+a156dcd6ca5bfe55e9d10b17d4fb23cb
+	
+5cca86139081e10d
+	
+
+
+	
+2026-12-24 20:20:53
+	
+prix-juste
+	
+False
+	
+attendu 7.1
+	
+2d787fa3ee4207dd3530b336d43b8862
+	
+3dbab077c86070b2
+	
+
+
+	
+2026-12-24 20:20:51
+	
+prix-juste
+	
+True
+	
+attendu 7.45
+	
+363e9f783e975d89f1a98e8e09c45cbf
+	
+9719d7d4faebc52e
+	
+
+
+	
+2026-12-24 20:20:47
+	
+taux-de-prix-justes
+	
+0.17
+	
+—
+No value
+	
+	
+	
+
+
+	
+2026-12-24 20:20:47
+	
+prix-juste
+	
+False
+	
+attendu 7.7
+	
+620cfaca38a9eb789fe13afab0bc87da
+	
+d26322842766d998
+	
+
+
+	
+2026-12-24 20:20:45
+	
+prix-juste
+	
+False
+	
+attendu 8.15
+	
+09cd566a665b35fe55c36fd3aed1601c
+	
+56264a3bc7260b46
+	
+
+
+	
+2026-12-24 20:20:43
+	
+prix-juste
+	
+False
+	
+attendu 12.2
+	
+c1ffefe816ead5b432fe8b5af61cf113
+	
+ff182422014edcb6
+	
+
+
+	
+2026-12-24 20:20:41
+	
+prix-juste
+	
+False
+	
+attendu 13.4
+	
+22b921a970e0f90f0eb6c0c867ea78bd
+	
+c55520ed746d5631
+	
+
+
+	
+2026-12-24 20:20:39
+	
+prix-juste
+	
+False
+	
+attendu 7.1
+	
+9210c64908380099b83b52591fa781ca
+	
+99ba4080eb7e473f
+	
+
+
+	
+2026-12-24 20:20:37
+	
+prix-juste
+	
+True
+	
+attendu 7.45
+	
+abf0f6639a4466a436acb44b2671cd3b
+	
+b7e6bb1433e17568
+	
+
+
+	
+2026-12-24 20:18:45
+	
+taux-de-prix-justes
+	
+1.00
+	
+—
+No value
+	
+	
+	
+
+
+	
+2026-12-24 20:16:20
+	
+taux-de-prix-justes
+	
+0.00
+	
+—
+No value
+	
+	
+	
+
+
+	
+2026-12-24 20:16:05
+	
+taux-de-prix-justes
+	
+0.17
+	
+—
+No value
+	
+	
+	
+
+
+	
+2026-12-24 20:14:09
+	
+taux-de-prix-justes
+	
+1.00
+	
+—
+No value
+	
+	
+	
+
+
+	
+2026-12-24 19:57:46
+	
+prix-juste
+	
+False
+	
+prix attendu : 12,20 €
+	
+894981dff496bdec8b0d2d4e68a1273a
+	
+	
+
+Rows per page
+
+50
+Page
+of 1
+Go to first page
+Go to previous page
+Go to next page
+Go to last page
+Atelier Vélo
+Go to...
+Ctrl
+K
+Home
+Dashboards
+Observability
+Tracing
+Sessions
+Users
+Topics
+BETA
+Alerts
+Context management
+Skills
+Prompts
+Evaluation
+Playground
+Scores
+Evaluators
+Human annotation
+Datasets
+Experiments
+Infrastructure
+AI Gateway
+Settings
+Book a call
+Support
+CM
+Camille Martin
+v4.105.0 OSS
+
+Langfuse

@@ -1,0 +1,64 @@
+assistant-atelier
+Playground 
+Find
+1 window
+Run All
+Ctrl
+↵
+Reset playground
+modele-local: qwen3.5-4b
+Save as prompt
+New split window
+Tools
+Schema
+Variables
+System
+Réponds en une phrase.
+User
+Bonjour
+
+Message
+
+Placeholder
+
+Output
+
+Retry
+
+The model returned no output. Check the model settings, API key, or token limit, then retry.
+
+Submit
+
+Atelier Vélo
+Go to...
+Ctrl
+K
+Home
+Dashboards
+Observability
+Tracing
+Sessions
+Users
+Topics
+BETA
+Alerts
+Context management
+Skills
+Prompts
+Evaluation
+Playground
+Scores
+Evaluators
+Human annotation
+Datasets
+Experiments
+Infrastructure
+AI Gateway
+Settings
+Book a call
+Support
+CM
+Camille Martin
+v4.105.0 OSS
+
+Langfuse

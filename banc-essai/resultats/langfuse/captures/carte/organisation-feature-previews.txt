@@ -1,0 +1,33 @@
+ADRESSE http://127.0.0.1:3210/organization/cmy1x4o470003of076zc9isqr/settings/feature-previews
+BOUTONS ['Collapse sidebar', 'Enable feature previews for only you here']
+ONGLETS []
+
+Settings
+Account Settings
+General
+Org Settings
+General
+Feature Previews
+LLM Connections
+Models
+Topics
+BETA
+Members
+Groups
+Usage
+Projects
+Feature Previews
+
+Enable feature previews for only you here, the table below toggles it for the entire organization.
+
+Enable previews for everyone while they are using this organization. New members inherit these defaults automatically.
+
+Redesigned Session View
+
+Enabled by default on the events-backed view. Turn off to disable it for this organization.
+
+Session Timeline
+
+Enabled by default on the events-backed view. Turn off to disable it for this organization.
+
+Defaults apply only in this organization. Personal opt-outs apply to user-level previews.

@@ -1,0 +1,92 @@
+assistant-atelier
+Datasets 
+New dataset
+My Views
+0
+Columns
+11/11
+										
+
+	
+Name
+	
+Description
+	
+Items
+	
+Experiments
+	
+Created
+	
+Last Run
+	
+Input Schema
+	
+Expected Output Schema
+	
+Metadata
+	
+Actions
+
+
+	
+livraisons
+	
+Prix de livraison attendu, commande par commande
+	
+6
+	
+1
+	
+2026-12-24 19:57:49
+	
+2026-12-24 20:13:40
+	
+	
+	
+—
+No value
+	
+
+Rows per page
+
+50
+Page
+of 1
+Go to first page
+Go to previous page
+Go to next page
+Go to last page
+Atelier Vélo
+Go to...
+Ctrl
+K
+Home
+Dashboards
+Observability
+Tracing
+Sessions
+Users
+Topics
+BETA
+Alerts
+Context management
+Skills
+Prompts
+Evaluation
+Playground
+Scores
+Evaluators
+Human annotation
+Datasets
+Experiments
+Infrastructure
+AI Gateway
+Settings
+Book a call
+Support
+CM
+Camille Martin
+v4.105.0 OSS
+
+Datasets | Langfuse

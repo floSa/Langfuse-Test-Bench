@@ -1,0 +1,138 @@
+assistant-atelier
+Evaluators 
+Set project default model
+Add alert
+New evaluator
+Evaluators
+Rules
+Search — e.g. quality, status:ACTIVE, type:CODE
+Press Enter or Space to edit values. Use Left and Right Arrow to return to the query.
+My Views
+0
+Columns
+10/11
+Filters
+Name
+Status
+Select
+Text
+Active
+Inactive
+Blocked
+Type
+Select
+Text
+LLM as a judge
+Code
+Decision model
+Model
+Creator
+									
+
+	
+Name
+	
+Status
+	
+Type
+	
+Runs on
+	
+Cost (7d)
+	
+Model
+	
+Created by
+	
+Updated at
+sorted descending
+	
+Actions
+
+
+	
+politesse-juge
+	
+HEALTHY
+	
+LLM as a judge
+	
+Observations
+	
+—
+No value
+	
+qwen3.5-4b
+	
+Camille Martin
+	
+6 minutes ago
+	
+View scores
+Open menu
+
+
+	
+politesse-juge
+	
+INACTIVE
+	
+LLM as a judge
+	
+—
+No value
+	
+—
+No value
+	
+qwen3.5-4b
+	
+Camille Martin
+	
+8 minutes ago
+	
+View scores
+Open menu
+
+Rows per page
+
+50
+Page
+of 1
+Go to first page
+Go to previous page
+Go to next page
+Go to last page
+Atelier Vélo
+Go to...
+Ctrl
+K
+Home
+Dashboards
+Observability
+Tracing
+Sessions
+Users
+Topics
+BETA
+Alerts
+Context management
+Skills
+Prompts
+Evaluation
+Playground
+Scores
+Evaluators
+Human annotation
+Datasets
+Experiments
+Infrastructure
+AI Gateway
+Settings
+Book a call
+Support
+CM
+Camille Martin
+v4.105.0 OSS
+
+Langfuse

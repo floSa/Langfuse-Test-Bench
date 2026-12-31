@@ -1,7 +1,3 @@
-ADRESSE http://127.0.0.1:3210/project/cmy1x4spq0009of0751qckl2v/settings/mcp
-BOUTONS ['Collapse sidebar', 'assistant-atelier', 'Copy to clipboard', 'Save', '', '', 'Transfer Project', 'Delete Project']
-ONGLETS []
-
 assistant-atelier
 Project Settings
 General
@@ -51,3 +47,36 @@ Delete this project
 Once you delete a project, there is no going back. Deletion time scales with project size and can take multiple days for very large projects.
 
 Delete Project
+Atelier Vélo
+Go to...
+Ctrl
+K
+Home
+Dashboards
+Observability
+Tracing
+Sessions
+Users
+Topics
+BETA
+Alerts
+Context management
+Skills
+Prompts
+Evaluation
+Playground
+Scores
+Evaluators
+Human annotation
+Datasets
+Experiments
+Infrastructure
+AI Gateway
+Settings
+Book a call
+Support
+CM
+Camille Martin
+v4.105.0 OSS
+
+Langfuse

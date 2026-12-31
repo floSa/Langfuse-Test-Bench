@@ -1,0 +1,64 @@
+assistant-atelier
+Playground 
+Find
+1 window
+Run All
+Ctrl
+↵
+Reset playground
+modele-local: qwen3.5-4b
+Save as prompt
+New split window
+Tools
+Schema
+Variables
+1
+System
+Tu es l'assistant de l'Atelier Vélo. Réponds en une phrase.
+User
+Quelle pression pour un pneu de 32 mm, pour un cycliste de {{poids}} kg ?
+
+Message
+
+Placeholder
+
+Output
+
+Add to messages
+La pression recommandée pour un pneu de 32 mm sur un cycliste de 80 kg se situe généralement entre 80 et 100 PSI (environ 5,5 à 7 bar), mais il est préférable de vérifier les spécifications exactes du fabricant de votre pneu.
+
+Submit
+
+Atelier Vélo
+Go to...
+Ctrl
+K
+Home
+Dashboards
+Observability
+Tracing
+Sessions
+Users
+Topics
+BETA
+Alerts
+Context management
+Skills
+Prompts
+Evaluation
+Playground
+Scores
+Evaluators
+Human annotation
+Datasets
+Experiments
+Infrastructure
+AI Gateway
+Settings
+Book a call
+Support
+CM
+Camille Martin
+v4.105.0 OSS
+
+Langfuse

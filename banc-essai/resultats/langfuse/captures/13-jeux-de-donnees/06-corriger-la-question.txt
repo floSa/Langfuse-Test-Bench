@@ -1,0 +1,125 @@
+assistant-atelier
+/
+Traces
+Trace
+Session
+313c2fa7a72102563e2fe9203455d651
+Add to
+Annotate
+Comment
+3.13s
+1k tokens
+pass or fail
+:
+Fail
+Trace
+Messages
+Tree
+Timeline
+Graph
+agent-maison
+3.13s
+OpenAI-generation
+1.92s
+525 tokens
+lire_commande
+0.00s
+calculer_livraison
+OpenAI-generation
+1.20s
+631 tokens
+agent-maison
+Add to
+Annotate
+Comment
+2026-12-24 19:56:24.545
+3.13s
+1k tokens
+Preview
+Metadata
+Scores
+Log View
+Formatted
+Raw
+Input
+Path	Value
+args
+	
+["Où en est la commande C-102, et combien coûte sa livraison à Lyon ?"]
+
+
+kwargs
+	
+empty object
+Output
+
+La commande C-102, qui concerne une roue avant, est actuellement en préparation. Le coût de la livraison pour ce poids à Lyon s'élève à 12,50 euros.
+
+Atelier Vélo
+Go to...
+Ctrl
+K
+Home
+Dashboards
+Observability
+Tracing
+Sessions
+Users
+Topics
+BETA
+Alerts
+Context management
+Skills
+Prompts
+Evaluation
+Playground
+Scores
+Evaluators
+Human annotation
+Datasets
+Experiments
+Infrastructure
+AI Gateway
+Settings
+Book a call
+Support
+CM
+Camille Martin
+v4.105.0 OSS
+Add item to datasets
+Close
+Target datasets
+livraisons
+Create dataset
+Input
+1
+{"question": "Où en est la commande C-102, et combien coûte sa livraison à Nantes ?"}
+Expected output
+1
+{"prix": 11.6}
+Metadata
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+⌄
+{
+  "scope.attributes.public_key": "cmy1x4spq0009of0751qckl2v",
+  "scope.version": "5.3.0",
+  "scope.name": "langfuse-sdk",
+  "resourceAttributes.service.name": "unknown_service:python",
+  "resourceAttributes.service.instance.id": "d5469a02-ad62-40c8-a150-f7b322ed1c1e",
+  "resourceAttributes.telemetry.sdk.version": "1.46.2",
+  "resourceAttributes.telemetry.sdk.name": "opentelemetry",
+  "resourceAttributes.telemetry.sdk.language": "python"
+}
+Add to dataset
+Close
+
+Langfuse

@@ -1,0 +1,67 @@
+assistant-atelier
+/
+Prompts
+consigne-atelier 
+Duplicate
+Versions
+Metrics
+New version
+# 3
+production
+latest
+Deux appels, l'un après l'autre
+24/12/2026 20:18:21 by Camille Martin
+# 2
+Un seul outil à la fois
+24/12/2026 20:15:29 by Camille Martin
+# 1
+Première version
+24/12/2026 20:12:40 by Camille Martin
+# 3
+Deux appels, l'un après l'autre
+production
+latest
+Add label
+Playground
+Run experiment
+Add comment
+Prompt
+Config
+Linked Generations
+Use Prompt
+Text Prompt
+Tu es l'assistant de l'Atelier Vélo. Réponds en français, en deux phrases au plus.
+Pour un prix de livraison, il faut deux appels d'outils, l'un après l'autre : lire_commande pour connaître le poids, puis calculer_livraison avec ce poids. Ne réponds qu'après avoir reçu le résultat de calculer_livraison.
+Atelier Vélo
+Go to...
+Ctrl
+K
+Home
+Dashboards
+Observability
+Tracing
+Sessions
+Users
+Topics
+BETA
+Alerts
+Context management
+Skills
+Prompts
+Evaluation
+Playground
+Scores
+Evaluators
+Human annotation
+Datasets
+Experiments
+Infrastructure
+AI Gateway
+Settings
+Book a call
+Support
+CM
+Camille Martin
+v4.105.0 OSS
+
+Prompts | Langfuse

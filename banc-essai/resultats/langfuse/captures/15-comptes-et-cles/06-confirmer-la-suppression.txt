@@ -1,0 +1,954 @@
+assistant-atelier
+1d
+Past 1 day
+Off
+Tracing 
+isRootObservation:true⁠  name:experiment-item-run⁠ env:sdk-experiment⁠ 
+Ask AI
+Press Enter or Space to edit values. Use Left and Right Arrow to return to the query.
+Quality
+Slow
+Cost
+My Views
+0
+Table
+Chart
+Columns
+16/50
+24 selected
+Delete Traces
+Add to Annotation Queue
+Add to Dataset
+Evaluate
+Filters
+3
+Is Root Observation
+Clear
+True
+24
+False
+Name
+Clear
+Select
+Text
+contains
+Add
+contains
+experiment-item-run
+×
+Environment
+Clear
+Select
+Text
+sdk-experiment
+24
+Type
+Select
+Text
+SPAN
+24
+Trace Name
+Metadata
+Trace Tags
+Session ID
+User ID
+Trace ID
+Status
+Provided Model Name
+Prompt Name
+Latency (s)
+Numeric Scores
+Model ID
+Version
+Release
+Status Message
+API Key
+SDK Name
+SDK Version
+Ingestion Source
+Experiment Dataset ID
+Experiment ID
+Experiment Name
+Time To First Token (s)
+Input Tokens
+Cached Input Tokens
+Output Tokens
+Total Tokens
+Input Cost ($)
+Cached Input Cost ($)
+Output Cost ($)
+Cost ($)
+Tool Names (Available)
+Tool Names (Called)
+Skill Names (Available)
+Skill Names (Loaded)
+Available Tools
+Tool Calls
+Categorical Scores
+Boolean Scores
+Comment Count
+Comment Content
+Topics
+Count
+22:00
+01:00
+04:00
+07:00
+10:00
+13:00
+16:00
+19:00
+20
+5
+																
+
+	
+Start Time
+sorted descending
+	
+Type
+	
+Name
+	
+Trace Name
+	
+Input
+	
+Output
+	
+Metadata
+	
+Status
+	
+Latency (s)
+	
+Cost ($)
+	
+Time To First Token (s)
+	
+Provided Model Name
+	
+Prompt Name
+	
+Environment
+	
+Trace Tags
+	
+Topics
+
+
+	
+2026-12-24 20:18:43
+	
+	
+experiment-item-run
+	
+experiment-item-run
+	
+{"question": "Où en est la commande C-101, et combien coûte sa livraison à Lyon ?"}
+	
+La commande C-101 contient un pneu 700x32 (poids : 0.9 kg) et est actuellement en statut "expédiée". Le coût de la livraison à Lyon s'élève à 7.70 €.
+	
+{"dataset_item_id":"livraison-C-101-Lyon","dataset_id":"cmy1xc4y6000pof07pzmz4wiu","experiment_run_name":"consigne v3","experiment_name":"consigne-atelier","scope.attributes.public_key":"cmy1x4spq0009of0751qckl2v","scope.version":"5.3.0","scope.name":"langfuse-sdk","resourceAttributes.service.name":"unknown_service:python","resourceAttributes.service.instance.id":"1c5b5b55-18c9-47cb-871f-4545d9b00ae0","resourceAttributes.telemetry.sdk.version":"1.46.2","resourceAttributes.telemetry.sdk.name":"opentelemetry","resourceAttributes.telemetry.sdk.language":"python"}
+	
+default
+	
+2.25s
+	
+—
+	
+—
+No value
+	
+	
+—
+No value
+	
+sdk-experiment
+	
+	
+
+
+	
+2026-12-24 20:18:41
+	
+	
+experiment-item-run
+	
+experiment-item-run
+	
+{"question": "Où en est la commande C-101, et combien coûte sa livraison à Paris ?"}
+	
+La commande C-101 contient un pneu 700x32 et est déjà en statut "expédiée". Le coût de la livraison à Paris pour ce colis de 0,9 kg est de 8,15 euros.
+	
+{"dataset_item_id":"livraison-C-101-Paris","dataset_id":"cmy1xc4y6000pof07pzmz4wiu","experiment_run_name":"consigne v3","experiment_name":"consigne-atelier","scope.attributes.public_key":"cmy1x4spq0009of0751qckl2v","scope.version":"5.3.0","scope.name":"langfuse-sdk","resourceAttributes.service.name":"unknown_service:python","resourceAttributes.service.instance.id":"1c5b5b55-18c9-47cb-871f-4545d9b00ae0","resourceAttributes.telemetry.sdk.version":"1.46.2","resourceAttributes.telemetry.sdk.name":"opentelemetry","resourceAttributes.telemetry.sdk.language":"python"}
+	
+default
+	
+2.24s
+	
+—
+	
+—
+No value
+	
+	
+—
+No value
+	
+sdk-experiment
+	
+	
+
+
+	
+2026-12-24 20:18:39
+	
+	
+experiment-item-run
+	
+experiment-item-run
+	
+{"question": "Où en est la commande C-102, et combien coûte sa livraison à Lyon ?"}
+	
+La commande C-102 contient une roue avant au prix de 119,00 € et est actuellement en préparation. Le coût de la livraison à Lyon pour ce poids est de 12,20 €.
+	
+{"dataset_item_id":"livraison-C-102-Lyon","dataset_id":"cmy1xc4y6000pof07pzmz4wiu","experiment_run_name":"consigne v3","experiment_name":"consigne-atelier","scope.attributes.public_key":"cmy1x4spq0009of0751qckl2v","scope.version":"5.3.0","scope.name":"langfuse-sdk","resourceAttributes.service.name":"unknown_service:python","resourceAttributes.service.instance.id":"1c5b5b55-18c9-47cb-871f-4545d9b00ae0","resourceAttributes.telemetry.sdk.version":"1.46.2","resourceAttributes.telemetry.sdk.name":"opentelemetry","resourceAttributes.telemetry.sdk.language":"python"}
+	
+default
+	
+2.20s
+	
+—
+	
+—
+No value
+	
+	
+—
+No value
+	
+sdk-experiment
+	
+	
+
+
+	
+2026-12-24 20:18:37
+	
+	
+experiment-item-run
+	
+experiment-item-run
+	
+{"question": "Où en est la commande C-102, et combien coûte sa livraison à Paris ?"}
+	
+La commande C-102 est une roue avant de 2,4 kg en préparation. Le coût de la livraison à Paris est de 13,40 euros.
+	
+{"dataset_item_id":"livraison-C-102-Paris","dataset_id":"cmy1xc4y6000pof07pzmz4wiu","experiment_run_name":"consigne v3","experiment_name":"consigne-atelier","scope.attributes.public_key":"cmy1x4spq0009of0751qckl2v","scope.version":"5.3.0","scope.name":"langfuse-sdk","resourceAttributes.service.name":"unknown_service:python","resourceAttributes.service.instance.id":"1c5b5b55-18c9-47cb-871f-4545d9b00ae0","resourceAttributes.telemetry.sdk.version":"1.46.2","resourceAttributes.telemetry.sdk.name":"opentelemetry","resourceAttributes.telemetry.sdk.language":"python"}
+	
+default
+	
+2.06s
+	
+—
+	
+—
+No value
+	
+	
+—
+No value
+	
+sdk-experiment
+	
+	
+
+
+	
+2026-12-24 20:18:35
+	
+	
+experiment-item-run
+	
+experiment-item-run
+	
+{"question": "Où en est la commande C-103, et combien coûte sa livraison à Lyon ?"}
+	
+La commande C-103 contient une selle confort et est déjà livrée. Le coût de la livraison à Lyon pour ce poids est de 7,10 euros.
+	
+{"dataset_item_id":"livraison-C-103-Lyon","dataset_id":"cmy1xc4y6000pof07pzmz4wiu","experiment_run_name":"consigne v3","experiment_name":"consigne-atelier","scope.attributes.public_key":"cmy1x4spq0009of0751qckl2v","scope.version":"5.3.0","scope.name":"langfuse-sdk","resourceAttributes.service.name":"unknown_service:python","resourceAttributes.service.instance.id":"1c5b5b55-18c9-47cb-871f-4545d9b00ae0","resourceAttributes.telemetry.sdk.version":"1.46.2","resourceAttributes.telemetry.sdk.name":"opentelemetry","resourceAttributes.telemetry.sdk.language":"python"}
+	
+default
+	
+2.03s
+	
+—
+	
+—
+No value
+	
+	
+—
+No value
+	
+sdk-experiment
+	
+	
+
+
+	
+2026-12-24 20:18:32
+	
+	
+experiment-item-run
+	
+experiment-item-run
+	
+{"question": "Où en est la commande C-103, et combien coûte sa livraison à Paris ?"}
+	
+La commande C-103 contient une selle confort et est déjà livrée. Le coût de la livraison à Paris pour ce poids est de 7,45 euros.
+	
+{"dataset_item_id":"livraison-C-103-Paris","dataset_id":"cmy1xc4y6000pof07pzmz4wiu","experiment_run_name":"consigne v3","experiment_name":"consigne-atelier","scope.attributes.public_key":"cmy1x4spq0009of0751qckl2v","scope.version":"5.3.0","scope.name":"langfuse-sdk","resourceAttributes.service.name":"unknown_service:python","resourceAttributes.service.instance.id":"1c5b5b55-18c9-47cb-871f-4545d9b00ae0","resourceAttributes.telemetry.sdk.version":"1.46.2","resourceAttributes.telemetry.sdk.name":"opentelemetry","resourceAttributes.telemetry.sdk.language":"python"}
+	
+default
+	
+2.42s
+	
+—
+	
+—
+No value
+	
+	
+—
+No value
+	
+sdk-experiment
+	
+	
+
+
+	
+2026-12-24 20:16:18
+	
+	
+experiment-item-run
+	
+experiment-item-run
+	
+{"question": "Où en est la commande C-101, et combien coûte sa livraison à Lyon ?"}
+	
+La commande C-101 pour un pneu 700x32 est expédiée et pèse 0,9 kg. Le coût de la livraison à Lyon pour ce poids est de 4,50 euros.
+	
+{"dataset_item_id":"livraison-C-101-Lyon","dataset_id":"cmy1xc4y6000pof07pzmz4wiu","experiment_run_name":"consigne v2","experiment_name":"consigne-atelier","scope.attributes.public_key":"cmy1x4spq0009of0751qckl2v","scope.version":"5.3.0","scope.name":"langfuse-sdk","resourceAttributes.service.name":"unknown_service:python","resourceAttributes.service.instance.id":"31c2b417-1574-4a56-b4e7-160bbcc093d3","resourceAttributes.telemetry.sdk.version":"1.46.2","resourceAttributes.telemetry.sdk.name":"opentelemetry","resourceAttributes.telemetry.sdk.language":"python"}
+	
+default
+	
+2.00s
+	
+—
+	
+—
+No value
+	
+	
+—
+No value
+	
+sdk-experiment
+	
+	
+
+
+	
+2026-12-24 20:16:16
+	
+	
+experiment-item-run
+	
+experiment-item-run
+	
+{"question": "Où en est la commande C-101, et combien coûte sa livraison à Paris ?"}
+	
+La commande C-101 est expédiée et contient un pneu 700x32 pesant 0,9 kg. Le coût de la livraison à Paris pour ce poids est de 4,50 euros.
+	
+{"dataset_item_id":"livraison-C-101-Paris","dataset_id":"cmy1xc4y6000pof07pzmz4wiu","experiment_run_name":"consigne v2","experiment_name":"consigne-atelier","scope.attributes.public_key":"cmy1x4spq0009of0751qckl2v","scope.version":"5.3.0","scope.name":"langfuse-sdk","resourceAttributes.service.name":"unknown_service:python","resourceAttributes.service.instance.id":"31c2b417-1574-4a56-b4e7-160bbcc093d3","resourceAttributes.telemetry.sdk.version":"1.46.2","resourceAttributes.telemetry.sdk.name":"opentelemetry","resourceAttributes.telemetry.sdk.language":"python"}
+	
+default
+	
+2.26s
+	
+—
+	
+—
+No value
+	
+	
+—
+No value
+	
+sdk-experiment
+	
+	
+
+
+	
+2026-12-24 20:16:14
+	
+	
+experiment-item-run
+	
+experiment-item-run
+	
+{"question": "Où en est la commande C-102, et combien coûte sa livraison à Lyon ?"}
+	
+La commande C-102 est en préparation pour une roue avant pesant 2,4 kg. La livraison de cet article à Lyon coûte 4,50 euros.
+	
+{"dataset_item_id":"livraison-C-102-Lyon","dataset_id":"cmy1xc4y6000pof07pzmz4wiu","experiment_run_name":"consigne v2","experiment_name":"consigne-atelier","scope.attributes.public_key":"cmy1x4spq0009of0751qckl2v","scope.version":"5.3.0","scope.name":"langfuse-sdk","resourceAttributes.service.name":"unknown_service:python","resourceAttributes.service.instance.id":"31c2b417-1574-4a56-b4e7-160bbcc093d3","resourceAttributes.telemetry.sdk.version":"1.46.2","resourceAttributes.telemetry.sdk.name":"opentelemetry","resourceAttributes.telemetry.sdk.language":"python"}
+	
+default
+	
+2.02s
+	
+—
+	
+—
+No value
+	
+	
+—
+No value
+	
+sdk-experiment
+	
+	
+
+
+	
+2026-12-24 20:16:12
+	
+	
+experiment-item-run
+	
+experiment-item-run
+	
+{"question": "Où en est la commande C-102, et combien coûte sa livraison à Paris ?"}
+	
+La commande C-102 est en préparation et concerne une roue avant. Le prix de la livraison à Paris pour ce poids est de 5,20 euros.
+	
+{"dataset_item_id":"livraison-C-102-Paris","dataset_id":"cmy1xc4y6000pof07pzmz4wiu","experiment_run_name":"consigne v2","experiment_name":"consigne-atelier","scope.attributes.public_key":"cmy1x4spq0009of0751qckl2v","scope.version":"5.3.0","scope.name":"langfuse-sdk","resourceAttributes.service.name":"unknown_service:python","resourceAttributes.service.instance.id":"31c2b417-1574-4a56-b4e7-160bbcc093d3","resourceAttributes.telemetry.sdk.version":"1.46.2","resourceAttributes.telemetry.sdk.name":"opentelemetry","resourceAttributes.telemetry.sdk.language":"python"}
+	
+default
+	
+1.92s
+	
+—
+	
+—
+No value
+	
+	
+—
+No value
+	
+sdk-experiment
+	
+	
+
+
+	
+2026-12-24 20:16:10
+	
+	
+experiment-item-run
+	
+experiment-item-run
+	
+{"question": "Où en est la commande C-103, et combien coûte sa livraison à Lyon ?"}
+	
+La commande C-103 pour une selle confort est déjà livrée. Le prix de la livraison à Lyon pour ce poids de 0,7 kg est de 4,20 euros.
+	
+{"dataset_item_id":"livraison-C-103-Lyon","dataset_id":"cmy1xc4y6000pof07pzmz4wiu","experiment_run_name":"consigne v2","experiment_name":"consigne-atelier","scope.attributes.public_key":"cmy1x4spq0009of0751qckl2v","scope.version":"5.3.0","scope.name":"langfuse-sdk","resourceAttributes.service.name":"unknown_service:python","resourceAttributes.service.instance.id":"31c2b417-1574-4a56-b4e7-160bbcc093d3","resourceAttributes.telemetry.sdk.version":"1.46.2","resourceAttributes.telemetry.sdk.name":"opentelemetry","resourceAttributes.telemetry.sdk.language":"python"}
+	
+default
+	
+1.92s
+	
+—
+	
+—
+No value
+	
+	
+—
+No value
+	
+sdk-experiment
+	
+	
+
+
+	
+2026-12-24 20:16:07
+	
+	
+experiment-item-run
+	
+experiment-item-run
+	
+{"question": "Où en est la commande C-103, et combien coûte sa livraison à Paris ?"}
+	
+La commande C-103 pour une selle confort est déjà livrée. Son poids de 0,7 kg fait que la livraison à Paris coûte 4,50 euros.
+	
+{"dataset_item_id":"livraison-C-103-Paris","dataset_id":"cmy1xc4y6000pof07pzmz4wiu","experiment_run_name":"consigne v2","experiment_name":"consigne-atelier","scope.attributes.public_key":"cmy1x4spq0009of0751qckl2v","scope.version":"5.3.0","scope.name":"langfuse-sdk","resourceAttributes.service.name":"unknown_service:python","resourceAttributes.service.instance.id":"31c2b417-1574-4a56-b4e7-160bbcc093d3","resourceAttributes.telemetry.sdk.version":"1.46.2","resourceAttributes.telemetry.sdk.name":"opentelemetry","resourceAttributes.telemetry.sdk.language":"python"}
+	
+default
+	
+2.42s
+	
+—
+	
+—
+No value
+	
+	
+—
+No value
+	
+sdk-experiment
+	
+	
+
+
+	
+2026-12-24 20:16:01
+	
+	
+experiment-item-run
+	
+experiment-item-run
+	
+{"question": "Où en est la commande C-101, et combien coûte sa livraison à Lyon ?"}
+	
+La commande C-101 pour un pneu 700x32 est expédiée. Sa livraison à Lyon coûte 9,50 euros.
+	
+{"dataset_item_id":"livraison-C-101-Lyon","dataset_id":"cmy1xc4y6000pof07pzmz4wiu","experiment_run_name":"consigne v1","experiment_name":"consigne-atelier","scope.attributes.public_key":"cmy1x4spq0009of0751qckl2v","scope.version":"5.3.0","scope.name":"langfuse-sdk","resourceAttributes.service.name":"unknown_service:python","resourceAttributes.service.instance.id":"cd4e8db0-5202-463d-b71d-53b7c1f92066","resourceAttributes.telemetry.sdk.version":"1.46.2","resourceAttributes.telemetry.sdk.name":"opentelemetry","resourceAttributes.telemetry.sdk.language":"python"}
+	
+default
+	
+3.44s
+	
+—
+	
+—
+No value
+	
+	
+—
+No value
+	
+sdk-experiment
+	
+	
+
+
+	
+2026-12-24 20:15:58
+	
+	
+experiment-item-run
+	
+experiment-item-run
+	
+{"question": "Où en est la commande C-101, et combien coûte sa livraison à Paris ?"}
+	
+La commande C-101 pour un pneu 700x32 est déjà expédiée. La livraison à Paris pour ce poids de 0,9 kg coûte 10,25 euros.
+	
+{"dataset_item_id":"livraison-C-101-Paris","dataset_id":"cmy1xc4y6000pof07pzmz4wiu","experiment_run_name":"consigne v1","experiment_name":"consigne-atelier","scope.attributes.public_key":"cmy1x4spq0009of0751qckl2v","scope.version":"5.3.0","scope.name":"langfuse-sdk","resourceAttributes.service.name":"unknown_service:python","resourceAttributes.service.instance.id":"cd4e8db0-5202-463d-b71d-53b7c1f92066","resourceAttributes.telemetry.sdk.version":"1.46.2","resourceAttributes.telemetry.sdk.name":"opentelemetry","resourceAttributes.telemetry.sdk.language":"python"}
+	
+default
+	
+3.70s
+	
+—
+	
+—
+No value
+	
+	
+—
+No value
+	
+sdk-experiment
+	
+	
+
+
+	
+2026-12-24 20:15:54
+	
+	
+experiment-item-run
+	
+experiment-item-run
+	
+{"question": "Où en est la commande C-102, et combien coûte sa livraison à Lyon ?"}
+	
+La commande C-102 concerne une roue avant de 2,4 kg qui est actuellement en préparation. La livraison de cet article à Lyon coûtera 12,50 euros.
+	
+{"dataset_item_id":"livraison-C-102-Lyon","dataset_id":"cmy1xc4y6000pof07pzmz4wiu","experiment_run_name":"consigne v1","experiment_name":"consigne-atelier","scope.attributes.public_key":"cmy1x4spq0009of0751qckl2v","scope.version":"5.3.0","scope.name":"langfuse-sdk","resourceAttributes.service.name":"unknown_service:python","resourceAttributes.service.instance.id":"cd4e8db0-5202-463d-b71d-53b7c1f92066","resourceAttributes.telemetry.sdk.version":"1.46.2","resourceAttributes.telemetry.sdk.name":"opentelemetry","resourceAttributes.telemetry.sdk.language":"python"}
+	
+default
+	
+3.58s
+	
+—
+	
+—
+No value
+	
+	
+—
+No value
+	
+sdk-experiment
+	
+	
+
+
+	
+2026-12-24 20:15:50
+	
+	
+experiment-item-run
+	
+experiment-item-run
+	
+{"question": "Où en est la commande C-102, et combien coûte sa livraison à Paris ?"}
+	
+La commande C-102, qui concerne une roue avant au prix de 119 euros et pèse 2,4 kg, est actuellement en préparation. La livraison de ce colis à Paris coûterait 13,75 euros.
+	
+{"dataset_item_id":"livraison-C-102-Paris","dataset_id":"cmy1xc4y6000pof07pzmz4wiu","experiment_run_name":"consigne v1","experiment_name":"consigne-atelier","scope.attributes.public_key":"cmy1x4spq0009of0751qckl2v","scope.version":"5.3.0","scope.name":"langfuse-sdk","resourceAttributes.service.name":"unknown_service:python","resourceAttributes.service.instance.id":"cd4e8db0-5202-463d-b71d-53b7c1f92066","resourceAttributes.telemetry.sdk.version":"1.46.2","resourceAttributes.telemetry.sdk.name":"opentelemetry","resourceAttributes.telemetry.sdk.language":"python"}
+	
+default
+	
+3.91s
+	
+—
+	
+—
+No value
+	
+	
+—
+No value
+	
+sdk-experiment
+	
+	
+
+
+	
+2026-12-24 20:15:47
+	
+	
+experiment-item-run
+	
+experiment-item-run
+	
+{"question": "Où en est la commande C-103, et combien coûte sa livraison à Lyon ?"}
+	
+La commande C-103 pour une selle confort est déjà livrée. Sa livraison à Lyon coûte 9,50 euros.
+	
+{"dataset_item_id":"livraison-C-103-Lyon","dataset_id":"cmy1xc4y6000pof07pzmz4wiu","experiment_run_name":"consigne v1","experiment_name":"consigne-atelier","scope.attributes.public_key":"cmy1x4spq0009of0751qckl2v","scope.version":"5.3.0","scope.name":"langfuse-sdk","resourceAttributes.service.name":"unknown_service:python","resourceAttributes.service.instance.id":"cd4e8db0-5202-463d-b71d-53b7c1f92066","resourceAttributes.telemetry.sdk.version":"1.46.2","resourceAttributes.telemetry.sdk.name":"opentelemetry","resourceAttributes.telemetry.sdk.language":"python"}
+	
+default
+	
+3.27s
+	
+—
+	
+—
+No value
+	
+	
+—
+No value
+	
+sdk-experiment
+	
+	
+
+
+	
+2026-12-24 20:15:43
+	
+	
+experiment-item-run
+	
+experiment-item-run
+	
+{"question": "Où en est la commande C-103, et combien coûte sa livraison à Paris ?"}
+	
+La commande C-103, qui concerne une selle confort, est déjà livrée. Le coût de la livraison pour ce poids à Paris est de 7,45 euros.
+	
+{"dataset_item_id":"livraison-C-103-Paris","dataset_id":"cmy1xc4y6000pof07pzmz4wiu","experiment_run_name":"consigne v1","experiment_name":"consigne-atelier","scope.attributes.public_key":"cmy1x4spq0009of0751qckl2v","scope.version":"5.3.0","scope.name":"langfuse-sdk","resourceAttributes.service.name":"unknown_service:python","resourceAttributes.service.instance.id":"cd4e8db0-5202-463d-b71d-53b7c1f92066","resourceAttributes.telemetry.sdk.version":"1.46.2","resourceAttributes.telemetry.sdk.name":"opentelemetry","resourceAttributes.telemetry.sdk.language":"python"}
+	
+default
+	
+3.63s
+	
+—
+	
+—
+No value
+	
+	
+—
+No value
+	
+sdk-experiment
+	
+	
+
+
+	
+2026-12-24 20:14:04
+	
+	
+experiment-item-run
+	
+experiment-item-run
+	
+{"question": "Combien coûte la livraison de la commande C-101 à Lyon ?"}
+	
+La livraison de la commande C-101 (un pneu 700x32) à Lyon coûte 7,70 €.
+	
+{"dataset_item_id":"livraison-C-101-Lyon","dataset_id":"cmy1xc4y6000pof07pzmz4wiu","experiment_run_name":"consigne v1","experiment_name":"consigne-atelier","scope.attributes.public_key":"cmy1x4spq0009of0751qckl2v","scope.version":"5.3.0","scope.name":"langfuse-sdk","resourceAttributes.service.name":"unknown_service:python","resourceAttributes.service.instance.id":"e17085f6-9db7-4ecd-ac73-d58c026a55f1","resourceAttributes.telemetry.sdk.version":"1.46.2","resourceAttributes.telemetry.sdk.name":"opentelemetry","resourceAttributes.telemetry.sdk.language":"python"}
+	
+default
+	
+4.63s
+	
+—
+	
+—
+No value
+	
+	
+—
+No value
+	
+sdk-experiment
+	
+	
+
+
+	
+2026-12-24 20:14:00
+	
+	
+experiment-item-run
+	
+experiment-item-run
+	
+{"question": "Combien coûte la livraison de la commande C-101 à Paris ?"}
+	
+La livraison de la commande C-101 (un pneu 700x32) à Paris coûte 8,15 €.
+	
+{"dataset_item_id":"livraison-C-101-Paris","dataset_id":"cmy1xc4y6000pof07pzmz4wiu","experiment_run_name":"consigne v1","experiment_name":"consigne-atelier","scope.attributes.public_key":"cmy1x4spq0009of0751qckl2v","scope.version":"5.3.0","scope.name":"langfuse-sdk","resourceAttributes.service.name":"unknown_service:python","resourceAttributes.service.instance.id":"e17085f6-9db7-4ecd-ac73-d58c026a55f1","resourceAttributes.telemetry.sdk.version":"1.46.2","resourceAttributes.telemetry.sdk.name":"opentelemetry","resourceAttributes.telemetry.sdk.language":"python"}
+	
+default
+	
+4.66s
+	
+—
+	
+—
+No value
+	
+	
+—
+No value
+	
+sdk-experiment
+	
+	
+
+
+	
+2026-12-24 20:13:55
+	
+	
+experiment-item-run
+	
+experiment-item-run
+	
+{"question": "Combien coûte la livraison de la commande C-102 à Lyon ?"}
+	
+La livraison de la commande C-102 (une roue avant pesant 2,4 kg) à Lyon coûte 12,20 euros.
+	
+{"dataset_item_id":"livraison-C-102-Lyon","dataset_id":"cmy1xc4y6000pof07pzmz4wiu","experiment_run_name":"consigne v1","experiment_name":"consigne-atelier","scope.attributes.public_key":"cmy1x4spq0009of0751qckl2v","scope.version":"5.3.0","scope.name":"langfuse-sdk","resourceAttributes.service.name":"unknown_service:python","resourceAttributes.service.instance.id":"e17085f6-9db7-4ecd-ac73-d58c026a55f1","resourceAttributes.telemetry.sdk.version":"1.46.2","resourceAttributes.telemetry.sdk.name":"opentelemetry","resourceAttributes.telemetry.sdk.language":"python"}
+	
+default
+	
+4.93s
+	
+—
+	
+—
+No value
+	
+	
+—
+No value
+	
+sdk-experiment
+	
+	
+
+
+	
+2026-12-24 20:13:50
+	
+	
+experiment-item-run
+	
+experiment-item-run
+	
+{"question": "Combien coûte la livraison de la commande C-102 à Paris ?"}
+	
+La livraison de la commande C-102 (une roue avant pesant 2,4 kg) à Paris coûte 13,40 euros.
+	
+{"dataset_item_id":"livraison-C-102-Paris","dataset_id":"cmy1xc4y6000pof07pzmz4wiu","experiment_run_name":"consigne v1","experiment_name":"consigne-atelier","scope.attributes.public_key":"cmy1x4spq0009of0751qckl2v","scope.version":"5.3.0","scope.name":"langfuse-sdk","resourceAttributes.service.name":"unknown_service:python","resourceAttributes.service.instance.id":"e17085f6-9db7-4ecd-ac73-d58c026a55f1","resourceAttributes.telemetry.sdk.version":"1.46.2","resourceAttributes.telemetry.sdk.name":"opentelemetry","resourceAttributes.telemetry.sdk.language":"python"}
+	
+default
+	
+5.07s
+	
+—
+	
+—
+No value
+	
+	
+—
+No value
+	
+sdk-experiment
+	
+	
+
+
+	
+2026-12-24 20:13:45
+	
+	
+experiment-item-run
+	
+experiment-item-run
+	
+{"question": "Combien coûte la livraison de la commande C-103 à Lyon ?"}
+	
+La livraison de la selle confort (0,7 kg) pour la commande C-103 à Lyon coûte 7,10 €.
+	
+{"dataset_item_id":"livraison-C-103-Lyon","dataset_id":"cmy1xc4y6000pof07pzmz4wiu","experiment_run_name":"consigne v1","experiment_name":"consigne-atelier","scope.attributes.public_key":"cmy1x4spq0009of0751qckl2v","scope.version":"5.3.0","scope.name":"langfuse-sdk","resourceAttributes.service.name":"unknown_service:python","resourceAttributes.service.instance.id":"e17085f6-9db7-4ecd-ac73-d58c026a55f1","resourceAttributes.telemetry.sdk.version":"1.46.2","resourceAttributes.telemetry.sdk.name":"opentelemetry","resourceAttributes.telemetry.sdk.language":"python"}
+	
+default
+	
+4.87s
+	
+—
+	
+—
+No value
+	
+	
+—
+No value
+	
+sdk-experiment
+	
+	
+
+
+	
+2026-12-24 20:13:40
+	
+	
+experiment-item-run
+	
+experiment-item-run
+	
+{"question": "Combien coûte la livraison de la commande C-103 à Paris ?"}
+	
+La livraison de la commande C-103 à Paris coûte 7,45 euros.
+	
+{"dataset_item_id":"livraison-C-103-Paris","dataset_id":"cmy1xc4y6000pof07pzmz4wiu","experiment_run_name":"consigne v1","experiment_name":"consigne-atelier","scope.attributes.public_key":"cmy1x4spq0009of0751qckl2v","scope.version":"5.3.0","scope.name":"langfuse-sdk","resourceAttributes.service.name":"unknown_service:python","resourceAttributes.service.instance.id":"e17085f6-9db7-4ecd-ac73-d58c026a55f1","resourceAttributes.telemetry.sdk.version":"1.46.2","resourceAttributes.telemetry.sdk.name":"opentelemetry","resourceAttributes.telemetry.sdk.language":"python"}
+	
+default
+	
+4.59s
+	
+—
+	
+—
+No value
+	
+	
+—
+No value
+	
+sdk-experiment
+	
+	
+Total 24
+
+Rows per page
+
+50
+Page
+1
+Go to previous page
+Go to next page
+Atelier Vélo
+Go to...
+Ctrl
+K
+Home
+Dashboards
+Observability
+Tracing
+Sessions
+Users
+Topics
+BETA
+Alerts
+Context management
+Skills
+Prompts
+Evaluation
+Playground
+Scores
+Evaluators
+Human annotation
+Datasets
+Experiments
+Infrastructure
+AI Gateway
+Settings
+Book a call
+Support
+CM
+Camille Martin
+v4.105.0 OSS
+Delete Traces
+Close
+
+24 items are selected, spanning 24 unique traces. A trace is always deleted as a whole — if at least one of its observations is selected, all of its observations are deleted with it. This action cannot be undone. Trace deletion happens asynchronously and may take up to 24 hours.
+
+Confirm
+Close
+
+Tracing | Langfuse

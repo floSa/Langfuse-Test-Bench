@@ -1,0 +1,60 @@
+assistant-atelier
+/
+Prompts
+consigne-atelier 
+Duplicate
+Versions
+Metrics
+New version
+# 1
+production
+latest
+Première version
+24/12/2026 20:12:40 by Camille Martin
+# 1
+Première version
+production
+latest
+Add label
+Playground
+Run experiment
+Add comment
+Prompt
+Config
+Linked Generations
+Use Prompt
+Text Prompt
+Tu es l'assistant de l'Atelier Vélo. Utilise les outils pour trouver les faits, n'invente rien. Réponds en français, en deux phrases au plus.
+Atelier Vélo
+Go to...
+Ctrl
+K
+Home
+Dashboards
+Observability
+Tracing
+Sessions
+Users
+Topics
+BETA
+Alerts
+Context management
+Skills
+Prompts
+Evaluation
+Playground
+Scores
+Evaluators
+Human annotation
+Datasets
+Experiments
+Infrastructure
+AI Gateway
+Settings
+Book a call
+Support
+CM
+Camille Martin
+v4.105.0 OSS
+
+Prompts | Langfuse

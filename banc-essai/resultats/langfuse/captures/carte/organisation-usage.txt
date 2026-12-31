@@ -1,0 +1,47 @@
+ADRESSE http://127.0.0.1:3210/organization/cmy1x4o470003of076zc9isqr/settings/usage
+BOUTONS ['Collapse sidebar', '30d Past 30 days', 'Download usage breakdown as CSV', 'Hide assistant-atelier']
+ONGLETS ['By project', 'By type']
+
+Settings
+Account Settings
+General
+Org Settings
+General
+Feature Previews
+LLM Connections
+Models
+Topics
+BETA
+Members
+Groups
+Usage
+Projects
+Usage
+Usage breakdown
+
+7,088 units, daily buckets (UTC)
+
+By project
+By type
+30d
+Past 30 days
+0
+2K
+4K
+6K
+8K
+Nov 24
+Nov 27
+Nov 30
+Dec 2
+Dec 4
+Dec 6
+Dec 8
+Dec 10
+Dec 13
+Dec 16
+Dec 19
+Dec 24
+assistant-atelier (Sum: 7.088K)
+
+Usage is recorded from 2026-12-24 (UTC). Earlier periods show no usage.

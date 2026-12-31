@@ -1,0 +1,102 @@
+assistant-atelier
+Project Settings
+General
+API Keys
+MCP & CLI
+LLM Connections
+Model Definitions
+Scores Configs
+Members
+Groups
+Integrations
+Exports
+Batch Actions
+Audit Logs
+Notifications
+Organization Settings
+Score Configs
+
+Score configs define which scores are available for annotation and API/SDK scoring in your project. Data type cannot be changed after creation. You can edit the name, description, range, and categories where supported. Changes affect future scoring wherever the score config is used.
+
+Columns
+6/8
+Add new score config
+Name
+	
+Data Type
+	
+Range
+	
+Description
+	
+	
+Status
+	
+
+
+open coding
+	
+TEXT
+	
+—
+No value
+	
+—
+No value
+	
+Edit
+	
+Active
+	
+
+
+pass or fail
+	
+CATEGORICAL
+	
+{ "0": "Fail", "1": "Pass" }
+	
+—
+No value
+	
+Edit
+	
+Active
+	
+Rows per page
+50
+Page
+of 1
+Atelier Vélo
+Go to...
+Ctrl
+K
+Home
+Dashboards
+Observability
+Tracing
+Sessions
+Users
+Topics
+BETA
+Alerts
+Context management
+Skills
+Prompts
+Evaluation
+Playground
+Scores
+Evaluators
+Human annotation
+Datasets
+Experiments
+Infrastructure
+AI Gateway
+Settings
+Book a call
+Support
+CM
+Camille Martin
+v4.105.0 OSS
+
+Langfuse

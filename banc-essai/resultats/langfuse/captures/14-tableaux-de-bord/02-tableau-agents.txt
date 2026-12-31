@@ -1,0 +1,138 @@
+assistant-atelier
+/
+Dashboards
+1d
+Past 1 day
+ 
+Env
+default
+sdk-experiment
+Filters
+Add widget
+Agent activity
+
+Tool calls and observation types.
+
+Total Tool Calls
+
+Includes parallel calls within one observation.
+
+50
+Top 20 Called Tools
+
+Counts repeated calls within one observation.
+
+0
+10
+20
+30
+lire_commande
+28
+calculer_livraison
+22
+Observations by Type
+252
+Total
+AGENT
+CHAIN
+EVALUATOR
++3
+Total Tool Calls (over time)
+0
+10
+20
+30
+40
+8 PM
+10 PM
+12 AM
+2 AM
+4 AM
+6 AM
+8 AM
+10 AM
+12 PM
+2 PM
+4 PM
+6 PM
+8 PM
+Total Tool Calls (over time)
+Tool reliability
+
+Latency and errors per tool.
+
+P 95 Tool Latency by Tool
+
+Top 20 tools.
+
+···
+···
+···
+···
+···
+···
+···
+···
+Tool Errors by Tool
+
+ERROR level, top 20 tools.
+
+···
+···
+···
+···
+···
+···
+···
+···
+P 95 Latency by Observation Type
+···
+···
+···
+···
+···
+···
+···
+···
+P 95 Tool Latency by Tool (over time)
+···
+···
+···
+···
+···
+···
+···
+···
+Atelier Vélo
+Go to...
+Ctrl
+K
+Home
+Dashboards
+Observability
+Tracing
+Sessions
+Users
+Topics
+BETA
+Alerts
+Context management
+Skills
+Prompts
+Evaluation
+Playground
+Scores
+Evaluators
+Human annotation
+Datasets
+Experiments
+Infrastructure
+AI Gateway
+Settings
+Book a call
+Support
+CM
+Camille Martin
+v4.105.0 OSS
+
+Dashboards | Langfuse

@@ -1,0 +1,100 @@
+assistant-atelier
+Rules 
+New rule
+Evaluators
+Rules
+Search — e.g. quality, enabled:true, creator:API
+Press Enter or Space to edit values. Use Left and Right Arrow to return to the query.
+My Views
+0
+Columns
+10/11
+Filters
+Name
+Creator
+Enabled
+Enabled
+Disabled
+									
+
+	
+Name
+	
+Enabled
+	
+Cost (7d)
+	
+Evaluators
+	
+Filters
+	
+Sampling
+	
+Created by
+	
+Updated at
+	
+Actions
+
+
+	
+isRootObservation = true
+	
+	
+—
+No value
+	
+politesse-juge
+	
+isRootObservation = true
+	
+100%
+	
+Camille Martin
+	
+6 minutes ago
+	
+View traces
+
+Rows per page
+
+50
+Page
+of 1
+Go to first page
+Go to previous page
+Go to next page
+Go to last page
+Atelier Vélo
+Go to...
+Ctrl
+K
+Home
+Dashboards
+Observability
+Tracing
+Sessions
+Users
+Topics
+BETA
+Alerts
+Context management
+Skills
+Prompts
+Evaluation
+Playground
+Scores
+Evaluators
+Human annotation
+Datasets
+Experiments
+Infrastructure
+AI Gateway
+Settings
+Book a call
+Support
+CM
+Camille Martin
+v4.105.0 OSS
+
+Evaluators | Langfuse

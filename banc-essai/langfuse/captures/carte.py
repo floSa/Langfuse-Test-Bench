@@ -17,11 +17,11 @@ PAGES = {
     "evaluators": PROJET + "/evals", "human-annotation": PROJET + "/annotation-queues",
     "datasets": PROJET + "/datasets", "experiments": PROJET + "/experiments",
     **{f"projet-{n}": f"{PROJET}/settings/{n}" for n in (
-        "api-keys", "mcp", "llm-connections", "models", "scores", "members", "groups", "integrations", "exports",
+        "api-keys", "developer-tools", "llm-connections", "models", "scores", "members", "groups", "integrations", "exports",
         "batch-actions", "audit-logs", "notifications")},
     "projet-general": PROJET + "/settings",
     "organisation": ORG, "organisation-reglages": ORG + "/settings",
-    **{f"organisation-{n}": f"{ORG}/settings/{n}" for n in ("members", "groups", "api-keys", "sso", "projects", "audit-logs", "ai-features")},
+    **{f"organisation-{n}": f"{ORG}/settings/{n}" for n in ("feature-previews", "llm-connections", "models", "topics", "members", "groups", "usage")},
     "passerelle": ORG + "/ai-gateway", "compte": "/account/settings",
 }
 

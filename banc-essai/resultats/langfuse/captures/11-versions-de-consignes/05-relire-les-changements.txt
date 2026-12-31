@@ -1,0 +1,83 @@
+assistant-atelier
+/
+Prompts
+/
+consigne-atelier
+/
+New version
+consigne-atelier — New version 
+
+Prompts are immutable in Langfuse. To update a prompt, create a new version.
+
+Prompt
+
+Define your prompt template. You can use {{variable}} to insert variables into your prompt. Note: Variables must be alphabetical characters or underscores. You can also link other text prompts using the plus button.
+
+1
+2
+Tu es l'assistant de l'Atelier Vélo. Utilise les outils pour trouver les faits, n'invente rien. Réponds en français, en deux phrases au plus.
+Appelle un seul outil à la fois : lis d'abord la commande, puis calcule la livraison avec le poids lu dans cette commande.
+Add prompt reference
+Config
+
+Arbitrary JSON configuration that is available on the prompt. Use this to track LLM parameters, function definitions, or any other metadata.
+
+1
+{}
+Set the "production" label
+Commit message
+
+Provide information about the changes made in this version. Helps maintain a clear history of prompt iterations.
+
+Review changes
+Save new prompt version
+Atelier Vélo
+Go to...
+Ctrl
+K
+Home
+Dashboards
+Observability
+Tracing
+Sessions
+Users
+Topics
+BETA
+Alerts
+Context management
+Skills
+Prompts
+Evaluation
+Playground
+Scores
+Evaluators
+Human annotation
+Datasets
+Experiments
+Infrastructure
+AI Gateway
+Settings
+Book a call
+Support
+CM
+Camille Martin
+v4.105.0 OSS
+Review Prompt Changes
+Close
+
+consigne-atelier
+
+Content
+Previous content (v1)
+New content (draft)
+Tu es l'assistant de l'Atelier Vélo. Utilise les outils pour trouver les faits, n'invente rien. Réponds en français, en deux phrases au plus.
+
+Tu es l'assistant de l'Atelier Vélo. Utilise les outils pour trouver les faits, n'invente rien. Réponds en français, en deux phrases au plus.
+Appelle un seul outil à la fois : lis d'abord la commande, puis calcule la livraison avec le poids lu dans cette commande.
+Config
+No changes
+
+Cancel
+Save new version
+
+Prompts | Langfuse

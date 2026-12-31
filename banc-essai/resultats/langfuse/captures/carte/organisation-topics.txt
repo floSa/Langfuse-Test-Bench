@@ -1,0 +1,29 @@
+ADRESSE http://127.0.0.1:3210/organization/cmy1x4o470003of076zc9isqr/settings/topics
+BOUTONS ['Collapse sidebar', 'Save changes']
+ONGLETS []
+
+Settings
+Account Settings
+General
+Org Settings
+General
+Feature Previews
+LLM Connections
+Models
+Topics
+BETA
+Members
+Groups
+Usage
+Projects
+Models
+
+By default, each project chooses its own Topics models. Turn this on to use the same organization models in every project.
+
+Manage models for all projects
+Live map limits
+Maximum sampling rate (%)
+
+Live maps in every project sample at most this share of matching traces. Leave blank for no limit.
+
+Save changes

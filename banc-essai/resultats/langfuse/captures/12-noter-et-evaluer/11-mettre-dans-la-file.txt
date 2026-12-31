@@ -1,0 +1,96 @@
+assistant-atelier
+/
+Traces
+Trace
+Session
+b7121ab6790849157d7963d1895ef337
+Add to
+Annotate
+Comment
+2.18s
+1k tokens
+user:
+cliente-17
+boutique
+Trace
+Messages
+Tree
+Timeline
+Graph
+agent-maison
+2.18s
+OpenAI-generation
+1.09s
+471 tokens
+OpenAI-generation
+1.09s
+568 tokens
+lire_commande
+agent-maison
+Add to
+Annotate
+Comment
+2026-12-24 19:57:35.009
+2.18s
+1k tokens
+Preview
+Metadata
+Scores
+Log View
+Formatted
+Raw
+Input
+Path	Value
+args
+	
+["Bonjour, où en est ma commande C-101 ?"]
+
+
+kwargs
+	
+
+
+historique
+	
+empty list
+Output
+
+Votre commande C-101 pour un pneu 700x32 est expédiée. Le poids de l'article est de 0,9 kg.
+
+Atelier Vélo
+Go to...
+Ctrl
+K
+Home
+Dashboards
+Observability
+Tracing
+Sessions
+Users
+Topics
+BETA
+Alerts
+Context management
+Skills
+Prompts
+Evaluation
+Playground
+Scores
+Evaluators
+Human annotation
+Datasets
+Experiments
+Infrastructure
+AI Gateway
+Settings
+Book a call
+Support
+CM
+Camille Martin
+v4.105.0 OSS
+Dataset
+Annotation queue
+reponses-a-relire
+Create new queue
+
+Langfuse

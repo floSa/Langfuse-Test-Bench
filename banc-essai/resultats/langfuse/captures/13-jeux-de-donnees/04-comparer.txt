@@ -1,0 +1,225 @@
+assistant-atelier
+/
+Experiments
+Baseline
+consigne v3 à 20:21
+Compare
+consigne v2 à 20:20
++1
+Auto-select comparison
+Search — e.g. level:ERROR, scores.quality:>0.8
+Press Enter or Space to edit values. Use Left and Right Arrow to return to the query.
+My Views
+0
+Display
+Columns
+3/10
+Filters
+Show only active
+
+No active filters.
+
+Add filter
+				
+
+	
+Input
+	
+consigne v3 à 20:21
+Baseline
+SUMMARY · this page (6 items)
+prix_juste
+100% true
+	
+consigne v2 à 20:20
+Comp
+17% true
+-0.83
+↗ 0
+↘ 5
+	
+consigne v1 à 20:20
+Comp
+17% true
+-0.83
+↗ 0
+↘ 5
+
+
+	
+{1 Items
+question: "Où en est la commande C-101, et combien coûte sa livraison à Lyon ?"
+}
+	
+Annotate
+SCORES
+prix_juste
+true
+	
+Annotate
+SCORES
+prix_juste
+false
+↻
+	
+Annotate
+SCORES
+prix_juste
+false
+↻
+
+
+	
+{1 Items
+question: "Où en est la commande C-101, et combien coûte sa livraison à Paris ?"
+}
+	
+Annotate
+SCORES
+prix_juste
+true
+	
+Annotate
+SCORES
+prix_juste
+false
+↻
+	
+Annotate
+SCORES
+prix_juste
+false
+↻
+
+
+	
+{1 Items
+question: "Où en est la commande C-102, et combien coûte sa livraison à Lyon ?"
+}
+	
+Annotate
+SCORES
+prix_juste
+true
+	
+Annotate
+SCORES
+prix_juste
+false
+↻
+	
+Annotate
+SCORES
+prix_juste
+false
+↻
+
+
+	
+{1 Items
+question: "Où en est la commande C-102, et combien coûte sa livraison à Paris ?"
+}
+	
+Annotate
+SCORES
+prix_juste
+true
+	
+Annotate
+SCORES
+prix_juste
+false
+↻
+	
+Annotate
+SCORES
+prix_juste
+false
+↻
+
+
+	
+{1 Items
+question: "Où en est la commande C-103, et combien coûte sa livraison à Lyon ?"
+}
+	
+Annotate
+SCORES
+prix_juste
+true
+	
+Annotate
+SCORES
+prix_juste
+false
+↻
+	
+Annotate
+SCORES
+prix_juste
+false
+↻
+
+
+	
+{1 Items
+question: "Où en est la commande C-103, et combien coûte sa livraison à Paris ?"
+}
+	
+Annotate
+SCORES
+prix_juste
+true
+	
+Annotate
+SCORES
+prix_juste
+true
+	
+Annotate
+SCORES
+prix_juste
+true
+
+Rows per page
+
+20
+Page
+of 1
+Go to first page
+Go to previous page
+Go to next page
+Go to last page
+Atelier Vélo
+Go to...
+Ctrl
+K
+Home
+Dashboards
+Observability
+Tracing
+Sessions
+Users
+Topics
+BETA
+Alerts
+Context management
+Skills
+Prompts
+Evaluation
+Playground
+Scores
+Evaluators
+Human annotation
+Datasets
+Experiments
+Infrastructure
+AI Gateway
+Settings
+Book a call
+Support
+CM
+Camille Martin
+v4.105.0 OSS
+
+Experiments | Langfuse

@@ -1,0 +1,195 @@
+assistant-atelier
+/
+Datasets
+/
+livraisons
+livraisons
+New item
+Upload CSV
+Items
+Experiments
+Search — e.g. item ID, content:"refund policy", metadata.region:=eu
+Press Enter or Space to edit values. Use Left and Right Arrow to return to the query.
+Filters
+Columns
+8/8
+							
+
+Item id
+	
+Source
+	
+Status
+	
+Created At
+	
+Input
+	
+Expected Output
+	
+Metadata
+	
+Actions
+
+
+livraison-C-103-Paris
+	
+	
+Active
+	
+2026-12-24 20:15:14
+	
+{1 Items
+question: "Où en est la commande C-103, et combien coûte sa livraison à Paris ?"
+}
+	
+{1 Items
+prix: 7.45
+}
+	
+—
+No value
+	
+
+
+livraison-C-103-Lyon
+	
+	
+Active
+	
+2026-12-24 20:15:14
+	
+{1 Items
+question: "Où en est la commande C-103, et combien coûte sa livraison à Lyon ?"
+}
+	
+{1 Items
+prix: 7.1
+}
+	
+—
+No value
+	
+
+
+livraison-C-102-Paris
+	
+	
+Active
+	
+2026-12-24 20:15:14
+	
+{1 Items
+question: "Où en est la commande C-102, et combien coûte sa livraison à Paris ?"
+}
+	
+{1 Items
+prix: 13.4
+}
+	
+—
+No value
+	
+
+
+livraison-C-102-Lyon
+	
+	
+Active
+	
+2026-12-24 20:15:14
+	
+{1 Items
+question: "Où en est la commande C-102, et combien coûte sa livraison à Lyon ?"
+}
+	
+{1 Items
+prix: 12.2
+}
+	
+—
+No value
+	
+
+
+livraison-C-101-Paris
+	
+	
+Active
+	
+2026-12-24 20:15:14
+	
+{1 Items
+question: "Où en est la commande C-101, et combien coûte sa livraison à Paris ?"
+}
+	
+{1 Items
+prix: 8.15
+}
+	
+—
+No value
+	
+
+
+livraison-C-101-Lyon
+	
+	
+Active
+	
+2026-12-24 20:15:14
+	
+{1 Items
+question: "Où en est la commande C-101, et combien coûte sa livraison à Lyon ?"
+}
+	
+{1 Items
+prix: 7.7
+}
+	
+—
+No value
+	
+
+Rows per page
+
+50
+Page
+of 1
+Go to first page
+Go to previous page
+Go to next page
+Go to last page
+Atelier Vélo
+Go to...
+Ctrl
+K
+Home
+Dashboards
+Observability
+Tracing
+Sessions
+Users
+Topics
+BETA
+Alerts
+Context management
+Skills
+Prompts
+Evaluation
+Playground
+Scores
+Evaluators
+Human annotation
+Datasets
+Experiments
+Infrastructure
+AI Gateway
+Settings
+Book a call
+Support
+CM
+Camille Martin
+v4.105.0 OSS
+
+Datasets | Langfuse

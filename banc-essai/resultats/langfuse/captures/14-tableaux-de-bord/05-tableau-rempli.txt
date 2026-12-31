@@ -1,0 +1,70 @@
+assistant-atelier
+/
+Dashboards
+1d
+Past 1 day
+ 
+Env
+default
+sdk-experiment
+Filters
+Add widget
+Réponses par nom d'observation
+0
+10
+20
+30
+40
+50
+60
+OpenA…
+lire_…
+agent…
+calcu…
+prix_…
+exper…
+exper…
+exper…
+model
+ChatO…
+tools
+agent…
+agent…
+_Pare…
+Patch…
+devis…
+quest…
+devis…
+Atelier Vélo
+Go to...
+Ctrl
+K
+Home
+Dashboards
+Observability
+Tracing
+Sessions
+Users
+Topics
+BETA
+Alerts
+Context management
+Skills
+Prompts
+Evaluation
+Playground
+Scores
+Evaluators
+Human annotation
+Datasets
+Experiments
+Infrastructure
+AI Gateway
+Settings
+Book a call
+Support
+CM
+Camille Martin
+v4.105.0 OSS
+
+Dashboards | Langfuse

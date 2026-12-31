@@ -1,0 +1,102 @@
+assistant-atelier
+/
+Annotation Queues
+/
+reponses-a-relire
+reponses-a-relire: cmy1yhfo4002pof07mbgzcair
+b7121ab6790849157d7963d1895ef337
+Add to
+Comment
+2.18s
+1k tokens
+session
+user:
+cliente-17
+boutique
+Trace
+Messages
+agent-maison
+Add to
+Comment
+2026-12-24 19:57:35.009
+Preview
+Metadata
+Formatted
+Raw
+Input
+Path	Value
+args
+	
+["Bonjour, où en est ma commande C-101 ?"]
+
+
+kwargs
+	
+
+
+historique
+	
+empty list
+Output
+
+Votre commande C-101 pour un pneu 700x32 est expédiée. Le poids de l'article est de 0,9 kg.
+
+Annotate
+Saving…
+Saved
+Could not save
+pass or fail
+Pass
+1
+Fail
+2
+S
+select score
+1
+…
+9
+select option
+1 / 1
+Ctrl
+↵
+complete + next ·
+→
+skip
+?
+shortcuts
+Mark Completed
+Ctrl
+↵
+Atelier Vélo
+Go to...
+Ctrl
+K
+Home
+Dashboards
+Observability
+Tracing
+Sessions
+Users
+Topics
+BETA
+Alerts
+Context management
+Skills
+Prompts
+Evaluation
+Playground
+Scores
+Evaluators
+Human annotation
+Datasets
+Experiments
+Infrastructure
+AI Gateway
+Settings
+Book a call
+Support
+CM
+Camille Martin
+v4.105.0 OSS
+
+Human annotation | Langfuse

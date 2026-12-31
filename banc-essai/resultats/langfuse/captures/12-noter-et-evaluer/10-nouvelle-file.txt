@@ -1,0 +1,64 @@
+assistant-atelier
+Annotation Queues 
+New queue
+Get Started with Annotation Queues
+Annotation queues help you manage manual annotation/labeling for your LLM projects. Create queues, define annotation metrics, and track progress.
+New queue
+Learn More
+Manage scoring workflows
+Create and manage annotation queues to streamline your scoring workflows
+Collaborate with annotators
+Invite team members to annotate and evaluate your LLM outputs. Invite teammates
+Track annotation metrics
+Monitor annotation progress and quality metrics across your team
+Baseline evaluation efforts
+Use annotation data as a baseline to evaluate your other evaluation metrics
+Atelier Vélo
+Go to...
+Ctrl
+K
+Home
+Dashboards
+Observability
+Tracing
+Sessions
+Users
+Topics
+BETA
+Alerts
+Context management
+Skills
+Prompts
+Evaluation
+Playground
+Scores
+Evaluators
+Human annotation
+Datasets
+Experiments
+Infrastructure
+AI Gateway
+Settings
+Book a call
+Support
+CM
+Camille Martin
+v4.105.0 OSS
+New annotation queue
+Close
+Name
+Description (optional)
+Score configs
+Add score
+pass or fail
+Pass
+Fail
+
+Choose the fields annotators will fill in.
+
+Session view
+User assignments
+Cancel
+Create queue
+
+Langfuse

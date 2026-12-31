@@ -1,0 +1,150 @@
+assistant-atelier
+/
+Alerts
+Alert Configuration
+Receive notifications when a metric crosses a threshold. (eg. “sudden cost increase”, “accuracy has dropped”)
+1
+Metric Definition
+Metric
+Observations
+Observations
+Scores (numeric)
+Scores (categorical)
+Scores (boolean)
+Billable units
+Count
+Count
+Uniq
+Sum
+Avg
+Max
+Min
+p50
+p75
+p90
+p95
+p99
+All
+All observations
+Trace Id
+Unique User Ids
+Unique Session Ids
+Latency
+Streaming Latency
+Input Tokens
+Output Tokens
+Total Tokens
+Input Tokens Per Second
+Output Tokens Per Second
+Total Tokens Per Second
+Input Cost
+Output Cost
+Total Cost
+Time To First Token
+Count Scores
+Tool Definitions
+Tool Calls
+Tool Call Invocations
+Cost By Type
+Usage By Type
+Filters
+Where
+Status
+any of
+ERROR
+Add filter
+2
+Alert Conditions
+Trigger when the value is
+above
+above
+above or equal to
+below
+below or equal to
+equal to
+not equal to
+ALERT
+Threshold
+>
+observations
+WARNING
+Threshold
+>
+observations
+Over the past
+5 minutes
+5 minutes
+10 minutes
+15 minutes
+30 minutes
+1 hour
+2 hours
+4 hours
+1 day
+2 days
+1 week
+Advanced Options
+3
+Notifications
+Title
+Add tag
+Automations
+
+Send Alerts to Slack, Webhooks, and GitHub Actions.
+
+Set up Slack, Webhook, and Github Action Automations to Receive Alerts
+
+Automation
+
+Cancel
+Create Alert
+Live Preview
+
+Count of Observations every 5 minutes
+
+0
+0.5
+1
+1.5
+2
+2.5
+3
+Alert
+Dec 24, 6:55:00 PM
+Dec 24, 7:25:00 PM
+Dec 24, 7:45:00 PM
+Dec 24, 8:05:00 PM
+Dec 24, 8:35:00 PM
+Atelier Vélo
+Go to...
+Ctrl
+K
+Home
+Dashboards
+Observability
+Tracing
+Sessions
+Users
+Topics
+BETA
+Alerts
+Context management
+Skills
+Prompts
+Evaluation
+Playground
+Scores
+Evaluators
+Human annotation
+Datasets
+Experiments
+Infrastructure
+AI Gateway
+Settings
+Book a call
+Support
+CM
+Camille Martin
+v4.105.0 OSS
+
+Langfuse

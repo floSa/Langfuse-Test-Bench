@@ -1,0 +1,142 @@
+assistant-atelier
+/
+Prompts
+/
+consigne-atelier
+/
+Metrics
+30d
+Past 30 days
+consigne-atelier 
+Versions
+Metrics
+Columns
+11/11
+										
+
+Version
+	
+Labels
+	
+Median latency
+	
+Median input tokens
+	
+Median output tokens
+	
+Median cost
+	
+Generations count
+	
+Ⓑ prix-juste (api) · Trace
+	
+Ⓑ prix-juste (api) · Generation
+	
+Last used
+	
+First used
+
+
+3
+	
+production
+latest
+	
+0.739s
+	
+576
+	
+36
+	
+$0.000033
+	
+18
+	
+	
+	
+24/12/2026 20:21:11
+	
+24/12/2026 20:21:00
+
+
+2
+	
+	
+0.630s
+	
+561
+	
+32
+	
+$0.000031
+	
+13
+	
+	
+	
+24/12/2026 20:20:57
+	
+24/12/2026 20:20:49
+
+
+1
+	
+	
+0.928s
+	
+531
+	
+45
+	
+$0.000036
+	
+15
+	
+	
+	
+24/12/2026 20:20:46
+	
+24/12/2026 20:13:32
+
+Rows per page
+
+50
+Page
+of 1
+Go to first page
+Go to previous page
+Go to next page
+Go to last page
+Atelier Vélo
+Go to...
+Ctrl
+K
+Home
+Dashboards
+Observability
+Tracing
+Sessions
+Users
+Topics
+BETA
+Alerts
+Context management
+Skills
+Prompts
+Evaluation
+Playground
+Scores
+Evaluators
+Human annotation
+Datasets
+Experiments
+Infrastructure
+AI Gateway
+Settings
+Book a call
+Support
+CM
+Camille Martin
+v4.105.0 OSS
+
+Prompts | Langfuse

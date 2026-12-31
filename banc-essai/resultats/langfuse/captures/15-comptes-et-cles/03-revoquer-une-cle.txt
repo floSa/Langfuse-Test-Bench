@@ -1,0 +1,106 @@
+assistant-atelier
+Project Settings
+General
+API Keys
+MCP & CLI
+LLM Connections
+Model Definitions
+Scores Configs
+Members
+Groups
+Integrations
+Exports
+Batch Actions
+Audit Logs
+Notifications
+Organization Settings
+Project API Keys
+Create new API keys
+.env
+LANGFUSE_SECRET_KEY="sk-lf-..."
+LANGFUSE_PUBLIC_KEY="cmy1x4spq0009of0751qckl2v"
+LANGFUSE_BASE_URL="http://127.0.0.1:3210"
+Name
+	
+Permissions
+	
+Created By
+	
+Public Key
+	
+Secret Key
+	
+Expiration
+	
+Created
+	
+
+
+onboarding-setup-key
+	
+Developer
+63 permissions
+	
+CM
+Camille Martin
+	
+pk-lf-93752823-addf-440c-a2ec-445b46caf61a
+	
+sk-lf-...46e1
+	
+No expiration
+	
+2026-12-24 19:52:23
+	
+
+
+agents-de-camille
+	
+Developer
+63 permissions
+	
+CM
+Camille Martin
+	
+pk-lf-83650e2a-edd3-4d62-be71-2d26099e3371
+	
+sk-lf-...b0da
+	
+No expiration
+	
+2026-12-24 19:54:44
+	
+Atelier Vélo
+Go to...
+Ctrl
+K
+Home
+Dashboards
+Observability
+Tracing
+Sessions
+Users
+Topics
+BETA
+Alerts
+Context management
+Skills
+Prompts
+Evaluation
+Playground
+Scores
+Evaluators
+Human annotation
+Datasets
+Experiments
+Infrastructure
+AI Gateway
+Settings
+Book a call
+Support
+CM
+Camille Martin
+v4.105.0 OSS
+Delete API key
+
+Langfuse

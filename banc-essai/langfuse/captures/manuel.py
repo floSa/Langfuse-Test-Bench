@@ -5,7 +5,7 @@ Les exemples de banc-essai/exemples/ doivent avoir tourné avant : les écrans m
 """
 import sys
 
-from commun_langfuse import RACINE, Langfuse, motif, noeud, ouvrir_trace, racines
+from commun_langfuse import COMPTE, RACINE, Langfuse, motif, noeud, ouvrir_trace, racines
 from playwright.sync_api import sync_playwright
 
 
@@ -532,6 +532,35 @@ def invitation(s):
     s.ecran("02b-invitation-en-attente", [(s.vu("Membership Invites"), "Membership Invites"), (s.vu("noe@atelier-velo.example"), "adresse"), (s.vu("MEMBER").last, "rôle")])
 
 
+def changer_un_role(s):
+    s.aller((RACINE / "donnees/langfuse/organisation.txt").read_text().strip() + "/settings/members")
+    ligne = s.pg.locator("tr").filter(has_text="noe@")
+    ligne.wait_for()
+    role = ligne.locator("[role=combobox]").first
+    role.click()
+    s.pg.wait_for_timeout(700)
+    print([x.inner_text() for x in s.pg.get_by_role("option").all()])
+    s.ecran("07-changer-un-role", [(role, "Organization Role"), (s.pg.get_by_role("option").filter(has_text="Viewer").first, "Viewer")])
+
+
+def supprimer_des_traces(s):
+    """Sélectionne les traces d'expérience et montre la confirmation, sans confirmer."""
+    s.page("/traces")
+    s.pg.wait_for_timeout(2000)
+    champ = s.pg.get_by_role("combobox").or_(s.pg.locator("[contenteditable=true]")).first
+    champ.click()
+    s.pg.keyboard.type(" name:experiment-item-run env:sdk-experiment")
+    s.pg.keyboard.press("Enter")
+    s.pg.keyboard.press("Escape")
+    s.pg.wait_for_timeout(3000)
+    s.pg.mouse.click(465, 307)
+    s.pg.wait_for_timeout(1200)
+    s.ecran("05-supprimer-des-traces", [(champ, "recherche"), (s.vu(motif(r"^\d+ selected$")), "sélection"), (s.bouton("Delete Traces"), "Delete Traces")])
+    s.bouton("Delete Traces").click()
+    s.pg.wait_for_timeout(1000)
+    s.ecran("06-confirmer-la-suppression", [(s.dialogue().get_by_role("button", name=motif("confirm")).last, "Confirm")])
+
+
 def exporter(s):
     s.page("/traces", s.bouton("Export"))
     s.pg.wait_for_timeout(1500)
@@ -560,8 +589,29 @@ def pannes(s):
     ecrire(s, zones.nth(1), "Bonjour")
     s.bouton("Submit").click()
     s.pg.wait_for_timeout(20000)
-    s.pg.screenshot(path=str(RACINE / "donnees/panne-modele.png"))
-    print(s.pg.locator("main").inner_text()[-700:])
+    s.ecran("02-modele-injoignable", [(s.vu(motif("^The model returned no output")).first, "message"), (s.bouton("Retry"), "Retry")])
+
+
+def porte_d_entree(s):
+    """Sans connexion : mauvais mot de passe, puis inscription de la personne invitée."""
+    s2 = Langfuse(s.p, "18-en-cas-de-probleme", connecte=False)
+    s2.aller("/auth/sign-in")
+    s2.pg.get_by_label("Email").fill(COMPTE["COMPTE_COURRIEL"])
+    s2.pg.locator("input[type=password]").fill("mauvais-mot-de-passe")
+    s2.bouton("Sign in").click()
+    s2.pg.wait_for_timeout(3000)
+    s2.ecran("01-mauvais-mot-de-passe", [(s2.vu(motif("invalid")).first, "message"), (s2.bouton("Sign in"), "Sign in")])
+    s2.chapitre = "15-comptes-et-cles"
+    s2.aller("/auth/sign-up")
+    s2.pg.wait_for_timeout(1500)
+    for libelle, valeur in (("Name", "Noé Petit"), ("Email", "noe@atelier-velo.example")):
+        s2.pg.get_by_label(libelle).fill(valeur)
+    s2.pg.locator("input[type=password]").fill(COMPTE["COMPTE_MOT_DE_PASSE"])
+    s2.pg.screenshot(path=str(RACINE / "donnees/inscription.png"))
+    s2.bouton("Sign up").click()
+    s2.pg.wait_for_timeout(6000)
+    s2.pg.screenshot(path=str(RACINE / "donnees/invite.png"))
+    print(s2.pg.url)
 
 
 def file_suite(s):
@@ -628,7 +678,7 @@ SCENARIOS = {"04-premiere-trace": premiere_trace, "05-brancher-un-agent": branch
              "13-jeux-de-donnees/comparer": comparer, "12-noter-et-evaluer": noter, "12-noter-et-evaluer/types": notes,
              "12-noter-et-evaluer/evaluateur": evaluateur, "12-noter-et-evaluer/file": file_humaine,
              "12-noter-et-evaluer/juge": juge_resultat, "15-comptes-et-cles/invitation": invitation,
-             "16-sauvegarder": exporter, "18-en-cas-de-probleme": pannes,
+             "15-comptes-et-cles/role": changer_un_role, "15-comptes-et-cles/traces": supprimer_des_traces, "16-sauvegarder": exporter, "18-en-cas-de-probleme": pannes, "18-en-cas-de-probleme/porte": porte_d_entree,
              "12-noter-et-evaluer/commenter": commenter, "12-noter-et-evaluer/relire": file_suite,
              "14-tableaux-de-bord": tableaux, "14-tableaux-de-bord/alertes": alertes, "15-comptes-et-cles": comptes,
              "15-comptes-et-cles/cles": cles}

@@ -1,0 +1,82 @@
+assistant-atelier
+Project Settings
+General
+API Keys
+MCP & CLI
+LLM Connections
+Model Definitions
+Scores Configs
+Members
+Groups
+Integrations
+Exports
+Batch Actions
+Audit Logs
+Notifications
+Organization Settings
+Project Members
+All roles
+Columns
+5/6
+Add new member
+Name
+	
+Email
+	
+SSO Provider
+	
+Organization Role
+	
+Project Role
+	
+
+
+CM
+Camille Martin
+	
+camille@atelier-velo.example
+	
+—
+No value
+	
+Owner
+	
+N/A on plan
+	
+Rows per page
+10
+Page
+of 1
+Atelier Vélo
+Go to...
+Ctrl
+K
+Home
+Dashboards
+Observability
+Tracing
+Sessions
+Users
+Topics
+BETA
+Alerts
+Context management
+Skills
+Prompts
+Evaluation
+Playground
+Scores
+Evaluators
+Human annotation
+Datasets
+Experiments
+Infrastructure
+AI Gateway
+Settings
+Book a call
+Support
+CM
+Camille Martin
+v4.105.0 OSS
+
+Langfuse

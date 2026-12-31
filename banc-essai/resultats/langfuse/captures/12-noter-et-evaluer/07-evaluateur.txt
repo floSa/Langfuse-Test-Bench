@@ -1,0 +1,133 @@
+assistant-atelier
+/
+Evaluators
+1d
+Past 1 day
+New evaluator
+We launched evaluation of traces. Tell us what works and what to improve.
+Give feedback
+1
+Method
+LLM-as-a-judge
+Code evaluator
+Decision model
+Model
+modele-local / qwen3.5-4b
+Prompt
+Preview
+Note la politesse de la réponse faite à un client, de 0 (sèche) à 1 (très courtoise).
+
+
+Question : {{input}}
+Réponse : {{output}}
+Add message
+Return
+numeric
+score
+with values
+between 0 and 1
+Advanced
+2
+Map variables
+{{input}}
+maps to
+Input
+{{output}}
+maps to
+Output
+3
+Name evaluator
+Name
+Description
+(optional)
+Evaluate
+Observations
+Traces
+BETA
+isRootObservation:true⁠ 
+Ask AI
+Press Enter or Space to edit values. Use Left and Right Arrow to return to the query.
+Root spans
+Generations
+Experiments
+Tools
+Datasets
+Query
+Matching observations 32 matches
+experiment-item-run
+2026-12-24 20:21:10
+experiment-item-run
+Will be evaluated
+2.13s
+experiment-item-task
+2.13s
+prix-juste
+:
+True
+agent-maison
+2.13s
+OpenAI-generation
+0.60s
+$0.000025
+lire_commande
+OpenAI-generation
+0.76s
+$0.000035
+calculer_livraison
+OpenAI-generation
+0.77s
+$0.000033
+experiment-item-evaluation
+prix_juste
+experiment-item-run
+WILL BE EVALUATED
+Preview
+Metadata
+Formatted
+Raw
+Input
+Path	Value
+question
+	
+Où en est la commande C-101, et combien coûte sa livraison à Lyon ?
+Output
+
+La commande C-101 contient un pneu 700x32 et est déjà en statut "expédiée". Le coût de la livraison à Lyon s'élève à 7,70 euros.
+
+Test
+Run test
+Cancel
+Create evaluator
+Atelier Vélo
+Go to...
+Ctrl
+K
+Home
+Dashboards
+Observability
+Tracing
+Sessions
+Users
+Topics
+BETA
+Alerts
+Context management
+Skills
+Prompts
+Evaluation
+Playground
+Scores
+Evaluators
+Human annotation
+Datasets
+Experiments
+Infrastructure
+AI Gateway
+Settings
+Book a call
+Support
+CM
+Camille Martin
+v4.105.0 OSS
+
+Evaluators | Langfuse

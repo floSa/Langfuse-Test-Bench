@@ -1,0 +1,24 @@
+ADRESSE http://127.0.0.1:3210/organization/cmy1x4o470003of076zc9isqr/settings/llm-connections
+BOUTONS ['Collapse sidebar', 'Organization Connection']
+ONGLETS []
+
+Settings
+Account Settings
+General
+Org Settings
+General
+Feature Previews
+LLM Connections
+Models
+Topics
+BETA
+Members
+Groups
+Usage
+Projects
+Organization LLM Connections
+Organization Connection
+
+No organization connections
+
+Organization connections are shared with every project in Atelier Vélo.

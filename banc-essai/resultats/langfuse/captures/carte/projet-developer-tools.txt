@@ -1,0 +1,53 @@
+ADRESSE http://127.0.0.1:3210/project/cmy1x4spq0009of0751qckl2v/settings/developer-tools
+BOUTONS ['Collapse sidebar', 'assistant-atelier', 'Copy code', 'Copy code', 'Copy code']
+ONGLETS []
+
+assistant-atelier
+Project Settings
+General
+API Keys
+MCP & CLI
+LLM Connections
+Model Definitions
+Scores Configs
+Members
+Groups
+Integrations
+Exports
+Batch Actions
+Audit Logs
+Notifications
+Organization Settings
+MCP & CLI
+
+Bring Langfuse into your terminal and AI coding agents. These tools let you and your agents read and write Langfuse data—traces, prompts, datasets, scores, and more—without leaving your development environment.
+
+Agent Skill
+
+The Langfuse Agent Skill is an open-source skill following Anthropic's Agent Skills standard. It equips AI coding agents (Claude Code, Cursor, Windsurf) with native Langfuse capabilities and conditions them to follow best practices, so agents produce better results when it is installed.
+
+shell
+npx skills add langfuse/skills --skill "langfuse"
+Documentation ↗
+MCP Server
+
+The Langfuse MCP server lets AI assistants and agents interact with your Langfuse data programmatically via the Model Context Protocol. It supports both read and write operations, and you can restrict it to read-only access with an allowlist. Authenticate with a secret key as a bearer token.
+
+shell
+claude mcp add --transport http langfuse \
+  https://cloud.langfuse.com/api/public/mcp \
+  --header "Authorization: Bearer sk-lf-..."
+Manage API keys
+Documentation ↗
+CLI
+
+The Langfuse CLI provides terminal access to the full Langfuse API. It wraps every API endpoint, so you can manage traces, prompts, datasets, scores, and sessions directly from your shell or scripts. It uses the same project ID and secret key as the Langfuse SDKs.
+
+shell
+export LANGFUSE_PUBLIC_KEY="cmy1x4spq0009of0751qckl2v"
+export LANGFUSE_SECRET_KEY="sk-lf-..."
+
+
+npx langfuse-cli api <resource> <action>
+Manage API keys
+Documentation ↗

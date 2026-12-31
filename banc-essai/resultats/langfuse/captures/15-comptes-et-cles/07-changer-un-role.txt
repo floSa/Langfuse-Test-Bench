@@ -1,0 +1,88 @@
+Settings
+Account Settings
+General
+Org Settings
+General
+Feature Previews
+LLM Connections
+Models
+Topics
+BETA
+Members
+Groups
+Usage
+Projects
+Organization Members
+All roles
+Columns
+5/6
+Add new member
+Name
+	
+Email
+	
+SSO Provider
+	
+Organization Role
+	
+Feature Previews
+	
+
+
+CM
+Camille Martin
+	
+camille@atelier-velo.example
+	
+—
+No value
+	
+Owner
+
+	
+2/2 enabled
+	
+
+
+NP
+Noé Petit
+	
+noe@atelier-velo.example
+	
+—
+No value
+	
+Member
+
+	
+2/2 enabled
+	
+Rows per page
+10
+Page
+of 1
+Atelier Vélo
+Go to...
+Ctrl
+K
+Projects
+assistant-atelier
+AI Gateway
+Overview
+Connections & Models
+Settings
+Book a call
+Support
+CM
+Camille Martin
+v4.105.0 OSS
+Owner
+Full access, plus billing and account deletion.
+Admin
+All read and write privileges.
+Member
+Work within the organization and its projects.
+Viewer
+Read-only privileges.
+None
+No organization or project access.

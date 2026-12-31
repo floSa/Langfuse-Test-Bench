@@ -17,6 +17,7 @@ class Langfuse(Session):
     """Navigateur connecté ; la session est gardée dans donnees/ pour ne pas se reconnecter à chaque scénario."""
 
     def __init__(self, p, chapitre=None, connecte=True):
+        self.p = p
         self.b = p.chromium.launch()
         etat = str(ETAT) if connecte and ETAT.exists() else None
         self.ctx = self.b.new_context(viewport={"width": 1440, "height": 900}, locale="fr-FR",

@@ -1,0 +1,93 @@
+assistant-atelier
+/
+Dashboards
+1d
+Past 1 day
+ 
+Env
+default
+sdk-experiment
+Filters
+
+No widgets yet
+
+Add your first widget
+Atelier Vélo
+Go to...
+Ctrl
+K
+Home
+Dashboards
+Observability
+Tracing
+Sessions
+Users
+Topics
+BETA
+Alerts
+Context management
+Skills
+Prompts
+Evaluation
+Playground
+Scores
+Evaluators
+Human annotation
+Datasets
+Experiments
+Infrastructure
+AI Gateway
+Settings
+Book a call
+Support
+CM
+Camille Martin
+v4.105.0 OSS
+A
+From
+Observations
+Where
+Filter… e.g. level:ERROR, model:…
+Press Enter or Space to edit values. Use Left and Right Arrow to return to the query.
+Aggregate
+Count
+Group by
+Name
+Row limit
+1-1000
+Add query
+Add formula
+Display options
+Preview
+1d
+Past 1 day
+Bar chart
+0
+10
+20
+30
+40
+50
+60
+O…
+l…
+a…
+c…
+p…
+e…
+e…
+e…
+m…
+C…
+t…
+a…
+a…
+_…
+P…
+d…
+q…
+d…
+Cancel
+Add widget
+
+Dashboards | Langfuse

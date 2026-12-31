@@ -1,0 +1,195 @@
+assistant-atelier
+Dashboards 
+New dashboard
+Dashboards
+Widgets
+Name
+	
+Description
+	
+Owner
+	
+Created At
+	
+Updated At
+	
+
+
+Camille's dashboard, Dec 24, 20:30
+	
+	
+Project
+	
+2 minutes ago
+	
+2 minutes ago
+	
+
+
+Langfuse Agent Dashboard (Clone 2)
+	
+Monitor agent tool usage: total tool calls, most-called tools, tool errors and latency, and observation type breakdowns.
+	
+Project
+	
+2 minutes ago
+	
+2 minutes ago
+	
+
+
+Camille's dashboard, Dec 24, 20:28
+	
+	
+Project
+	
+4 minutes ago
+	
+4 minutes ago
+	
+
+
+Langfuse Agent Dashboard (Clone)
+	
+Monitor agent tool usage: total tool calls, most-called tools, tool errors and latency, and observation type breakdowns.
+	
+Project
+	
+4 minutes ago
+	
+4 minutes ago
+	
+
+
+Camille's dashboard, Dec 24, 20:26
+	
+	
+Project
+	
+6 minutes ago
+	
+6 minutes ago
+	
+
+
+Camille's dashboard, Dec 24, 20:24
+	
+	
+Project
+	
+8 minutes ago
+	
+8 minutes ago
+	
+
+
+Langfuse Agent Dashboard
+	
+Monitor agent tool usage: total tool calls, most-called tools, tool errors and latency, and observation type breakdowns.
+	
+Langfuse
+	
+4 months ago
+	
+4 months ago
+	
+
+
+Langfuse Home
+	
+Overview of traces, costs, scores, usage, and latencies in this project. Shown on the project home page.
+	
+Langfuse
+	
+6 months ago
+	
+6 months ago
+	
+
+
+Langfuse Cost Dashboard
+	
+Review your LLM costs.
+	
+Langfuse
+	
+over 1 year ago
+	
+over 1 year ago
+	
+
+
+Langfuse Usage Management
+	
+Track usage metrics across traces, observations, and scores to manage resource allocation.
+	
+Langfuse
+	
+over 1 year ago
+	
+over 1 year ago
+	
+
+
+Langfuse Latency Dashboard
+	
+Monitor latency metrics across traces and generations for performance optimization.
+	
+Langfuse
+	
+over 1 year ago
+	
+over 1 year ago
+	
+Rows per page
+50
+Page
+of 1
+Atelier Vélo
+Go to...
+Ctrl
+K
+Home
+Dashboards
+Observability
+Tracing
+Sessions
+Users
+Topics
+BETA
+Alerts
+Context management
+Skills
+Prompts
+Evaluation
+Playground
+Scores
+Evaluators
+Human annotation
+Datasets
+Experiments
+Infrastructure
+AI Gateway
+Settings
+Book a call
+Support
+CM
+Camille Martin
+v4.105.0 OSS
+New dashboard
+Close
+Start from a template
+68
+Agent Dashboard
+68
+Cost Dashboard
+68
+Latency Dashboard
+68
+Usage Management
+Start from scratch
+Blank dashboard
+
+Cancel
+
+Langfuse
