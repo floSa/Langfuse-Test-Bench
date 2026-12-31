@@ -1,0 +1,20 @@
+# Réglages facultatifs du chapitre 21, ajoutés par service/brancher_modeles.sh :
+# - Langfuse rejoint le réseau Docker du serveur de modèles LLM-Service (llm-net), pour que le juge puisse l'appeler ;
+# - les notes par programme écrites dans Langfuse sont permises (« insecure-local » : TypeScript, sans isolation,
+#   donc seulement parce que cette instance n'a qu'un utilisateur et n'est ouverte que sur cette machine).
+x-modeles: &modeles
+  networks: [default, banc, llm-net]
+services:
+  langfuse-web:
+    <<: *modeles
+    environment: &reglages
+      LANGFUSE_LLM_CONNECTION_WHITELISTED_HOST: host.docker.internal,banc-modele,llm-central
+      LANGFUSE_CODE_EVAL_DISPATCHER: insecure-local
+  langfuse-worker:
+    <<: *modeles
+    environment:
+      <<: *reglages
+      QUEUE_CONSUMER_CODE_EVAL_EXECUTION_QUEUE_IS_ENABLED: "true"
+networks:
+  llm-net:
+    external: true
