@@ -1,0 +1,47 @@
+{
+ "chat": {
+  "justes": {
+   "1": 47,
+   "2": 47
+  },
+  "sur": [
+   60,
+   60
+  ],
+  "moins_bon": 47,
+  "suffisant": false,
+  "secondes_mediane": 12.6,
+  "jetons_lus": 29003,
+  "jetons_ecrits": 813
+ },
+ "gemma-4-26b-lite": {
+  "justes": {
+   "1": 57,
+   "2": 57
+  },
+  "sur": [
+   60,
+   60
+  ],
+  "moins_bon": 57,
+  "suffisant": true,
+  "secondes_mediane": 10.9,
+  "jetons_lus": 21365,
+  "jetons_ecrits": 348
+ },
+ "gemma-4-e4b": {
+  "justes": {
+   "1": 43,
+   "2": 43
+  },
+  "sur": [
+   60,
+   60
+  ],
+  "moins_bon": 43,
+  "suffisant": false,
+  "secondes_mediane": 8.0,
+  "jetons_lus": 23402,
+  "jetons_ecrits": 450
+ }
+}

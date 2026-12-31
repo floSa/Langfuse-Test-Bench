@@ -1,0 +1,32 @@
+{
+ "chat": {
+  "justes": {
+   "1": 48,
+   "2": 46
+  },
+  "sur": [
+   60,
+   60
+  ],
+  "moins_bon": 46,
+  "suffisant": false,
+  "secondes_mediane": 25.4,
+  "jetons_lus": 28840,
+  "jetons_ecrits": 768
+ },
+ "gemma-4-26b-lite": {
+  "justes": {
+   "1": 57,
+   "2": 57
+  },
+  "sur": [
+   60,
+   60
+  ],
+  "moins_bon": 57,
+  "suffisant": true,
+  "secondes_mediane": 10.4,
+  "jetons_lus": 21171,
+  "jetons_ecrits": 348
+ }
+}
