@@ -124,6 +124,8 @@ def juger(lf, version, faux):
 def bilan(lf):
     lignes, resultats = lignes_a_juger(), {}
     connus = {i: corriger_ligne(QUESTIONS, r)["verdict"] == "juste" for i, r in lignes.items()}
+    # la raison du juge n'est rendue qu'avec le groupe de champs « details »
+    raisons = {s.id: s.comment for s in pages(lf.api.scores.get_many, from_timestamp=depuis(24 * 30), name=NOM, limit=100, fields="details")}
     for version in VERSIONS:
         notes = notes_du_juge(lf, f"juge {version}", NOM)
         if not notes:
@@ -138,12 +140,12 @@ def bilan(lf):
             "reponses": n, "accords": vj + ff, "accord_pourcent": round(100 * (vj + ff) / n, 1),
             "justes_acceptees": f"{vj} sur {justes}", "fausses_refusees": f"{ff} sur {n - justes}",
             "kappa": round(((vj + ff) / n - hasard) / (1 - hasard), 2),
-            "desaccords": [{"id": i, "juge": avis[i], "correcteur": connus[i], "raison_du_juge": notes[i].comment,
+            "desaccords": [{"id": i, "juge": avis[i], "correcteur": connus[i], "raison_du_juge": raisons.get(notes[i].id),
                             "raison_du_correcteur": corriger_ligne(QUESTIONS, lignes[i])["raison"]} for i in avis if avis[i] != connus[i]],
         }
         print(version, {k: v for k, v in resultats[version].items() if k != "desaccords"})
         for x in resultats[version]["desaccords"]:
-            print("   ", x["id"], "juge :", x["juge"], "|", (x["raison_du_juge"] or "")[:160])
+            print("   ", x["id"], "juge :", x["juge"], "|", (x["raison_du_juge"] or "")[:220])
     (RESULTATS / "accord-du-juge.json").write_text(json.dumps(resultats, ensure_ascii=False, indent=1) + "\n")
 
 

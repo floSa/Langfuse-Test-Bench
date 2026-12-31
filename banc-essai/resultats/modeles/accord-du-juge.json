@@ -1,0 +1,36 @@
+{
+ "sans-reference": {
+  "reponses": 5,
+  "accords": 4,
+  "accord_pourcent": 80.0,
+  "justes_acceptees": "4 sur 4",
+  "fausses_refusees": "0 sur 1",
+  "kappa": 0.0,
+  "desaccords": [
+   {
+    "id": "panier-une-ligne",
+    "juge": true,
+    "correcteur": false,
+    "raison_du_juge": "L'assistant a correctement extrait la valeur du tableau fourni (9126.48), a respecté la consigne d'arrondi à deux décimales et a inclus l'unité monétaire (€). La réponse est donc juste et complète par rapport aux données présentées.",
+    "raison_du_correcteur": "3253.32 absent"
+   }
+  ]
+ },
+ "avec-reference": {
+  "reponses": 60,
+  "accords": 59,
+  "accord_pourcent": 98.3,
+  "justes_acceptees": "45 sur 46",
+  "fausses_refusees": "14 sur 14",
+  "kappa": 0.95,
+  "desaccords": [
+   {
+    "id": "equipee-puis-interrompues",
+    "juge": false,
+    "correcteur": true,
+    "raison_du_juge": "L'assistant a omis le nom de la station 'Cherbourg — Centre', ne mentionnant que l'identifiant 'ST-097'. Or, la consigne demande si l'assistant contient TOUS les noms de la réponse attendue.",
+    "raison_du_correcteur": ""
+   }
+  ]
+ }
+}

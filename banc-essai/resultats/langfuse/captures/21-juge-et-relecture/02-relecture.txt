@@ -1,0 +1,110 @@
+assistant-atelier
+/
+Annotation Queues
+/
+desaccords-du-juge
+desaccords-du-juge: cmy7ecd0r001hns0722bzidkf
+a3adaddd4e750890673fa294e3a933b9
+Add to
+Comment
+0.00s
+Trace
+Messages
+experiment-item-task
+Add to
+Comment
+2026-12-28 15:25:42.041
+Preview
+Metadata
+Formatted
+Raw
+Input
+Path	Value
+question
+	
+Quelle station a le plus de bornes installées, et combien de ses sessions ont été interrompues ?
+Output
+
+La station ST-097 a le plus de bornes installées (8), et elle compte 84 sessions interrompues.
+
+Ce qu'en dit le dictionnaire de exploitation :
+
+Une station porte plusieurs bornes ; chaque session de recharge se produit sur une borne, pour un client, sous un tarif.
+bornes — 380 lignes
+2. nb_points n'est pas un compte de bornes
+stations.nb_points est ce qui a été prévu. Le nombre de bornes réellement posées se compte dans bornes, et les deux ne coïncident pas : des points prévus n'ont jamais été équipés, d'autres stations ont été densifiées après coup. Pour « combien de bornes à telle station », c'est bornes qu'il faut compter, jamais nb_points.
+
+Tableau 1 affiché : {"columns": ["nb_sessions_interrompues"], "rows": [[84]], "truncated": false}
+
+Annotate
+Saving…
+Saved
+Could not save
+relecture-juste
+
+Vrai si la réponse donne tous les chiffres et les noms attendus, arrondi demandé accepté
+
+True
+1
+False
+2
+S
+select score
+1
+…
+9
+select option
+Other scores
+
+Eval, API, and annotation scores outside this queue. Read-only.
+
+observation
+juge-chiffres
+:
+False
+Source:
+EVAL
+1 / 1
+Ctrl
+↵
+complete + next ·
+→
+skip
+?
+shortcuts
+Mark Completed
+Ctrl
+↵
+Atelier Vélo
+Go to...
+Ctrl
+K
+Home
+Dashboards
+Observability
+Tracing
+Sessions
+Users
+Topics
+BETA
+Alerts
+Context management
+Skills
+Prompts
+Evaluation
+Playground
+Scores
+Evaluators
+Human annotation
+Datasets
+Experiments
+Infrastructure
+AI Gateway
+Settings
+Book a call
+Support
+CM
+Camille Martin
+v4.105.0 OSS
+
+Human annotation | Langfuse

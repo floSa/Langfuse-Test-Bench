@@ -57,6 +57,21 @@ def juge(s):
                         (s.vu(motif("maps to")).first, "Map variables"), (s.bouton("Version history", False), "Version history")])
 
 
+def relire(s):
+    """Pose un vrai avis : le premier de la file, jugé « True » (vérifié à la main : « ST-097 » et « 84 » sont les bonnes valeurs)."""
+    s.page("/annotation-queues", s.lien("desaccords-du-juge"))
+    s.lien("desaccords-du-juge").click()
+    s.pg.wait_for_timeout(2500)
+    s.bouton("Process queue", False).or_(s.lien("Process queue")).first.click()
+    s.pg.wait_for_timeout(4000)
+    vrai = s.vu(motif("^True")).first
+    s.ecran("02-relecture", [(vrai, "True"), (s.vu(motif("^juge-chiffres")).first, "juge-chiffres"), (s.bouton("Mark Completed", False), "Mark Completed")])
+    vrai.click()
+    s.pg.wait_for_timeout(1500)
+    s.bouton("Mark Completed", False).click()
+    s.pg.wait_for_timeout(2500)
+
+
 def en_service(s):
     s.page("/sessions", s.vu("conversation-02").first)
     s.vu("conversation-02").first.click()
@@ -78,14 +93,14 @@ def importes(s):
                             (s.pg.get_by_role("columnheader", name="Dataset"), "Dataset")])
 
 
-SCENARIOS = {"20-comparer-des-modeles": comparer, "21-juge-et-relecture": juge, "22-cout-d-un-modele-local": couts,
+SCENARIOS = {"20-comparer-des-modeles": comparer, "21-juge-et-relecture": juge, "21-juge-et-relecture/relire": relire, "22-cout-d-un-modele-local": couts,
               "23-suivre-en-service": en_service,
              "24-recevoir-d-autres-resultats": importes}
 
 if __name__ == "__main__":
     with sync_playwright() as p:
         for chapitre in sys.argv[1:]:
-            s = Langfuse(p, chapitre)
+            s = Langfuse(p, chapitre.split("/")[0])
             s.connexion()
             SCENARIOS[chapitre](s)
             s.fermer()
