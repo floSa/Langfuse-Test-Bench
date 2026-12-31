@@ -33,5 +33,6 @@ Une entrée par étape, la plus récente en bas. Sert à reprendre après une in
 ### 24 décembre 2026 — Rédaction et relectures
 
 - Fait : dix-neuf chapitres, six annexes, carte de l'interface. Une relecture de lecteur novice (30 remarques) et un contrôle des faits (38 remarques), traités.
-- Suite : seconde relecture novice sur les chapitres corrigés ; captures du chapitre 03 à refaire sur une installation neuve ; essai d'un changement de version dès la prochaine sortie.
+- Fait ensuite : seconde relecture novice (aucun point bloquant, 13 remarques traitées), changement de version de 4.104.0 à 4.105.0.
+- Suite : captures du chapitre 03 à rendre rejouables, Docker Desktop, alerte réelle.
 

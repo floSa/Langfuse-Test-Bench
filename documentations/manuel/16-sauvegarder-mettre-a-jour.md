@@ -87,7 +87,7 @@ Langfuse publie des versions très souvent. Il n'est pas utile de les suivre tou
 4. Lancer `service/demarrer.sh`. Langfuse adapte lui-même ses bases au premier démarrage.
 5. Ouvrir une trace ancienne et en envoyer une nouvelle.
 
-En cas d'échec, remettre les anciens numéros et restaurer la sauvegarde. Un passage à une version majeure (de 4 à 5, par exemple) demande de suivre le guide officiel. Le changement de version n'a pas été essayé pour ce manuel : la version décrite est la plus récente au jour des essais.
+En cas d'échec, remettre les anciens numéros et restaurer la sauvegarde. Un passage à une version majeure (de 4 à 5, par exemple) demande de suivre le guide officiel. Pour ce manuel, le passage de la version 4.104.0 à la 4.105.0 a été essayé sur une installation presque vide : 36 secondes, traces conservées. Avec beaucoup de données, prévoir plus long.
 
 ## Désinstaller
 

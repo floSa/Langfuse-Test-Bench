@@ -1,0 +1,3 @@
+Après restauration (21:06) : le juge utilise la clé de modèle enregistrée, chiffrée par ENCRYPTION_KEY.
+politesse-juge	0.5	2026-12-24 20:28:56.603
+politesse-juge	0.1	2026-12-24 19:52:12.271

@@ -32,7 +32,8 @@ Détail et limites : [A1](annexes/A1-evaluation.md).
 | Trois agents et OpenTelemetry | fait | [sorties](../banc-essai/exemples/sorties_verifiees.txt) |
 | Sauvegarde, restauration | fait | [même installation](../banc-essai/resultats/langfuse/sauvegarde-2026-12-24.txt), [installation vide](../banc-essai/resultats/langfuse/restauration-machine-neuve-2026-12-24.txt) |
 | Désinstallation | fait | même fichier |
-| Changement de version, Docker Desktop, alerte réelle, courriel | non fait | [A6](annexes/A6-rapport-d-essais.md#5-non-testé) |
+| Changement de version de 4.104.0 à 4.105.0 | fait, sur deux traces | [résultat](../banc-essai/resultats/langfuse/changement-de-version-2026-12-24.txt) |
+| Docker Desktop, alerte réelle, courriel, grand volume | non fait | [A6](annexes/A6-rapport-d-essais.md#5-non-testé) |
 
 ## Incidents rencontrés
 
@@ -67,4 +68,4 @@ banc-essai/communs/nettoyer.sh
 
 ## Proposition pour la suite
 
-Essayer le changement de version, puis l'alerte vers un webhook local.
+Essayer une alerte vers un service réel, puis Windows avec Docker Desktop.

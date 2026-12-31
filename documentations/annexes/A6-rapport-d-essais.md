@@ -56,7 +56,8 @@ Preuves : [Vérifié] pour les pièges 3 et 7 dans `sorties_verifiees.txt`, le [
 | Installation sur une machine vierge, avec téléchargement complet | les images étaient déjà présentes |
 | Windows 11 avec Docker Desktop | la machine d'essai utilise Docker installé dans Linux |
 | Adresses de LM Studio, Ollama et vLLM (chapitre 05) | ports habituels de ces outils ; seul llama.cpp a été essayé |
-| Changement de version | aucune version plus récente |
+| Changement de version avec beaucoup de données, ou vers une version majeure | essai fait seulement de 4.104.0 à 4.105.0, sur deux traces |
+| Versions anciennes de Docker Compose | essais faits avec la 5.7.0 ; le minimum 2.24.4 indiqué au chapitre 02 n'a pas été essayé |
 | Envoi réel d'une alerte | ferait sortir des données |
 | Topics, Skills, AI Gateway, intégrations | hors du besoin décrit |
 | Grand volume, plusieurs semaines d'usage | durée des essais |

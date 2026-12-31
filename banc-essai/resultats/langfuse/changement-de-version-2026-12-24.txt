@@ -1,0 +1,19 @@
+Essai de changement de version, 2026-12-24T21:25:17+01:00
+Interface : http://127.0.0.1:3210
+{"status":"OK","version":"4.104.0"}
+trace envoyée
+trace envoyée
+traces avant : 2
+ Container banc-maj-langfuse-web Started 
+Interface : http://127.0.0.1:3210
+durée du changement : 36 s
+{"status":"OK","version":"4.105.0"}
+traces après : 2
+trace envoyée
+traces après un nouvel envoi : 3
+modèles de tableaux de bord : 5
+erreurs de migration dans les journaux : 0
+--- inscription fermée
+inscription avant : 200
+Interface : http://127.0.0.1:3210
+inscription avec AUTH_DISABLE_SIGNUP : 422

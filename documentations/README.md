@@ -57,6 +57,6 @@ Ce manuel apprend à installer et à utiliser Langfuse 4.105.0, un outil qui mon
 | Point | Raison | Où c'est suivi |
 |---|---|---|
 | Windows 11 avec Docker Desktop | la machine d'essai utilise Docker installé dans Linux | [A6](annexes/A6-rapport-d-essais.md#5-non-testé) |
-| Changement de version | aucune version plus récente au jour des essais | A6 |
+| Changement de version sur un grand volume | essayé seulement de 4.104.0 à 4.105.0, presque sans données | A6 |
 | Envoi réel d'une alerte | ferait sortir des données de la machine | A6 |
 | Topics, Skills, AI Gateway | hors du besoin décrit | [carte](annexes/carte-interface.md) |
