@@ -6,11 +6,13 @@
 
 ## Corriger une réponse fausse, du signalement à la mise en service
 
+Ce cas reprend, dans l'ordre d'une vraie correction, des gestes déjà faits aux chapitres 07 à 13. Les images sont les mêmes ; ce qui existe déjà n'est pas à recréer.
+
 **But** : un client signale un mauvais prix de livraison. Il faut trouver pourquoi, corriger, et prouver que la correction tient.
 
 **Étape 1. Retrouver la réponse**
 *Où* : menu de gauche › « Tracing » › ligne « agent-maison » › pleine page.
-Ouvrir la trace, puis « calculer_livraison ». Le poids est inventé (chapitre 07).
+Prendre celle dont la réponse contient le mauvais prix. Ouvrir la trace, puis « calculer_livraison ». Le poids est inventé (chapitre 07).
 
 ![outil calculer_livraison de agent-maison](../img/07-retrouver-une-erreur/05-poids-invente.png)
 *Écran : outil calculer_livraison de agent-maison.*
@@ -62,7 +64,15 @@ Laisser « production » décochée (chapitre 11).
 
 **Étape 5. Mesurer**
 *Où* : « Experiments » › « Compare ».
-Lancer `14_experience.py` pour l'ancienne et la nouvelle version, puis comparer. Si la note ne monte pas, écrire une autre version : la deuxième consigne de ce manuel semblait bonne et n'apportait rien.
+Lancer les deux commandes, l'une pour la version 1, l'autre pour la version 3, puis comparer. Si la note ne monte pas, écrire une autre version : la deuxième consigne de ce manuel semblait bonne et n'apportait rien.
+
+```bash
+uv run --env-file banc-essai/exemples/.env python banc-essai/exemples/14_experience.py 1
+```
+
+```bash
+uv run --env-file banc-essai/exemples/.env python banc-essai/exemples/14_experience.py 3
+```
 
 ![comparaison de trois expériences](../img/13-jeux-de-donnees/04-comparer.png)
 *Écran : comparaison de trois expériences.*

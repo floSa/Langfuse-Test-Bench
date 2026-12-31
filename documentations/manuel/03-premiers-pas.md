@@ -153,9 +153,22 @@ Cliquer sur « Create new API keys » (pastille 2). La liste peut déjà conteni
 
 *Résultat* : la clé s'affiche, en partie masquée.
 
-**Étape 3. Copier la clé**
+**Étape 3. Ouvrir le fichier qui recevra la clé**
+Laisser la fenêtre de Langfuse ouverte. Dans le terminal, depuis le dossier du dépôt :
+
+```bash
+cp banc-essai/exemples/.env.example banc-essai/exemples/.env
+```
+
+```bash
+nano banc-essai/exemples/.env
+```
+
+*Résultat* : un petit éditeur de texte s'ouvre. Il s'utilise au clavier : flèches pour se déplacer, clic droit ou Ctrl+Maj+V pour coller, Ctrl+O puis Entrée pour enregistrer, Ctrl+X pour quitter.
+
+**Étape 4. Copier la clé**
 *Où* : fenêtre « API Keys ».
-Cliquer sur l'icône de copie (pastille 1), coller la clé dans le fichier préparé à l'étape suivante, et seulement ensuite cliquer sur « Done ». La clé secrète n'est montrée qu'une fois.
+Cliquer sur l'icône de copie (pastille 1), la coller dans le fichier après `LANGFUSE_SECRET_KEY=`, et seulement ensuite cliquer sur « Done ». La clé secrète n'est montrée qu'une fois.
 
 ![API Keys, clé créée](../img/03-premiers-pas/09-cle-creee.png)
 *Écran : API Keys, clé créée.*
@@ -166,25 +179,20 @@ Cliquer sur l'icône de copie (pastille 1), coller la clé dans le fichier prép
 | 2 | « Set your environment variables » | les trois lignes à donner au programme |
 | 3 | « Done » | ferme la fenêtre ; la clé ne sera plus visible |
 
+L'image vient d'un projet plus avancé : le nombre de clés et de permissions peut différer.
+
 ## Donner la clé aux programmes
 
-**Étape 1. Préparer le fichier**
-Dans le terminal, depuis le dossier du dépôt :
-
-```bash
-cp banc-essai/exemples/.env.example banc-essai/exemples/.env
-```
-
-**Étape 2. Compléter le fichier**
-L'ouvrir dans un éditeur de texte et remplir les lignes :
+**Étape 1. Compléter le fichier**
+Dans le même fichier, remplir les trois lignes, puis enregistrer :
 
 ```text
 LANGFUSE_SECRET_KEY=la clé copiée, qui commence par sk-lf-
-LANGFUSE_PUBLIC_KEY=la valeur affichée sur la même ligne de la page « API Keys »
+LANGFUSE_PUBLIC_KEY=la valeur de LANGFUSE_PUBLIC_KEY dans le cadre « .env », en haut de la page « API Keys »
 LANGFUSE_BASE_URL=http://127.0.0.1:3210
 ```
 
-Dans cette version, la valeur de `LANGFUSE_PUBLIC_KEY` est l'identifiant du projet, et non plus un code qui commence par `pk-lf-`. La page « API Keys » donne toujours la bonne valeur, dans le cadre « .env ».
+Dans cette version, la valeur de `LANGFUSE_PUBLIC_KEY` est l'identifiant du projet, et non plus un code qui commence par `pk-lf-`. Ne pas recopier la colonne « Public Key » du tableau : elle montre encore l'ancien code.
 
 *Résultat* : le fichier contient les trois valeurs. Les lignes qui commencent par `LLM_` servent au chapitre 05.
 

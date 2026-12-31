@@ -6,7 +6,8 @@ Session
 313c2fa7a72102563e2fe9203455d651
 Add to
 Annotate
-Comment
+Comments
+1
 3.13s
 1k tokens
 pass or fail
@@ -96,7 +97,7 @@ Input
 {"question": "Où en est la commande C-102, et combien coûte sa livraison à Nantes ?"}
 Expected output
 1
-{"prix": 11.6}
+{"prix": 14.6}
 Metadata
 1
 2

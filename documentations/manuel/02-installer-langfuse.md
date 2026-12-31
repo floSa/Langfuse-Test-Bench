@@ -2,7 +2,7 @@
 
 > Ce chapitre apprend à installer Langfuse sur son ordinateur, le démarrer et l'arrêter.
 > **Point de départ** : une fenêtre de terminal Ubuntu (Windows 11 avec WSL2) ou Linux.
-> **Durée** : environ 15 minutes, dont le téléchargement de quelques Go. **Avant** : chapitre 01.
+> **Durée** : environ 15 minutes, dont environ 1 Go à télécharger. **Avant** : chapitre 01.
 
 ## Ce qu'il faut savoir
 
@@ -29,7 +29,12 @@ docker version
 free -g
 ```
 
-*Résultat* : la colonne « total » de la ligne « Mem » doit indiquer au moins 12. Sous Windows, WSL2 ne reçoit par défaut que la moitié de la mémoire de l'ordinateur.
+*Résultat* : la colonne « total » de la ligne « Mem » doit indiquer au moins 7. Sous Windows, WSL2 ne reçoit par défaut que la moitié de la mémoire de l'ordinateur. Pour lui en donner plus, créer dans son dossier personnel Windows (`C:\Users\<nom>`) un fichier `.wslconfig` avec ces deux lignes, puis taper `wsl --shutdown` dans PowerShell et rouvrir Ubuntu :
+
+```text
+[wsl2]
+memory=12GB
+```
 
 **Étape 3. Vérifier uv**
 L'outil uv lance les programmes Python de ce manuel et installe lui-même leurs bibliothèques.
@@ -43,7 +48,7 @@ uv --version
 ## Installer
 
 **Étape 1. Entrer dans le dossier du dépôt**
-Le dépôt est le dossier qui contient ce manuel. Remplacer le chemin par le sien.
+Le dépôt est le dossier qui contient ce manuel, avec les programmes d'installation et les exemples. Le copier d'abord dans Ubuntu, puis y entrer ; si le dossier est ailleurs, écrire son chemin complet.
 
 ```bash
 cd Langfuse-Test-Bench
@@ -64,7 +69,7 @@ santé : {"status":"OK","version":"4.105.0"}
 Langfuse est prêt : ouvrir http://127.0.0.1:3210 dans le navigateur et créer le premier compte.
 ```
 
-**Étape 1. Ouvrir Langfuse**
+**Étape 3. Ouvrir Langfuse**
 *Où* : navigateur web de l'ordinateur (Chrome, Edge ou Firefox), barre d'adresse.
 Taper `http://127.0.0.1:3210` et valider. Écrire bien `127.0.0.1` et non `localhost` : la connexion n'est prévue que pour cette adresse.
 
@@ -98,7 +103,7 @@ La dernière commande affiche les six conteneurs, leur mémoire et la réponse d
 ## Bon à savoir
 
 - **Mémoire** : au repos, Langfuse occupe un peu plus de 2 Go. L'interface, la base ClickHouse et les tâches de fond en prennent presque tout.
-- **Secrets** : le fichier `donnees/langfuse/.env` contient les mots de passe internes. Ne pas le partager, et ne pas le perdre : sans lui, les clés de modèles enregistrées dans Langfuse deviennent illisibles.
+- **Secrets** : le fichier `donnees/langfuse/.env` contient les mots de passe internes. Ne pas le partager, et ne pas le perdre : sans lui, l'installation existante ne redémarre plus et les clés enregistrées deviennent illisibles. Chaque sauvegarde en contient une copie.
 - **Désinstaller** : voir le [chapitre 16](16-sauvegarder-mettre-a-jour.md#désinstaller).
 
 ## En cas de problème

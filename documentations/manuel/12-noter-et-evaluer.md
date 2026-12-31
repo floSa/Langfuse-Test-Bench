@@ -73,7 +73,7 @@ Cliquer sur « Add new score config » (pastille 2).
 
 **Étape 2. Décrire le type**
 *Où* : fenêtre « Add new score config ».
-Remplir les champs, puis cliquer sur « Submit » (pastille 6).
+Écrire `politesse`, choisir « NUMERIC », minimum 1, maximum 5, puis cliquer sur « Submit » (pastille 6).
 
 ![Add new score config](../img/12-noter-et-evaluer/05-nouveau-type-de-note.png)
 *Écran : Add new score config.*
@@ -143,7 +143,14 @@ Il faut la connexion à un modèle du chapitre 10.
 
 **Étape 1. Préparer le juge**
 *Où* : menu de gauche › « Evaluators » › « New evaluator ».
-Choisir le modèle, écrire la demande, donner un nom, puis cliquer sur « Run test » (pastille 7).
+Choisir le modèle, écrire la demande ci-dessous, donner le nom `politesse-juge`, puis cliquer sur « Run test » (pastille 7).
+
+```text
+Note la politesse de la réponse faite à un client, de 0 (sèche) à 1 (très courtoise).
+
+Question : {{input}}
+Réponse : {{output}}
+```
 
 ![New evaluator](../img/12-noter-et-evaluer/07-evaluateur.png)
 *Écran : New evaluator.*
@@ -168,7 +175,7 @@ Lire la note et son explication, puis cliquer sur « Create evaluator ».
 
 | N° | Élément | Rôle |
 |---|---|---|
-| 1 | « Test » | la note donnée, 0,2, et le raisonnement du modèle |
+| 1 | « Test » | la note donnée, 0,5, et le raisonnement du modèle |
 
 *Résultat* : la fenêtre « Evaluator saved » s'ouvre.
 
@@ -213,7 +220,11 @@ L'interrupteur (pastille 1) coupe la règle.
 
 **Étape 6. Lire les notes du juge**
 *Où* : menu de gauche › « Scores ».
-Poser une nouvelle question à un agent, attendre quelques secondes, puis recharger la page.
+Poser une nouvelle question à un agent avec la commande ci-dessous, attendre quelques secondes, puis recharger la page.
+
+```bash
+uv run --env-file banc-essai/exemples/.env python banc-essai/exemples/07_agent_maison_suivi.py
+```
 
 ![Scores, notes du juge](../img/12-noter-et-evaluer/15-note-du-juge.png)
 *Écran : Scores, notes du juge.*

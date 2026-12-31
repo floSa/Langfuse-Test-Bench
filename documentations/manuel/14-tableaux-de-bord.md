@@ -116,7 +116,9 @@ Choisir un service.
 | 2 | « Slack » | messagerie d'équipe |
 | 3 | « PagerDuty » | service d'astreinte |
 
-*Résultat* : après le réglage du service, « Create Alert » devient actif.
+La liste propose aussi « GitHub Dispatch », qui déclenche une tâche dans un dépôt GitHub.
+
+La suite dépend du service choisi, par exemple une adresse web pour « Webhook ». « Create Alert » reste gris tant que ce réglage manque. Ce manuel s'arrête ici.
 
 La liste ne propose pas le courriel. L'envoi vers ces services n'a pas été essayé pour ce manuel, car il fait sortir des données de la machine.
 

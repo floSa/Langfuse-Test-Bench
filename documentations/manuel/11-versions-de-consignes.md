@@ -28,7 +28,11 @@ Cliquer sur « New prompt » (pastille 2).
 
 **Étape 2. Écrire la première version**
 *Où* : page « Create new prompt ».
-Donner le nom et le texte, cocher l'étiquette, puis cliquer sur « Create prompt » en bas de la page.
+Donner le nom `consigne-atelier` et le texte ci-dessous, cocher l'étiquette, puis cliquer sur « Create prompt » en bas de la page.
+
+```text
+Tu es l'assistant de l'Atelier Vélo. Utilise les outils pour trouver les faits, n'invente rien. Réponds en français, en deux phrases au plus.
+```
 
 ![Create new prompt](../img/11-versions-de-consignes/02-nouvelle-consigne.png)
 *Écran : Create new prompt.*
@@ -113,7 +117,7 @@ Comparer les deux textes, puis cliquer sur « Save new version » (pastille 3).
 
 *Résultat* : la version 2 existe, sans être en service.
 
-Cette consigne paraît meilleure. Le chapitre 13 la mesure, et la réponse est nette : elle ne corrige rien. L'agent lit bien la commande d'abord, puis annonce un prix sans appeler le second outil. Une troisième version corrige vraiment le problème. La créer de la même façon, avec ce texte :
+Cette consigne paraît meilleure. Le chapitre 13 la mesure, et la réponse est nette : elle ne corrige rien. L'agent lit bien la commande d'abord, puis annonce un prix sans appeler le second outil. Une troisième version corrige vraiment le problème. La créer de la même façon, en remplaçant **tout** le texte par celui-ci :
 
 > Tu es l'assistant de l'Atelier Vélo. Réponds en français, en deux phrases au plus.
 > Pour un prix de livraison, il faut deux appels d'outils, l'un après l'autre : lire_commande pour connaître le poids, puis calculer_livraison avec ce poids. Ne réponds qu'après avoir reçu le résultat de calculer_livraison.
@@ -122,7 +126,7 @@ Cette consigne paraît meilleure. Le chapitre 13 la mesure, et la réponse est n
 
 **Étape 1. Poser l'étiquette**
 *Où* : « Prompts » › « consigne-atelier » › version 3.
-Cliquer sur « Add label », cocher « production », puis cliquer sur le bouton rouge, dont le texte devient « Save and promote to production ».
+Cliquer sur « Add label », cocher « production », puis cliquer sur le bouton d'enregistrement, dont le texte devient « Save and promote to production ».
 
 ![consigne-atelier, Prompt labels](../img/11-versions-de-consignes/06-etiquette-production.png)
 *Écran : consigne-atelier, Prompt labels.*

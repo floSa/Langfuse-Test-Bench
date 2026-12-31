@@ -18,20 +18,20 @@ Les données sont dans quatre volumes Docker, des espaces de rangement gérés p
 service/sauvegarder.sh
 ```
 
-*Résultat* : le nom d'un fichier dans `donnees/sauvegardes/`, puis Langfuse redémarre. Compter une à deux minutes d'arrêt. Les traces envoyées pendant ce temps risquent d'être perdues ; les agents, eux, continuent.
+*Résultat* : le nom d'un fichier dans `donnees/sauvegardes/`, puis Langfuse redémarre. Compter environ deux minutes d'arrêt. Les traces envoyées pendant ce temps risquent d'être perdues ; les agents, eux, continuent.
 
 **Étape 2. Mettre le fichier à l'abri**
 Le copier sur un autre disque. Il contient toutes les données **et** les secrets : le protéger comme un mot de passe.
 
 ## Restaurer
 
-Remplacer le nom par celui du fichier voulu. Les données actuelles sont d'abord sauvegardées à leur tour.
+Remplacer le nom par celui du fichier voulu. Les données actuelles sont d'abord sauvegardées à leur tour ; compter environ trois minutes. Sur un ordinateur neuf, copier le dépôt et le fichier de sauvegarde dans `donnees/sauvegardes/`, puis lancer la même commande : il n'est pas nécessaire d'installer avant.
 
 ```bash
 service/restaurer.sh donnees/sauvegardes/langfuse-AAAAMMJJ-HHMMSS.tar.gz
 ```
 
-*Résultat* : « restauré depuis… ». Vérifier à l'écran que les traces attendues sont là. L'essai fait pour ce manuel a rendu toutes les données, et la trace ajoutée après la sauvegarde avait bien disparu.
+*Résultat* : « restauré depuis… ». Vérifier à l'écran que les traces attendues sont là. Dans l'essai fait pour ce manuel, les traces et les consignes étaient revenues, et la trace ajoutée après la sauvegarde avait disparu.
 
 ## Exporter une liste
 
@@ -83,7 +83,7 @@ Langfuse publie des versions très souvent. Il n'est pas utile de les suivre tou
 
 1. Lire les notes de version : <https://github.com/langfuse/langfuse/releases>.
 2. Faire une sauvegarde.
-3. Dans `service/compose.override.yml`, remplacer le numéro de version et l'empreinte des deux images `langfuse/langfuse` et `langfuse/langfuse-worker`. Les deux doivent porter le même numéro.
+3. Dans `service/compose.override.yml`, remplacer le numéro de version et l'empreinte des deux images `langfuse/langfuse` et `langfuse/langfuse-worker`. Les deux doivent porter le même numéro. L'empreinte est le code qui suit `@sha256:` ; `docker buildx imagetools inspect langfuse/langfuse:<numéro>` l'affiche à la ligne « Digest ».
 4. Lancer `service/demarrer.sh`. Langfuse adapte lui-même ses bases au premier démarrage.
 5. Ouvrir une trace ancienne et en envoyer une nouvelle.
 

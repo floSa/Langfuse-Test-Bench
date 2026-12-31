@@ -57,6 +57,8 @@ Remplir les champs, puis cliquer sur « Show advanced settings » (pastille 4).
 ![New LLM connection, seconde partie](../img/10-donner-un-modele/03-adresse-et-modele.png)
 *Écran : New LLM connection, seconde partie.*
 
+L'adresse de l'image, `http://banc-modele:8080/v1`, est celle du serveur lancé par `service/modele.sh` (chapitre 05), vue depuis Langfuse. Pour un autre serveur, prendre l'adresse du tableau au début de ce chapitre.
+
 | N° | Élément | Rôle |
 |---|---|---|
 | 1 | « Custom URL » | adresse du serveur, avec `/v1` à la fin |
@@ -81,7 +83,12 @@ Relire l'adresse.
 
 **Étape 1. Écrire les messages**
 *Où* : menu de gauche › « Playground ».
-Choisir le modèle, écrire la consigne et la question. Une partie variable s'écrit entre doubles accolades : `{{poids}}`.
+Choisir le modèle, écrire la consigne et la question. Une partie variable s'écrit entre doubles accolades : `{{poids}}`. Textes de l'exemple :
+
+```text
+System : Tu es l'assistant de l'Atelier Vélo. Réponds en une phrase.
+User   : Quelle pression pour un pneu de 32 mm, pour un cycliste de {{poids}} kg ?
+```
 
 ![Playground](../img/10-donner-un-modele/05-playground.png)
 *Écran : Playground.*

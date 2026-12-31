@@ -190,10 +190,15 @@ Cliquer sur « livraisons » (pastille 3).
 
 **Étape 2. Corriger la réponse attendue**
 *Où* : fenêtre « Add item to datasets ».
-Langfuse propose la réponse de l'agent comme réponse attendue. Elle est fausse : la remplacer par la bonne. Écrire aussi la question sous la même forme que les autres, puis cliquer sur « Add to dataset » (pastille 4).
+Langfuse propose la réponse de l'agent comme réponse attendue. Elle est fausse : la remplacer par la bonne. Écrire aussi la question sous la même forme que les autres. Ici, on change en plus la ville, car le jeu contient déjà la question pour Lyon : Nantes, dont le bon prix est 14,6. Puis cliquer sur « Add to dataset » (pastille 4).
 
 ![Add item to datasets](../img/13-jeux-de-donnees/06-corriger-la-question.png)
 *Écran : Add item to datasets.*
+
+```text
+Input           : {"question": "Où en est la commande C-102, et combien coûte sa livraison à Nantes ?"}
+Expected output : {"prix": 14.6}
+```
 
 | N° | Élément | Rôle |
 |---|---|---|
@@ -202,7 +207,13 @@ Langfuse propose la réponse de l'agent comme réponse attendue. Elle est fausse
 | 3 | « Expected output » | la bonne réponse, ici 14,6 pour Nantes |
 | 4 | « Add to dataset » | ajoute la question |
 
-*Résultat* : le jeu contient sept questions. La version 3 les réussit toutes.
+**Étape 3. Relancer l'expérience**
+
+```bash
+uv run --env-file banc-essai/exemples/.env python banc-essai/exemples/14_experience.py 3
+```
+
+*Résultat* : le jeu contient sept questions, et la version 3 les réussit toutes.
 
 ## Bon à savoir
 

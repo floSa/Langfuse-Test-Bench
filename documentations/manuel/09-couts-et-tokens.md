@@ -43,7 +43,15 @@ Remplir les deux premiers champs, puis cliquer sur « OpenAI » (pastille 3) pou
 
 **Étape 3. Saisir les prix**
 *Où* : même fenêtre, partie « Prices ».
-Écrire le prix d'**un** token, et non d'un million : 0,10 $ par million s'écrit `0.0000001`. Ajouter une ligne « input_cache_read » avec « Add Price », puis cliquer sur « Submit » (pastille 5).
+Écrire le prix d'**un** token, et non d'un million : 0,10 $ par million s'écrit `0.0000001`. Ajouter la dernière ligne avec « Add Price », puis cliquer sur « Submit » (pastille 5). Prix inventés pour l'exemple :
+
+```text
+input                     0.0000001
+output                    0.0000004
+input_cached_tokens       0.00000002
+output_reasoning_tokens   0.0000004
+input_cache_read          0.00000002
+```
 
 ![Create Model, prix](../img/09-couts-et-tokens/03-prix.png)
 *Écran : Create Model, prix.*

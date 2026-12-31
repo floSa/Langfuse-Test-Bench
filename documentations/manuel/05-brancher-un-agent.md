@@ -2,11 +2,11 @@
 
 > Ce chapitre apprend à suivre un agent LangGraph, un agent Deep Agents, un agent écrit à la main, et tout autre outil.
 > **Point de départ** : le terminal, dans le dossier du dépôt ; la première trace du chapitre 04 est arrivée.
-> **Durée** : environ 30 minutes. **Avant** : chapitres 03 et 04, et un serveur de modèles qui répond.
+> **Durée** : environ 30 minutes. **Avant** : chapitres 03 et 04.
 
 ## Ce qu'il faut savoir
 
-Les trois agents de ce chapitre font exactement la même tâche. Ils reçoivent la question « Où en est la commande C-102, et combien coûte sa livraison à Lyon ? » et disposent de deux outils : `lire_commande`, qui donne l'article, le poids et le statut, et `calculer_livraison`, qui donne un prix pour une ville et un poids. La bonne réponse est 12,20 €.
+Les trois agents de ce chapitre font exactement la même tâche. Ils reçoivent la question « Où en est la commande C-102, et combien coûte sa livraison à Lyon ? » et disposent de deux outils : `lire_commande`, qui donne l'article, le poids et le statut, et `calculer_livraison`, qui donne un prix pour une ville et un poids. La bonne réponse est 12,20 €. Avec un petit modèle, chacun des trois agents se trompe parfois sur ce prix : un résultat différent de celui du manuel n'est pas une panne.
 
 Pour chacun, on lit d'abord l'agent seul, puis les lignes à ajouter, puis ce qui apparaît dans Langfuse.
 
@@ -23,7 +23,22 @@ Aucune ne change le comportement de l'agent.
 
 Les agents parlent à n'importe quel serveur « compatible OpenAI », c'est-à-dire qui accepte les mêmes demandes que celui d'OpenAI. LM Studio, Ollama, llama.cpp et vLLM en proposent un sur l'ordinateur ; beaucoup de fournisseurs en ligne aussi. Le modèle choisi doit savoir appeler des outils.
 
-**Étape 1. Renseigner le serveur**
+**Étape 1. Choisir ou lancer un serveur**
+Avec un serveur déjà en marche, passer à l'étape 2. Sinon, le dépôt sait en lancer un petit, celui des essais de ce manuel. Il demande une carte graphique NVIDIA utilisable par Docker et environ 4 Go de mémoire graphique. Télécharger le modèle (2,7 Go), puis démarrer :
+
+```bash
+mkdir -p donnees/modeles && curl -L -o donnees/modeles/Qwen3.5-4B-Q4_K_M.gguf https://huggingface.co/unsloth/Qwen3.5-4B-GGUF/resolve/main/Qwen3.5-4B-Q4_K_M.gguf
+```
+
+```bash
+service/modele.sh demarrer
+```
+
+*Résultat* : « modèle prêt : http://127.0.0.1:3212/v1 ». Le fichier `.env` contient déjà cette adresse : passer directement à l'étape 3. Pour l'éteindre : `service/modele.sh arreter`.
+
+Sans carte graphique, prendre un fournisseur en ligne, ou LM Studio sur un autre ordinateur.
+
+**Étape 2. Renseigner le serveur**
 Ouvrir `banc-essai/exemples/.env` et compléter les trois dernières lignes. Exemples d'adresses habituelles :
 
 | Serveur | `LLM_BASE_URL` | `LLM_API_KEY` |
@@ -34,13 +49,15 @@ Ouvrir `banc-essai/exemples/.env` et compléter les trois dernières lignes. Exe
 | vLLM | `http://127.0.0.1:8000/v1` | n'importe quel mot, sauf clé choisie au lancement |
 | Fournisseur en ligne | l'adresse donnée par sa documentation | la clé du compte |
 
+Un serveur lancé sous Windows n'est pas toujours visible d'Ubuntu à l'adresse `127.0.0.1`. Si l'étape 3 échoue, autoriser dans ce serveur l'accès depuis le réseau local et utiliser l'adresse de l'ordinateur.
+
 `LLM_MODEL` est le nom du modèle, tel que le serveur l'annonce. Les essais de ce manuel utilisent llama.cpp avec le petit modèle Qwen3.5-4B ; les réponses varient d'un modèle à l'autre et d'un essai à l'autre.
 
-**Étape 2. Vérifier que le serveur répond**
-Remplacer l'adresse par la sienne :
+**Étape 3. Vérifier que le serveur répond**
+Remplacer l'adresse par la sienne ; un fournisseur en ligne demande en plus `-H "Authorization: Bearer <clé>"` :
 
 ```bash
-curl http://127.0.0.1:8080/v1/models
+curl http://127.0.0.1:3212/v1/models
 ```
 
 *Résultat* : un texte qui contient le nom du modèle.
@@ -113,7 +130,7 @@ uv run --env-file banc-essai/exemples/.env python banc-essai/exemples/02_agent_l
 *Résultat* : la réponse s'affiche, et rien n'arrive dans Langfuse.
 
 ```text
-La commande C-102 pour une roue avant (119,00 €) est actuellement en préparation. La livraison de cet article à Lyon coûte 12,20 €.
+La commande C-102 pour une roue avant est actuellement en préparation. Sa livraison à Lyon coûte 12,20 euros.
 ```
 
 ### Les lignes à ajouter
@@ -367,10 +384,10 @@ uv run --env-file banc-essai/exemples/.env python banc-essai/exemples/07_agent_m
 ```
 
 ```text
-La commande C-102, qui concerne une roue avant, est actuellement en préparation. Le coût de la livraison pour ce poids à Lyon s'élève à 12,50 euros.
+La commande C-102 est une roue avant de 2,4 kg en préparation. Sa livraison à Lyon coûte 12,50 euros.
 ```
 
-**La réponse est fausse** : le bon prix est 12,20 €. Le programme ne signale rien. Le chapitre 07 en cherche la cause.
+**La réponse est fausse** : le bon prix est 12,20 €. Le programme ne signale rien. L'erreur vient du modèle, pas de la façon d'écrire l'agent : les agents LangGraph et Deep Agents la font aussi. Le chapitre 07 en cherche la cause.
 
 ### Ce qu'on voit à l'écran
 
@@ -461,7 +478,7 @@ Vérifier l'entrée et la sortie.
 ## Appliquer à son propre agent
 
 1. Repérer sa famille dans le tableau du début du chapitre.
-2. Copier les lignes marquées `+` et installer la bibliothèque dans son projet : `uv add langfuse`.
+2. Copier les lignes qui portent « AJOUT » ; les autres lignes en `+` ne sont que des lignes existantes modifiées. Installer la bibliothèque dans son projet : `uv add langfuse`.
 3. Donner au programme les trois variables `LANGFUSE_…` du chapitre 03.
 4. Choisir un nom de trace qui dit ce que fait l'agent.
 5. Poser une question, puis vérifier dans « Tracing » que chaque appel au modèle et chaque outil apparaît.
@@ -469,8 +486,8 @@ Vérifier l'entrée et la sortie.
 ## En cas de problème
 
 - Aucune trace : clé ou adresse fausse, ou `flush()` oublié. Voir le [chapitre 18](18-en-cas-de-probleme.md).
-- `Connection error` : c'est le serveur de modèles qui ne répond pas, pas Langfuse. Refaire l'étape 2 de « Choisir le serveur de modèles ».
-- L'agent répond sans appeler d'outil : le modèle ne sait pas s'en servir, ou le serveur doit être lancé avec cette option. En essayer un autre.
+- `Connection error` : c'est le serveur de modèles qui ne répond pas, pas Langfuse. Refaire l'étape 3 de « Choisir le serveur de modèles ».
+- L'agent répond sans appeler d'outil : le modèle ne sait pas s'en servir, ou le serveur ne l'autorise pas (avec llama.cpp, l'option est `--jinja`). Essayer un autre modèle.
 
 ---
 *Version décrite : Langfuse 4.105.0, essais du 24 décembre 2026. Détails et preuves : [rapport d'essais](../annexes/A6-rapport-d-essais.md).*

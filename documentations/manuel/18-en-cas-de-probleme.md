@@ -47,7 +47,7 @@ Le message s'affiche à la place de la réponse.
 **Remède** : l'installation de ce dépôt s'en occupe. Avec le fichier d'installation officiel, redémarrer une fois les tâches de fond :
 
 ```bash
-service/compose.sh restart langfuse-worker
+docker compose restart langfuse-worker
 ```
 
 ## Dans le terminal

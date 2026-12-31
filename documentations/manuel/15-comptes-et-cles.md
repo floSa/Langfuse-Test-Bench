@@ -113,7 +113,7 @@ Pour changer une clé sans coupure : créer la nouvelle, la donner aux programme
 
 **Étape 1. Choisir les traces**
 *Où* : menu de gauche › « Tracing ».
-Filtrer, cocher la case de l'en-tête pour tout prendre, puis cliquer sur « Delete Traces » (pastille 3).
+Écrire d'abord un filtre, par exemple `name:devis-livraison` pour les traces d'essai du chapitre 04. Sans filtre, **toutes** les traces affichées seraient prises. Cocher la case de l'en-tête, vérifier la liste et le nombre, puis cliquer sur « Delete Traces » (pastille 3).
 
 ![Tracing, sélection](../img/15-comptes-et-cles/05-supprimer-des-traces.png)
 *Écran : Tracing, sélection.*

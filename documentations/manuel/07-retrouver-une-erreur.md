@@ -33,7 +33,7 @@ Cliquer dans le champ, écrire `level:ERROR` à la suite du filtre déjà prése
 | 1 | champ de recherche | reçoit les filtres ; `isRootObservation:true`, présent au départ, limite la liste aux étapes principales |
 | 2 | ligne « agent-langgraph » | la seule trace en erreur |
 
-*Résultat* : il ne reste que la trace en panne. La case « ERROR » du filtre « Status », à gauche, fait la même chose à la souris.
+*Résultat* : il ne reste que la trace en panne. La case « ERROR » du filtre « Status », à gauche, fait la même chose à la souris. Une fois la recherche finie, effacer `level:ERROR` du champ, sinon les autres traces restent cachées.
 
 **Étape 3. Ouvrir la trace**
 *Où* : ligne « agent-langgraph » › icône de fenêtre avec une flèche.
@@ -64,7 +64,7 @@ Cliquer sur l'étape et lire l'entrée.
 
 ## Trouver une erreur silencieuse
 
-L'agent écrit à la main a répondu 12,50 € au lieu de 12,20 € (chapitre 05). La valeur exacte peut varier d'un essai à l'autre.
+L'agent écrit à la main a répondu 12,50 € au lieu de 12,20 € (chapitre 05). La valeur varie d'un essai à l'autre, et l'agent répond parfois juste. Dans ce cas, relancer `07_agent_maison_suivi.py` jusqu'à obtenir un prix faux. Avec un modèle plus grand qui ne se trompe jamais, suivre les étapes sur les images.
 
 **Étape 1. Regarder ce que le modèle a demandé**
 *Où* : « Tracing » › ligne « agent-maison » › pleine page › premier « OpenAI-generation ».
@@ -95,7 +95,7 @@ Lire « poids_kg ».
 
 *Résultat* : la cause est trouvée. L'outil a bien calculé, mais sur un poids inventé par le modèle.
 
-Dans la trace de l'agent LangGraph, le modèle a lu la commande d'abord et calculé ensuite. La suite du manuel exploite cette découverte : noter la réponse (chapitre 12), en faire un cas de test (chapitre 13) et corriger la consigne (chapitre 11).
+Dans la trace de l'agent LangGraph du chapitre 06, le modèle a lu la commande d'abord et calculé ensuite. Ce n'est pas une garantie : le même agent se trompe aussi à d'autres essais. La suite du manuel exploite cette découverte : noter la réponse (chapitre 12), en faire un cas de test (chapitre 13) et corriger la consigne (chapitre 11).
 
 ## Bon à savoir
 
