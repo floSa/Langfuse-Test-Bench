@@ -13,6 +13,10 @@ services:
     restart: unless-stopped
     ports: !override
       - "127.0.0.1:${PORT_WEB:-3210}:3000"
+    environment:
+      # sans cette ligne, le serveur n'écoute que sur l'un des deux réseaux ci-dessous, choisi au hasard du
+      # démarrage : une fois sur deux, le port publié ne répond plus
+      HOSTNAME: 0.0.0.0
     extra_hosts: ["host.docker.internal:host-gateway"]
     networks: [default, banc]
     mem_limit: 3g
