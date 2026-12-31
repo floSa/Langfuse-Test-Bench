@@ -5,6 +5,7 @@ set -uo pipefail
 cd "$(dirname "$0")/../.."
 py() { local t=$1; shift; timeout "$t" uv run --env-file banc-essai/exemples/.env --env-file donnees/langfuse/llm-service.env python "$@"; }
 date
+service/brancher_modeles.sh | tail -1  # sans effet si Langfuse tourne déjà
 case $1 in
   juge)
     py 150 banc-essai/langfuse/captures/connexion_llm_service.py llm-service

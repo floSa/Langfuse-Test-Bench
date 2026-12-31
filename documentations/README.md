@@ -1,6 +1,6 @@
 # Langfuse : manuel utilisateur
 
-Ce manuel apprend à installer et à utiliser Langfuse 4.105.0, un outil qui montre, étape par étape, ce que font des agents IA. Il s'adresse à un data scientist qui découvre l'outil. La partie 1 se lit dans l'ordre et suffit pour s'en servir ; la partie 2 donne les mesures et les preuves.
+Ce manuel apprend à installer et à utiliser Langfuse 4.105.0, un outil qui montre, étape par étape, ce que font des agents IA. Il s'adresse à un data scientist qui découvre l'outil. Les chapitres 20 à 25 montrent comment choisir un modèle, puis le suivre. La partie 1 se lit dans l'ordre et suffit pour s'en servir ; la partie 2 donne les mesures et les preuves.
 
 | Version décrite | Date des essais | Machine d'essai | Langue de l'interface |
 |---|---|---|---|
@@ -30,6 +30,17 @@ Ce manuel apprend à installer et à utiliser Langfuse 4.105.0, un outil qui mon
 | 18 | [En cas de problème](manuel/18-en-cas-de-probleme.md) | réparer à partir d'un message |
 | 19 | [Glossaire](manuel/19-glossaire.md) | retrouver le sens d'un mot |
 
+### Choisir et suivre un modèle
+
+| N° | Chapitre | Ce qu'on saura faire |
+|---|---|---|
+| 20 | [Comparer plusieurs modèles](manuel/20-comparer-des-modeles.md) | dire quel est le plus petit modèle qui suffit |
+| 21 | [Vérifier un juge](manuel/21-juge-et-relecture.md) | mesurer si un modèle juge mérite confiance, relire ses désaccords |
+| 22 | [Donner un coût à un modèle local](manuel/22-cout-d-un-modele-local.md) | compter l'électricité |
+| 23 | [Suivre un modèle en service](manuel/23-suivre-en-service.md) | repérer une baisse de qualité sans les bonnes réponses |
+| 24 | [Recevoir les résultats d'un autre outil](manuel/24-recevoir-d-autres-resultats.md) | ranger ceux de promptfoo, DeepEval, EvalScope |
+| 25 | [Quand choisir Langfuse](manuel/25-quand-choisir-langfuse.md) | décider entre Langfuse, MLflow et promptfoo ; savoir ce qui est payant |
+
 ## Partie 2. Évaluation et compléments
 
 | N° | Annexe | Contenu |
@@ -40,6 +51,8 @@ Ce manuel apprend à installer et à utiliser Langfuse 4.105.0, un outil qui mon
 | A4 | [Exploitation](annexes/A4-exploitation.md) | sauvegarde, sécurité, fonctions sous licence |
 | A5 | [Fonctionnement interne](annexes/A5-fonctionnement-interne.md) | services, ports, chemin d'une trace |
 | A6 | [Rapport d'essais](annexes/A6-rapport-d-essais.md) | méthode, pièges, ce qui n'a pas été testé |
+| A7 | [Choisir et suivre un modèle](annexes/A7-choisir-un-modele.md) | preuves des chapitres 20 à 25, pièges, non couvert |
+| | [Fiche de sortie](annexes/fiche-de-sortie.md) | le résultat du cas commun, sur une page |
 | | [Carte de l'interface](annexes/carte-interface.md) | chaque écran et le chapitre qui le couvre |
 
 ## Parcours conseillés
@@ -50,6 +63,7 @@ Ce manuel apprend à installer et à utiliser Langfuse 4.105.0, un outil qui mon
 | Suivre son agent au plus vite | 02, 03, 04, 05 |
 | Comprendre une mauvaise réponse | 06, 07 |
 | Améliorer un agent avec méthode | 11, 12, 13 |
+| Choisir un modèle | 25, puis 20 et la fiche de sortie ; 13 si les expériences sont nouvelles |
 | Exploiter et dépanner | 15, 16, 18, A4 |
 
 ## Ce qui reste ouvert

@@ -35,6 +35,7 @@ Source de vérité : `pyproject.toml` et `uv.lock`.
 | Adresse | `http://127.0.0.1:3210` | `banc-essai/communs/banc.env` |
 | Stockage de fichiers | `http://127.0.0.1:3211` | `donnees/langfuse/.env` |
 | Hôtes de modèles autorisés | `host.docker.internal,banc-modele` | `donnees/langfuse/.env` |
+| Branchement sur LLM-Service, notes par programme | facultatifs, `service/brancher_modeles.sh` | `service/compose.modeles.yml` |
 | Statistiques envoyées à l'éditeur | coupées | `donnees/langfuse/.env` |
 
 Architecture : [annexe A5](annexes/A5-fonctionnement-interne.md).
