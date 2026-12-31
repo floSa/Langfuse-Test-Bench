@@ -2,7 +2,7 @@
 
 > Ce chapitre apprend à mesurer si un modèle juge note comme un correcteur sûr, puis à relire leurs désaccords.
 > **Point de départ** : le terminal, dans le dossier du dépôt.
-> **Durée** : environ 20 minutes, dont 10 de carte graphique. **Avant** : chapitres 12 et 20.
+> **Durée** : environ 20 minutes, plus une demi-heure de carte graphique. **Avant** : chapitres 12 et 20.
 
 ## Ce qu'il faut savoir
 
@@ -58,7 +58,19 @@ La première commande crée le juge « juge-chiffres » en version 1, la deuxiè
 
 ## Lire le résultat
 
-@@ACCORD@@
+*Résultat* ([verdicts et raisons](../../banc-essai/resultats/modeles/accord-du-juge.json)) :
+
+| | Sans la bonne réponse | Avec la bonne réponse |
+|---|---|---|
+| Accord avec le correcteur | 51 sur 60 | **59 sur 60** |
+| Réponses justes acceptées | 44 sur 46 | 45 sur 46 |
+| Mauvaises réponses refusées | **7 sur 14** | 14 sur 14 |
+
+- **Sans la bonne réponse, le juge laisse passer une mauvaise réponse sur deux.** Il lit un calcul bien présenté et le croit. Un taux de 51 sur 60 paraît bon ; la ligne des mauvaises réponses montre le problème.
+- **Avec la bonne réponse, il ne se trompe qu'une fois**, par excès de sévérité.
+- Pour des chiffres, le correcteur en code reste préférable : il est gratuit, immédiat et donne toujours le même verdict. Le juge sert quand la réponse attendue est une phrase.
+
+Ces taux valent pour ce juge, ces questions et ces 60 réponses, en un seul passage.
 
 ## Relire les désaccords
 
@@ -72,7 +84,7 @@ uv run --env-file banc-essai/exemples/.env python banc-essai/modeles/05_relire.p
 
 **Étape 2. Donner son avis**
 *Où* : menu de gauche › « Human annotation » › « desaccords-du-juge » › « Process queue ».
-Lire la réponse, choisir « True » ou « False » (pastille 1), puis cliquer sur « Complete » (pastille 2).
+Lire la réponse, choisir « True » ou « False » (pastille 1), puis cliquer sur « Mark Completed » (pastille 3).
 
 ![file de relecture desaccords-du-juge](../img/21-juge-et-relecture/02-relecture.png)
 *Écran : file de relecture desaccords-du-juge.*
@@ -80,7 +92,8 @@ Lire la réponse, choisir « True » ou « False » (pastille 1), puis cliquer s
 | N° | Élément | Rôle |
 |---|---|---|
 | 1 | « relecture-juste » | l'avis de la personne |
-| 2 | bouton de fin | termine et passe à la suivante |
+| 2 | « juge-chiffres » | l'avis du juge ; sa raison apparaît en passant sur la bulle |
+| 3 | « Mark Completed » | termine et passe à la suivante |
 
 **Étape 3. Récupérer les avis**
 
@@ -88,7 +101,11 @@ Lire la réponse, choisir « True » ou « False » (pastille 1), puis cliquer s
 uv run --env-file banc-essai/exemples/.env python banc-essai/modeles/05_relire.py lire
 ```
 
-@@RELECTURE@@
+*Résultat* : « relecture-juste True ANNOTATION ».
+
+Le seul désaccord de la version 2 porte sur une station. La réponse attendue est « Cherbourg — Centre, ST-097 (8 bornes) ; 84 ». L'application a répondu « ST-097 » et « 84 », sans le nom de la ville. Le juge refuse, le correcteur accepte. Le code désigne la station sans ambiguïté : la réponse est juste, et la consigne du juge est trop stricte sur les noms.
+
+Cet avis a été posé pendant l'écriture du manuel, pour montrer l'écran. Pour une vraie mesure, le confier à une personne qui n'a pas écrit la consigne.
 
 ---
 *Version décrite : Langfuse 4.105.0, essais du 28 décembre 2026. Détails et preuves : [annexe A7](../annexes/A7-choisir-un-modele.md).*

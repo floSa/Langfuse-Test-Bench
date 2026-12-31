@@ -50,7 +50,19 @@ Les 240 verdicts connus sont retrouvés un par un. Fiche complète, avec les lig
 
 ## 3. Accord du juge
 
-@@A7ACCORD@@
+Juge : `gemma-4-26b-lite`, sur la machine, appelé par Langfuse. 60 réponses de `chat`, passage 2 : 46 justes, 14 autres. Un seul passage. [Vérifié], [accord-du-juge.json](../../banc-essai/resultats/modeles/accord-du-juge.json)
+
+| | Sans la bonne réponse | Avec la bonne réponse |
+|---|---|---|
+| Accord avec le correcteur | 51 sur 60 | **59 sur 60** |
+| Réponses justes acceptées | 44 sur 46 | 45 sur 46 |
+| Mauvaises réponses refusées | **7 sur 14** | 14 sur 14 |
+| Kappa (accord au-delà du hasard, 1 au mieux) | 0,52 | 0,95 |
+
+- Les deux consignes ont été écrites avant la mesure et n'ont pas changé ensuite.
+- Durée : environ 10 secondes par réponse avec référence, 15 à 21 sans, calculées sur la durée des morceaux [Estimation].
+- Dans l'instance du banc, la consigne sans référence porte les numéros 1 et 3 : le premier essai a échoué sur un délai (piège 11) et a été refait après l'autre. Le texte est le même. Une installation neuve donne les versions 1 et 2.
+- Le juge n'a pas jugé les réponses de Gemma : même famille que lui.
 
 ## 4. Ce que chaque usage a donné
 

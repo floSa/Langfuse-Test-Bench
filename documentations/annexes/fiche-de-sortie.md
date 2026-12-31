@@ -19,7 +19,7 @@ Quel modèle prendre pour une application qui interroge une base de données et 
 | Réponses | enregistrées (`reponses/par-le-web/` du socle), rangées dans Langfuse sans rappeler de modèle |
 | Verdicts | `correcteur/corriger.py`, appelé comme note d'une expérience Langfuse |
 | Carte, autres modèles chargés | RTX 4060 Ti 16 Go ; `embed` et `rerank` toujours chargés pendant les réponses |
-| Modèle juge utilisé, où il tourne, taux d'accord avec les verdicts connus | aucun pour ces scores ; essai à part : @@FICHEJUGE@@ |
+| Modèle juge utilisé, où il tourne, taux d'accord avec les verdicts connus | aucun pour ces scores ; essai à part : `gemma-4-26b-lite`, sur la machine, sur 60 réponses de `chat` : 59 accords sur 60 avec la bonne réponse, 51 sur 60 sans elle |
 
 ## Résultats
 

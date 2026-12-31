@@ -1,12 +1,47 @@
 {
  "sans-reference": {
-  "reponses": 27,
-  "accords": 23,
-  "accord_pourcent": 85.2,
-  "justes_acceptees": "23 sur 24",
-  "fausses_refusees": "0 sur 3",
-  "kappa": -0.06,
+  "reponses": 60,
+  "accords": 51,
+  "accord_pourcent": 85.0,
+  "justes_acceptees": "44 sur 46",
+  "fausses_refusees": "7 sur 14",
+  "kappa": 0.52,
   "desaccords": [
+   {
+    "id": "moyenne-meme-machine",
+    "juge": true,
+    "correcteur": false,
+    "raison_du_juge": "L'assistant a correctement interprété la question. Il a calculé la moyenne des intervalles de temps entre deux arrêts consécutifs pour chaque machine (en groupant par machine). La logique mathématique est cohérente : si on a 61 arrêts au total répartis sur plusieurs machines, le nombre de paires d'arrêts successifs (intervalles) sera égal au nombre total d'arrêts moins le nombre de machines ayant subi au moins un arrêt (ici, 61 - 52 = 9 machines). Le résultat est arrondi à une décimale comme demandé.",
+    "raison_du_correcteur": "36.77 absent"
+   },
+   {
+    "id": "magasins-t1-les-deux",
+    "juge": true,
+    "correcteur": false,
+    "raison_du_juge": "L'assistant répond précisément aux deux parties de la question (nombre de commandes et panier moyen). Les chiffres fournis (21 et 9 507,76) correspondent exactement aux données du tableau, et l'arrondi à deux décimales a été correctement appliqué conformément à la consigne.",
+    "raison_du_correcteur": "24 absent"
+   },
+   {
+    "id": "heures-entre-incidents",
+    "juge": true,
+    "correcteur": false,
+    "raison_du_juge": "L'assistant répond précisément à la question posée : il donne la valeur moyenne demandée (432,23 heures), respecte l'arrondi à deux décimales, et précise le nombre d'incidents utilisés pour le calcul (137). Bien que les données soient tronquées (échantillon de 10 000 lignes), l'assistant est transparent sur le fait que son résultat est basé sur l'analyse de ces 137 incidents, ce qui rend la réponse complète et fidèle aux données calculées par le code.",
+    "raison_du_correcteur": "6 absent"
+   },
+   {
+    "id": "bornes-300-incident",
+    "juge": true,
+    "correcteur": false,
+    "raison_du_juge": "L'assistant a correctement identifié le nombre total de bornes de 300 kW (74) et le nombre de ces bornes ayant connu au moins un incident (74) grâce au tableau fourni. Le calcul du pourcentage (74/74 * 100 = 100 %) est exact. Bien que la consigne demandait un arrondi à une décimale, l'affichage de '100 %' est mathématiquement cohérent avec le résultat '100.0' du tableau.",
+    "raison_du_correcteur": "52.7 absent"
+   },
+   {
+    "id": "max-m007",
+    "juge": false,
+    "correcteur": true,
+    "raison_du_juge": "La question demande le plus long écart entre deux arrêts successifs de la machine M-007. En examinant les données du tableau, on trouve les écarts suivants : 12, 20, 55, 23, 33, 27, 13, 27, 60, 5, 18, et 1. Le plus long écart est de 60 jours. Cependant, la réponse fournie par l'assistant ne contient que la description du tableau et le tableau lui-même ; elle ne mentionne jamais explicitement la valeur de l'écart maximum (60 jours). Par conséquent, la réponse est incomplète car elle ne répond pas directement à la question posée.",
+    "raison_du_correcteur": ""
+   },
    {
     "id": "factures-ligne-100-nov",
     "juge": true,
