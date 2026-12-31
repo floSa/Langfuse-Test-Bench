@@ -1,7 +1,7 @@
 # A7. Choisir et suivre un modèle : mesures et preuves
 
 > **Objet** : preuves des chapitres 20 à 25, pièges, usages non couverts.
-> **Prérequis** : le dépôt, Langfuse démarré ; la carte graphique pour deux programmes sur sept.
+> **Prérequis** : le dépôt, Langfuse démarré ; la carte graphique pour `02`, `03` et l'action `juge` de `04`.
 > **Version décrite** : Langfuse 4.105.0, bibliothèque Python langfuse 5.3.0, essais du 28 décembre 2026.
 > **Statut des informations** : **[Vérifié]** observé ici, renvoi au résultat brut ; **[Source]** lu dans la documentation officielle ; **[Estimation]** calcul non mesuré ; **[À tester]** non vérifié.
 > **Précautions** : ces programmes n'écrivent que dans `http://127.0.0.1:3210` et refusent toute autre adresse.

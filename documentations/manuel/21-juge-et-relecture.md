@@ -12,7 +12,7 @@ Le chapitre 12 crée un juge. Rien n'y prouve qu'il a raison. Pour le savoir, on
 |---|---|---|
 | Réponses | 60 réponses de `chat`, passage 2 | 46 justes, 14 fausses ou sans réponse |
 | Juge | `gemma-4-26b-lite`, sur la machine | une autre famille que `chat` (Qwen) : un modèle ne juge pas les siens |
-| Référence | le correcteur du chapitre 20 | un programme, déjà vérifié |
+| Référence | le correcteur du chapitre 20 | un programme : même réponse, même verdict. Il n'est pas parfait : il refuse par exemple « 1ère classe » |
 
 Deux versions de la consigne du juge sont comparées. Elles ont été écrites avant la mesure et n'ont pas été retouchées ensuite.
 
@@ -24,24 +24,28 @@ Deux versions de la consigne du juge sont comparées. Elles ont été écrites a
 ## Lancer le juge
 
 **Étape 1. Brancher Langfuse sur le serveur de modèles**
-Langfuse appelle lui-même le juge. `service/brancher_modeles.sh` relie ses conteneurs au réseau de LLM-Service. Avec un autre serveur, garder les réglages du chapitre 10.
+Langfuse appelle lui-même le juge. `service/brancher_modeles.sh` relie ses conteneurs au réseau de LLM-Service, le serveur de modèles de la machine d'essai. Avec un autre serveur, sauter cette étape et garder l'adresse du chapitre 10, mais donner à la connexion le nom `llm-service` et au modèle le nom `gemma-4-26b-lite`, ou changer ces noms dans `02_juger.py`.
 
 ```bash
 service/brancher_modeles.sh
 ```
 
+`service/demarrer.sh` annule ce branchement : relancer le script après chaque démarrage.
+
 **Étape 2. Créer la connexion**
-Suivre le chapitre 10, avec le nom `llm-service`, l'adresse `http://llm-central:8080/v1` et le modèle `gemma-4-26b-lite`. La connexion ne se crée pas par programme avec une clé « Developer » : l'API répond 403.
+Suivre le chapitre 10, avec le nom `llm-service`, l'adresse `http://llm-central:8080/v1` et le modèle `gemma-4-26b-lite`. La clé est celle du serveur de modèles (`LLM_SERVICE_KEY`, chapitre 20). La connexion ne se crée pas par programme avec une clé « Developer » : l'API répond 403.
 
 **Étape 3. Juger avec les deux versions**
+Poser d'abord une question au modèle, pour qu'il soit chargé. Langfuse l'interroge en créant le juge : à froid, la commande échoue avec `ReadTimeout`. `LANGFUSE_TIMEOUT` allonge ce délai.
 
 ```bash
+export LANGFUSE_TIMEOUT=90
 uv run --env-file banc-essai/exemples/.env python banc-essai/modeles/02_juger.py sans-reference
 uv run --env-file banc-essai/exemples/.env python banc-essai/modeles/02_juger.py avec-reference
 uv run --env-file banc-essai/exemples/.env python banc-essai/modeles/02_juger.py bilan
 ```
 
-La première commande crée le juge « juge-chiffres » en version 1, la deuxième lui ajoute la version 2. Le programme envoie quatre réponses à la fois, car le serveur local n'en traite qu'une. S'il s'arrête, le relancer : les notes déjà posées sont gardées.
+La première commande crée le juge « juge-chiffres » en version 1, la deuxième lui ajoute la version 2. Le programme envoie quatre réponses à la fois, car le serveur local n'en traite qu'une. Au bout de quelques minutes, il affiche « morceau fini, à relancer » : ce n'est pas une panne. Relancer la même commande jusqu'à « 0 à demander » ; les notes déjà posées sont gardées.
 
 **Étape 4. Voir les versions**
 *Où* : menu de gauche › « Evaluators » › « juge-chiffres ».
@@ -84,7 +88,7 @@ uv run --env-file banc-essai/exemples/.env python banc-essai/modeles/05_relire.p
 
 **Étape 2. Donner son avis**
 *Où* : menu de gauche › « Human annotation » › « desaccords-du-juge » › « Process queue ».
-Lire la réponse, choisir « True » ou « False » (pastille 1), puis cliquer sur « Mark Completed » (pastille 3).
+La réponse attendue n'est pas sur cet écran : la lire dans « Datasets » › « data-analyst-60 ». Lire ensuite la réponse, choisir « True » ou « False » (pastille 1), puis cliquer sur « Mark Completed » (pastille 3).
 
 ![file de relecture desaccords-du-juge](../img/21-juge-et-relecture/02-relecture.png)
 *Écran : file de relecture desaccords-du-juge.*
@@ -92,7 +96,7 @@ Lire la réponse, choisir « True » ou « False » (pastille 1), puis cliquer s
 | N° | Élément | Rôle |
 |---|---|---|
 | 1 | « relecture-juste » | l'avis de la personne |
-| 2 | « juge-chiffres » | l'avis du juge ; sa raison apparaît en passant sur la bulle |
+| 2 | « juge-chiffres » | l'avis du juge ; sa raison est dans le fichier de résultats |
 | 3 | « Mark Completed » | termine et passe à la suivante |
 
 **Étape 3. Récupérer les avis**

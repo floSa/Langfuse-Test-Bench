@@ -39,6 +39,8 @@ def main():
     for o in sorted(lues, key=lambda o: traces[o.trace_id]):
         print(f"{traces[o.trace_id]:<22} jetons {o.usage_details}  coût {o.total_cost}  détail {o.cost_details}")
     print(f"à la main : prix par jeton {29003 * 1e-7 + 813 * 4e-7:.7f} ; électricité {dollars('chat', secondes):.7f}")
+    for o in pages(lf.api.observations.get_many, from_start_time=depuis(24 * 30), limit=100, name="premier-mot", fields="core,basic,metrics,usage"):
+        print(f"premier-mot            délai {o.time_to_first_token} s  jetons {o.usage_details}")  # appels faits par 03_comparer_en_direct.py
 
 
 if __name__ == "__main__":

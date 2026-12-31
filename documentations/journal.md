@@ -43,4 +43,7 @@ Une entrée par étape, la plus récente en bas. Sert à reprendre après une in
 - Fait, sur la branche `modeles-generatifs` : dix programmes dans `banc-essai/modeles/`, chapitres 20 à 25, annexe A7, fiche de sortie.
 - Résultat : 46 et 57 retrouvés, écart nul sur 240 verdicts ; 47, 43 et 57 par l'adresse web ; comparaison en direct de trois modèles et deux consignes.
 - Surprise : un juge créé avant sa connexion au modèle reste bloqué et ne note rien ; l'API ne le dit pas, l'écran si.
+- Accord du juge local avec le correcteur : 51 sur 60 sans la bonne réponse, 59 sur 60 avec.
+- Une relecture de lecteur novice : 25 remarques, traitées. Pas de seconde relecture.
+- Non exécuté : l'option `--refaire` de `03_comparer_en_direct.py`, ajoutée après la mesure.
 - Suite : trier `flint-v1.1` quand le quota gratuit revient ; juge indépendant gratuit ; monter à 4.106.0 avec sauvegarde des volumes.

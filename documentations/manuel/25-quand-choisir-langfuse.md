@@ -2,7 +2,7 @@
 
 > Ce chapitre aide à décider entre Langfuse, MLflow et promptfoo pour choisir puis suivre un modèle.
 > **Point de départ** : aucun.
-> **Durée** : environ 5 minutes. **Avant** : chapitre 20.
+> **Durée** : environ 5 minutes. **Avant** : aucun.
 <!-- sans-capture : comparaison -->
 
 ## La réponse courte

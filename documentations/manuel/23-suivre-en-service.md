@@ -21,11 +21,13 @@ Le trafic de ce chapitre est **rejoué** : 60 réponses réelles de `chat`, avec
 ## Noter à l'arrivée, par un programme rangé dans Langfuse
 
 **Étape 1. Permettre ces programmes**
-Ils sont coupés dans une installation ordinaire. Ce script les permet, et branche Langfuse sur LLM-Service, le serveur de modèles de la machine d'essai. Il s'arrête sans rien changer si ce serveur est absent.
+Ils sont coupés dans une installation ordinaire. Ce script les permet, et branche Langfuse sur LLM-Service, le serveur de modèles de la machine d'essai. Il s'arrête sans rien changer si ce serveur est absent. Les programmes n'ont pourtant besoin d'aucun modèle : sans LLM-Service, créer d'abord un réseau vide du même nom avec `docker network create llm-net` (non essayé, le réseau existait déjà).
 
 ```bash
 service/brancher_modeles.sh
 ```
+
+À relancer après chaque `service/demarrer.sh`, qui remet les réglages ordinaires.
 
 Le réglage choisi, `insecure-local`, exécute le code **sans isolation**, et seulement du TypeScript. Il convient à une machine personnelle. À plusieurs, prendre un exécuteur isolé : [documentation](https://langfuse.com/self-hosting/configuration/code-evaluators). Pour revenir en arrière : `service/brancher_modeles.sh retirer`.
 
@@ -92,7 +94,7 @@ uv run --env-file banc-essai/exemples/.env python banc-essai/modeles/04_applicat
 
 *Résultat* : 8 réponses jugées sur 20, dont 5 acceptées. Le tirage se fait réponse par réponse : « la moitié » donne rarement 10 exactement.
 
-Exemple de refus, avec la raison du juge : « L'assistant n'a pas fourni de résultat précis. Il indique une incapacité technique à répondre. » Ce juge repère bien une absence de réponse. Il l'écrit lui-même ailleurs : il ne peut pas vérifier un calcul sans les données.
+Exemple de refus, avec la raison du juge ([toutes les raisons](../../banc-essai/resultats/modeles/chiffres-en-service.json)) : « L'assistant n'a pas fourni de résultat précis. Il indique une incapacité technique à répondre. » Ce juge repère bien une absence de réponse. Il l'écrit lui-même ailleurs : il ne peut pas vérifier un calcul sans les données.
 
 ## Lire les chiffres et le tableau de bord
 

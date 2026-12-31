@@ -148,6 +148,8 @@ def chiffres(lf):
     r = {"réponses": demander("observations", [("count", "count"), ("latency", "p50"), ("latency", "p95")], filtre=racine),
          "modèle": demander("observations", [("inputTokens", "sum"), ("outputTokens", "sum"), ("totalCost", "sum")], ["providedModelName"]),
          "notes vrai ou faux": demander("scores-boolean", [("count", "count"), ("value", "avg")], ["name"])}
+    r["avis du juge"] = [{"accepte": bool(s.value), "raison": s.comment} for s in
+                         pages(lf.api.scores.get_many, from_timestamp=depuis(24), name="juge-en-service", limit=100, fields="details")]
     print(json.dumps(r, ensure_ascii=False, indent=1))
     (RESULTATS / "chiffres-en-service.json").write_text(json.dumps(r, ensure_ascii=False, indent=1) + "\n")
 

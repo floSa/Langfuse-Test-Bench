@@ -10,6 +10,8 @@ Quel modèle prendre pour une application qui interroge une base de données et 
 2. **Choisi** : parmi les suffisants, celui qui prend le moins de mémoire sur la carte ; à moins de 500 Mio d'écart, le plus rapide (médiane des secondes par question).
 3. Aucun suffisant : on le dit, on ne baisse pas le seuil.
 
+Les scores 46 (`chat`) et 57 (`gemma-4-26b-lite`) étaient déjà connus ; celui de `gemma-4-e4b` ne l'était pas.
+
 ## Conditions
 
 | | |

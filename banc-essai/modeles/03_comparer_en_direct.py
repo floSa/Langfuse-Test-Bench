@@ -3,7 +3,8 @@
 Chaque réponse est vraiment demandée au modèle. La puissance de la carte est relevée pendant ce temps : c'est ce qu'il
 faut fournir à Langfuse pour un coût d'électricité.
 Prévoir le chapitre 11 (consigne-atelier, versions 1 et 3) et le chapitre 13 (jeu « livraisons »).
-Usage : 03_comparer_en_direct.py        reprend là où il s'est arrêté
+Usage : 03_comparer_en_direct.py              reprend là où il s'est arrêté ; ne fait rien si tout est déjà mesuré
+        03_comparer_en_direct.py --refaire    recommence tout
 """
 import json
 import os
@@ -57,7 +58,7 @@ def main():
     lf = client()
     direct = OpenAI(base_url=os.environ["LLM_BASE_URL"], api_key=os.environ["LLM_API_KEY"])  # pour chauffer, sans trace
     questions = [i for i in lf.get_dataset("livraisons").items if i.id.startswith("livraison-C-")]
-    resultats = json.loads(SORTIE.read_text()) if SORTIE.exists() else {}
+    resultats = json.loads(SORTIE.read_text()) if SORTIE.exists() and "--refaire" not in sys.argv else {}
     for modele in MODELES:
         if all(f"{modele} v{v}" in resultats for v in VERSIONS):
             continue

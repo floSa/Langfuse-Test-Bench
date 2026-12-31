@@ -14,7 +14,7 @@ My Views
 Table
 Chart
 Columns
-16/60
+16/62
 Filters
 2
 Is Root Observation
@@ -85,7 +85,6 @@ Comment Count
 Comment Content
 Topics
 Count
-16:00
 19:00
 22:00
 01:00
@@ -93,6 +92,7 @@ Count
 07:00
 10:00
 13:00
+16:00
 2
 0.5
 																
@@ -133,7 +133,7 @@ Topics
 
 
 	
-2026-12-28 15:31:17
+2026-12-28 16:17:51
 	
 	
 prix
@@ -144,39 +144,7 @@ question
 	
 réponse
 	
-{"scope.attributes.public_key":"cmy1x4spq0009of0751qckl2v","scope.version":"5.3.0","scope.name":"langfuse-sdk","resourceAttributes.service.name":"unknown_service:python","resourceAttributes.service.instance.id":"8e73273a-0eb7-4329-a376-3c471ae47769","resourceAttributes.telemetry.sdk.version":"1.46.2","resourceAttributes.telemetry.sdk.name":"opentelemetry","resourceAttributes.telemetry.sdk.language":"python"}
-	
-default
-	
-	
-—
-	
-—
-No value
-	
-demo-sans-prix
-	
-—
-No value
-	
-default
-	
-	
-
-
-	
-2026-12-28 15:31:17
-	
-	
-prix
-	
-prix
-	
-question
-	
-réponse
-	
-{"scope.attributes.public_key":"cmy1x4spq0009of0751qckl2v","scope.version":"5.3.0","scope.name":"langfuse-sdk","resourceAttributes.service.name":"unknown_service:python","resourceAttributes.service.instance.id":"8e73273a-0eb7-4329-a376-3c471ae47769","resourceAttributes.telemetry.sdk.version":"1.46.2","resourceAttributes.telemetry.sdk.name":"opentelemetry","resourceAttributes.telemetry.sdk.language":"python"}
+{"scope.attributes.public_key":"cmy1x4spq0009of0751qckl2v","scope.version":"5.3.0","scope.name":"langfuse-sdk","resourceAttributes.service.name":"unknown_service:python","resourceAttributes.service.instance.id":"fe553adf-18bf-4aa0-98e1-3155d3236908","resourceAttributes.telemetry.sdk.version":"1.46.2","resourceAttributes.telemetry.sdk.name":"opentelemetry","resourceAttributes.telemetry.sdk.language":"python"}
 	
 default
 	
@@ -197,7 +165,7 @@ default
 
 
 	
-2026-12-28 15:31:17
+2026-12-28 16:17:51
 	
 	
 prix
@@ -208,7 +176,7 @@ question
 	
 réponse
 	
-{"scope.attributes.public_key":"cmy1x4spq0009of0751qckl2v","scope.version":"5.3.0","scope.name":"langfuse-sdk","resourceAttributes.service.name":"unknown_service:python","resourceAttributes.service.instance.id":"8e73273a-0eb7-4329-a376-3c471ae47769","resourceAttributes.telemetry.sdk.version":"1.46.2","resourceAttributes.telemetry.sdk.name":"opentelemetry","resourceAttributes.telemetry.sdk.language":"python"}
+{"scope.attributes.public_key":"cmy1x4spq0009of0751qckl2v","scope.version":"5.3.0","scope.name":"langfuse-sdk","resourceAttributes.service.name":"unknown_service:python","resourceAttributes.service.instance.id":"fe553adf-18bf-4aa0-98e1-3155d3236908","resourceAttributes.telemetry.sdk.version":"1.46.2","resourceAttributes.telemetry.sdk.name":"opentelemetry","resourceAttributes.telemetry.sdk.language":"python"}
 	
 default
 	
@@ -219,6 +187,39 @@ $0.003226
 No value
 	
 demo-prix-par-jeton
+	
+—
+No value
+	
+default
+	
+	
+
+
+	
+2026-12-28 16:17:51
+	
+	
+prix
+	
+prix
+	
+question
+	
+réponse
+	
+{"scope.attributes.public_key":"cmy1x4spq0009of0751qckl2v","scope.version":"5.3.0","scope.name":"langfuse-sdk","resourceAttributes.service.name":"unknown_service:python","resourceAttributes.service.instance.id":"fe553adf-18bf-4aa0-98e1-3155d3236908","resourceAttributes.telemetry.sdk.version":"1.46.2","resourceAttributes.telemetry.sdk.name":"opentelemetry","resourceAttributes.telemetry.sdk.language":"python"}
+	
+default
+	
+0.00s
+	
+—
+	
+—
+No value
+	
+demo-sans-prix
 	
 —
 No value

@@ -10,7 +10,7 @@ Le chapitre 13 compare des consignes. Ici, la consigne reste la même et le mod�
 
 Leurs réponses sont déjà enregistrées dans `banc-essai/modeles/socle/`. Il n'y a donc rien à installer ni à attendre : le programme les range dans Langfuse, puis les note.
 
-La règle est écrite avant de regarder les scores : un modèle **suffit** avec au moins 54 réponses justes sur 60, au moins bon de deux passages. Un passage est une série complète des 60 questions.
+La règle a été fixée avant de mesurer `gemma-4-e4b` ; les scores de `chat` et de `gemma-4-26b-lite` étaient déjà connus. Un modèle **suffit** avec au moins 54 réponses justes sur 60, au moins bon de deux passages. Un passage est une série complète des 60 questions.
 
 ## Ranger et noter les réponses
 
@@ -33,6 +33,8 @@ def noter(*, output, metadata, **_):
 Le correcteur est un programme, pas un modèle : il cherche les chiffres attendus dans la phrase et dans les tableaux affichés. Pour sa propre application, remplacer ces deux fonctions suffit.
 
 **Étape 2. Vérifier d'abord le branchement**
+Si le chapitre 12 a été suivi, couper d'abord sa règle : « Evaluators » › « Rules » › « Enabled ». Sinon, elle fait juger chaque réponse importée, soit des centaines d'appels au modèle.
+
 Deux scores étaient connus avant ce banc : 46 pour `chat`, 57 pour `gemma-4-26b-lite`. Les retrouver prouve que rien ne se perd en route.
 
 ```bash
@@ -42,6 +44,7 @@ uv run --env-file banc-essai/exemples/.env python banc-essai/modeles/01_importer
 *Résultat* : `moins_bon` vaut 46 puis 57, et la dernière ligne dit « 0 écart(s) avec les scores et les 240 verdicts connus ». Ces scores sont comptés sur les notes relues dans Langfuse.
 
 **Étape 3. Ranger les trois modèles**
+Ces réponses forment une autre série, obtenue par l'adresse web de l'application : le score de `chat` y est donc un peu différent.
 
 ```bash
 uv run --env-file banc-essai/exemples/.env python banc-essai/modeles/01_importer_cas_commun.py par-le-web
@@ -94,11 +97,17 @@ Le bilan ne porte jamais sur plus de 50 questions. Pour un score sur 60, lire la
 
 ## Poser vraiment les questions
 
-Le programme [`03_comparer_en_direct.py`](../../banc-essai/modeles/03_comparer_en_direct.py) appelle les trois modèles, un par un, avec les versions 1 et 3 de la consigne du chapitre 11. Il demande un serveur de modèles et une carte graphique.
+Le programme [`03_comparer_en_direct.py`](../../banc-essai/modeles/03_comparer_en_direct.py) appelle les trois modèles, un par un, avec les versions 1 et 3 de la consigne. Il demande :
+
+- les chapitres 11 (consignes) et 13 (jeu « livraisons ») ;
+- un serveur de modèles compatible avec OpenAI, qui propose ces trois noms, et une carte graphique. Celui de la machine d'essai s'appelle LLM-Service ;
+- le fichier `donnees/langfuse/llm-service.env`, à créer avec deux lignes : `LLM_SERVICE_URL=` (adresse finissant par `/v1`) et `LLM_SERVICE_KEY=` (clé du serveur). Il est ignoré par git.
 
 ```bash
-uv run --env-file banc-essai/exemples/.env --env-file donnees/langfuse/llm-service.env python banc-essai/modeles/03_comparer_en_direct.py
+uv run --env-file banc-essai/exemples/.env --env-file donnees/langfuse/llm-service.env python banc-essai/modeles/03_comparer_en_direct.py --refaire
 ```
+
+Sans `--refaire`, le programme garde les mesures livrées avec le dépôt et ne fait rien. En cas d'arrêt, le relancer sans `--refaire` : il reprend.
 
 *Résultat*, sur les six questions du jeu « livraisons » (chapitre 13), une seule fois chacune :
 
@@ -108,11 +117,11 @@ uv run --env-file banc-essai/exemples/.env --env-file donnees/langfuse/llm-servi
 | `gemma-4-e4b` | 6 sur 6 | 6 sur 6 | 9,5 puis 7,2 |
 | `gemma-4-26b-lite` | 6 sur 6 | 6 sur 6 | 6,0 puis 5,9 |
 
-La consigne 3 semble aider le plus petit modèle. Six questions ne suffisent pas pour l'affirmer, ni pour choisir : seul le score sur 60 compte ici. Les six expériences se comparent à l'écran comme ci-dessus, avec la recherche `name:*consigne*`.
+La consigne 3 semble aider le plus petit modèle. Six questions ne suffisent pas pour l'affirmer, ni pour choisir : seul le score sur 60 compte ici. Les six expériences se comparent à l'écran comme ci-dessus, avec la recherche `name:*consigne*` ; elles portent le nom du modèle, à la différence de celles du chapitre 13.
 
 ## Bloquer une mauvaise version
 
-Un programme peut refuser un modèle sous le seuil, sans personne devant l'écran. [`07_seuil.py`](../../banc-essai/modeles/07_seuil.py) lève l'erreur `RegressionError` de la bibliothèque :
+Un programme peut refuser un modèle sous le seuil, sans personne devant l'écran. [`07_seuil.py`](../../banc-essai/modeles/07_seuil.py) rejoue les deux passages enregistrés, garde le moins bon et lève l'erreur `RegressionError` de la bibliothèque :
 
 ```bash
 uv run --env-file banc-essai/exemples/.env python banc-essai/modeles/07_seuil.py chat
@@ -138,7 +147,7 @@ uv run --env-file banc-essai/exemples/.env python banc-essai/modeles/01_importer
 | `lfm-3-1.7b` | 3 justes sur 6 | ne continue pas : 7 sur 10 au mieux |
 | `flint-v1.1` | 3 justes sur 5 | **à faire** : tri à finir, quota du jour épuisé |
 
-Pour finir le tri, une fois le quota revenu (commande **à faire**, non exécutée ce jour) :
+Pour finir le tri, une fois le quota revenu (commande **à faire**, non exécutée ce jour). Elle ne marche que sur la machine d'essai : il faut le dossier voisin `Socle-Bancs-Modeles`, son application déjà installée et une clé OpenRouter gratuite.
 
 ```bash
 REFLEXION=basse bash ../Socle-Bancs-Modeles/application/trier-gratuits.sh recursive/flint-v1.1:free

@@ -41,6 +41,8 @@ Un coût envoyé passe toujours avant un prix déclaré.
 
 La puissance est presque la même pour les trois : c'est la durée qui fait la différence de coût.
 
+Cette puissance est ensuite appliquée aux réponses de l'application du chapitre 20, dont la durée comprend aussi les requêtes à la base. Le coût obtenu est donc une **estimation**, plutôt haute.
+
 **Étape 2. Convertir**
 Le calcul tient en une ligne : puissance × durée × prix du kilowattheure.
 
@@ -70,14 +72,14 @@ uv run --env-file banc-essai/exemples/.env python banc-essai/modeles/prix.py
 |---|---|
 | sans prix | aucun |
 | prix par jeton | 0,003226 $ |
-| coût d'électricité envoyé | 0,000084 $, et 0,006 $ pour les 60 réponses du chapitre 23 |
+| coût d'électricité envoyé | 0,000084 $, soit 0,006 $ pour 60 réponses (909 s à 113,5 W) |
 
 Les deux coûts sont égaux au calcul fait à la main. Le prix par jeton est inventé pour l'exemple.
 
 ## Lire le coût
 
 *Où* : menu de gauche › « Tracing », recherche `name:prix`.
-Comparer la colonne « Cost ($) » (pastille 2) des trois lignes.
+Comparer la colonne « Cost ($) » (pastille 2) des trois lignes. La colonne « Provided Model Name » dit laquelle est laquelle.
 
 ![Tracing, trois façons de donner un prix](../img/22-cout-d-un-modele-local/01-trois-couts.png)
 *Écran : Tracing, trois façons de donner un prix.*
