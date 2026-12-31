@@ -23,6 +23,12 @@ docker version
 
 *Résultat* : deux parties s'affichent, « Client » et « Server ». Si « Server » manque ou si la commande est inconnue, installer Docker : Docker Desktop sous Windows (<https://docs.docker.com/desktop/>), puis, dans ses réglages, activer l'intégration avec Ubuntu.
 
+```bash
+docker compose version
+```
+
+*Résultat* : le numéro doit être au moins 2.24.4.
+
 **Étape 2. Vérifier la mémoire**
 
 ```bash
@@ -48,7 +54,7 @@ uv --version
 ## Installer
 
 **Étape 1. Entrer dans le dossier du dépôt**
-Le dépôt est le dossier qui contient ce manuel, avec les programmes d'installation et les exemples. Le copier d'abord dans Ubuntu, puis y entrer ; si le dossier est ailleurs, écrire son chemin complet.
+Le dépôt est le dossier qui contient ce manuel, avec les programmes d'installation et les exemples. S'il est encore dans les fichiers de Windows, le copier dans son dossier personnel Ubuntu (dans l'Explorateur : « Linux » › « Ubuntu » › « home »). Puis y entrer ; s'il est ailleurs, écrire son chemin complet.
 
 ```bash
 cd Langfuse-Test-Bench

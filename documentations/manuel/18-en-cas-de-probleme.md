@@ -25,7 +25,7 @@ Le message s'affiche sous le bouton.
 
 ### « The model returned no output »
 
-**Étape 2. Reconnaître le message**
+**Étape 1. Reconnaître le message**
 *Où* : menu de gauche › « Playground » › « Submit ».
 Le message s'affiche à la place de la réponse.
 
@@ -49,6 +49,8 @@ Le message s'affiche à la place de la réponse.
 ```bash
 docker compose restart langfuse-worker
 ```
+
+Si le message apparaît quand même avec ce dépôt, la commande est `service/compose.sh restart langfuse-worker`.
 
 ## Dans le terminal
 

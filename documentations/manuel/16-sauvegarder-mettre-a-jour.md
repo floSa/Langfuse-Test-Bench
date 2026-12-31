@@ -25,7 +25,7 @@ Le copier sur un autre disque. Il contient toutes les données **et** les secret
 
 ## Restaurer
 
-Remplacer le nom par celui du fichier voulu. Les données actuelles sont d'abord sauvegardées à leur tour ; compter environ trois minutes. Sur un ordinateur neuf, copier le dépôt et le fichier de sauvegarde dans `donnees/sauvegardes/`, puis lancer la même commande : il n'est pas nécessaire d'installer avant.
+Remplacer le nom par celui du fichier voulu. Les données actuelles sont d'abord sauvegardées à leur tour ; compter environ trois minutes. Sur un ordinateur neuf, copier le dépôt, y créer le dossier avec `mkdir -p donnees/sauvegardes`, y placer le fichier de sauvegarde, puis lancer la même commande : il n'est pas nécessaire d'installer avant.
 
 ```bash
 service/restaurer.sh donnees/sauvegardes/langfuse-AAAAMMJJ-HHMMSS.tar.gz

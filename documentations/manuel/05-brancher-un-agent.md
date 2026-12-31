@@ -478,7 +478,7 @@ Vérifier l'entrée et la sortie.
 ## Appliquer à son propre agent
 
 1. Repérer sa famille dans le tableau du début du chapitre.
-2. Copier les lignes qui portent « AJOUT » ; les autres lignes en `+` ne sont que des lignes existantes modifiées. Installer la bibliothèque dans son projet : `uv add langfuse`.
+2. Reporter les lignes qui portent « AJOUT » ou « MODIFIÉ », ainsi que l'appel à l'agent réécrit dans les lignes `+`. Installer la bibliothèque dans son projet : `uv add langfuse`.
 3. Donner au programme les trois variables `LANGFUSE_…` du chapitre 03.
 4. Choisir un nom de trace qui dit ce que fait l'agent.
 5. Poser une question, puis vérifier dans « Tracing » que chaque appel au modèle et chaque outil apparaît.

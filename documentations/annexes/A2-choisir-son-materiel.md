@@ -37,7 +37,7 @@ Les pics sont [Vérifié] ([banc](../../banc-essai/resultats/langfuse/banc-2026-
 | | Sans modèle local | Avec un modèle local |
 |---|---|---|
 | Mémoire | 16 Go, dont 8 pour Linux | 32 Go |
-| Carte graphique | aucune | 6 Go pour Qwen3.5-4B en Q4_K_M |
+| Carte graphique | aucune | environ 4 Go libres pour Qwen3.5-4B en Q4_K_M |
 | Statut | [Estimation] : 3 Go mesurés en pic, plus le système et la marge | [Estimation] : 3,7 Go de mémoire graphique relevés avec un contexte de 24 576 tokens |
 
 L'éditeur demande au moins 4 cœurs, 16 Gio de mémoire et 100 Gio de disque pour une installation Docker Compose. [Source] Aucun essai n'a été fait sur une machine plus petite que celle décrite ici. [À tester]

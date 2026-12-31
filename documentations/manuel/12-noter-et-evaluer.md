@@ -23,6 +23,8 @@ Cliquer sur « pass or fail » (pastille 3).
 ![trace agent-maison, Annotate](../img/12-noter-et-evaluer/01-annoter.png)
 *Écran : trace agent-maison, Annotate.*
 
+L'image vient d'un projet plus avancé : la liste peut être plus courte.
+
 | N° | Élément | Rôle |
 |---|---|---|
 | 1 | « Annotate » | ouvre le panneau de notes |
@@ -128,6 +130,8 @@ Parcourir la liste.
 
 ![Scores](../img/12-noter-et-evaluer/06-toutes-les-notes.png)
 *Écran : Scores.*
+
+L'image vient d'un projet plus avancé : la liste peut être plus courte.
 
 | N° | Élément | Rôle |
 |---|---|---|
@@ -244,7 +248,7 @@ Une file d'annotation (« annotation queue ») est une liste de réponses à rel
 
 **Étape 1. Créer la file**
 *Où* : menu de gauche › « Human annotation » › « New queue ».
-Donner un nom, ajouter « pass or fail » avec « Add score », puis cliquer sur « Create queue » (pastille 3).
+Donner le nom `reponses-a-relire`, ajouter « pass or fail » avec « Add score », puis cliquer sur « Create queue » (pastille 3).
 
 ![New annotation queue](../img/12-noter-et-evaluer/10-nouvelle-file.png)
 *Écran : New annotation queue.*

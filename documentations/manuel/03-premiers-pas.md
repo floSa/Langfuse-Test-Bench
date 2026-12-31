@@ -168,7 +168,7 @@ nano banc-essai/exemples/.env
 
 **Étape 4. Copier la clé**
 *Où* : fenêtre « API Keys ».
-Cliquer sur l'icône de copie (pastille 1), la coller dans le fichier après `LANGFUSE_SECRET_KEY=`, et seulement ensuite cliquer sur « Done ». La clé secrète n'est montrée qu'une fois.
+Cliquer sur l'icône de copie (pastille 1), la coller dans le fichier à la place de l'exemple `sk-lf-...`, et seulement ensuite cliquer sur « Done ». La clé secrète n'est montrée qu'une fois.
 
 ![API Keys, clé créée](../img/03-premiers-pas/09-cle-creee.png)
 *Écran : API Keys, clé créée.*
@@ -184,7 +184,7 @@ L'image vient d'un projet plus avancé : le nombre de clés et de permissions pe
 ## Donner la clé aux programmes
 
 **Étape 1. Compléter le fichier**
-Dans le même fichier, remplir les trois lignes, puis enregistrer :
+Dans le même fichier, remplacer aussi `identifiant-du-projet`, vérifier les trois lignes, puis enregistrer :
 
 ```text
 LANGFUSE_SECRET_KEY=la clé copiée, qui commence par sk-lf-

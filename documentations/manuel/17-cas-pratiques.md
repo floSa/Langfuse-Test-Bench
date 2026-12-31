@@ -64,7 +64,7 @@ Laisser « production » décochée (chapitre 11).
 
 **Étape 5. Mesurer**
 *Où* : « Experiments » › « Compare ».
-Lancer les deux commandes, l'une pour la version 1, l'autre pour la version 3, puis comparer. Si la note ne monte pas, écrire une autre version : la deuxième consigne de ce manuel semblait bonne et n'apportait rien.
+Lancer les deux commandes, l'une pour la version 1, l'autre pour la version 3, puis comparer. Si la note ne monte pas, écrire une autre version et remplacer 3 par son numéro, ici et à l'étape 6 : la deuxième consigne de ce manuel semblait bonne et n'apportait rien.
 
 ```bash
 uv run --env-file banc-essai/exemples/.env python banc-essai/exemples/14_experience.py 1

@@ -88,7 +88,7 @@ Une alerte surveille un chiffre et prévient quand il dépasse un seuil. Elle a 
 
 **Étape 1. Choisir le chiffre et le seuil**
 *Où* : menu de gauche › « Alerts » › « New alert ».
-Compter les étapes dont « Status » vaut « ERROR », avec un seuil de 0 sur 5 minutes.
+Garder « Observations », ajouter un filtre avec « Add filter » : « Status », « any of », « ERROR ». Écrire 0 dans « Threshold » et garder « 5 minutes ».
 
 ![Alert Configuration](../img/14-tableaux-de-bord/06-nouvelle-alerte.png)
 *Écran : Alert Configuration.*

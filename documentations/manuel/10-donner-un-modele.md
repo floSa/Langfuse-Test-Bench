@@ -57,6 +57,8 @@ Remplir les champs, puis cliquer sur « Show advanced settings » (pastille 4).
 ![New LLM connection, seconde partie](../img/10-donner-un-modele/03-adresse-et-modele.png)
 *Écran : New LLM connection, seconde partie.*
 
+Si aucun champ n'apparaît sous « Custom models », cliquer sur « Add custom model name ».
+
 L'adresse de l'image, `http://banc-modele:8080/v1`, est celle du serveur lancé par `service/modele.sh` (chapitre 05), vue depuis Langfuse. Pour un autre serveur, prendre l'adresse du tableau au début de ce chapitre.
 
 | N° | Élément | Rôle |
