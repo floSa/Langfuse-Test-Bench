@@ -85,8 +85,10 @@ Les 240 verdicts connus sont retrouvés un par un. Fiche complète, avec les lig
 | 10 | `output` vaut 0 alors que le modèle a écrit 200 jetons | les jetons de réflexion sont rangés à part, dans `output_reasoning_tokens` | lire « total » |
 | 11 | créer un juge par programme échoue avec `ReadTimeout`, mais le juge existe | Langfuse interroge le modèle à la création ; il n'était pas encore chargé | charger le modèle avant, `LANGFUSE_TIMEOUT=90` |
 | 12 | un juge en service accepté, mais aucune note sur 20 réponses | la connexion au modèle n'existait pas encore ; l'API ne dit rien, l'écran « Evaluators » affiche « BLOCKED » | créer la connexion d'abord, supprimer le juge bloqué, le recréer |
+| 13 | une règle de jugement reste active après la fin du programme | un programme arrêté de force laisse sa règle ; relancé, il en créerait une seconde et chaque réponse serait jugée deux fois | regarder « Evaluators », « Rules » après un arrêt ; `02_juger.py` retire l'ancienne |
+| 14 | la raison du juge vaut `None` dans l'API | les notes ne la rendent que sur demande | `fields="details"` |
 
-[Vérifié] pour les douze, pendant les essais ; les pièges 1, 7 et 9 se voient à l'écran, les autres dans les réponses de l'API.
+Tous ont été rencontrés pendant les essais [Vérifié]. Pour le 13, la règle restée active a été vue ; le double jugement est déduit [Estimation].
 
 ## 6. Non couvert et non vérifié
 

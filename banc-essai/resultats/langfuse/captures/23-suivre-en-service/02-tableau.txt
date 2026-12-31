@@ -10,39 +10,43 @@ sdk-experiment
 Filters
 Add widget
 Réponses
-60
+80
 Durée, 95 % des réponses
 26
 s
 Coût d'électricité
 $0.00
-$0.002
 $0.004
 $0.006
 $0.008
+$0.01
 chat
-$0.006088
+$0.00818
 Notes vraies, par type
 0
 0.2
 0.4
 0.6
+0.8
+juge-en-service
+0.625
 avis-utilisateur
-0.6
+0.615385
 dit-ne-pas-savoir
 0.066667
 plus-de-30-s
 0.033333
 avec-avertissement
-0.016667
+0.025
 Jetons lus, par modèle
 0
 500K
 1M
 1.5M
 2M
+2.5M
 chat
-1.752M
+2.343M
 Atelier Vélo
 Go to...
 Ctrl

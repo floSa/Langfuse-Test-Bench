@@ -90,7 +90,9 @@ La commande suivante crée un juge, le règle sur **la moitié** des réponses (
 uv run --env-file banc-essai/exemples/.env python banc-essai/modeles/04_application_en_service.py juge
 ```
 
-@@JUGE_SERVICE@@
+*Résultat* : 8 réponses jugées sur 20, dont 5 acceptées. Le tirage se fait réponse par réponse : « la moitié » donne rarement 10 exactement.
+
+Exemple de refus, avec la raison du juge : « L'assistant n'a pas fourni de résultat précis. Il indique une incapacité technique à répondre. » Ce juge repère bien une absence de réponse. Il l'écrit lui-même ailleurs : il ne peut pas vérifier un calcul sans les données.
 
 ## Lire les chiffres et le tableau de bord
 
@@ -100,7 +102,17 @@ uv run --env-file banc-essai/exemples/.env python banc-essai/modeles/04_applicat
 uv run --env-file banc-essai/exemples/.env python banc-essai/modeles/04_application_en_service.py chiffres
 ```
 
-@@CHIFFRES@@
+*Résultat*, sur les 80 réponses envoyées (60, puis 20 pour le juge) :
+
+| Chiffre | Valeur |
+|---|---|
+| Durée, médiane | 12,5 s |
+| Durée, 95 % des réponses en moins de | 25,9 s |
+| Jetons lus, écrits | 2 343 078, 65 418 |
+| Électricité de la carte | 0,008 $ |
+| « dit-ne-pas-savoir » | 6,7 % de 60 réponses |
+| « plus-de-30-s » | 3,3 % de 60 réponses |
+| « avec-avertissement » | 2,5 % de 80 réponses |
 
 **Étape 2. Créer le tableau de bord**
 

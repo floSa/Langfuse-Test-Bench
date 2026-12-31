@@ -98,9 +98,12 @@ def juger(lf, version, faux):
     d = jeu(lf)
     faites = notes_du_juge(lf, experience, nom)
     restent = [i for i in d.items if i.metadata["id"] in lignes and i.metadata["id"] not in faites]
-    print(f"{nom} version {evaluateur.version}, {version} : {len(faites)} notes déjà là, {len(restent)} à demander")
+    print(f"{nom} version {evaluateur.version}, {version} : {len(faites)} notes déjà là, {len(restent)} à demander", flush=True)
     if not restent:
         return
+    for ancienne in lf.api.evaluation_rules.list(limit=100).data:  # laissée par un arrêt brutal : elle ferait juger deux fois
+        if ancienne.name == experience:
+            lf.api.evaluation_rules.delete(ancienne.id)
     regle = lf.api.evaluation_rules.create(
         name=experience, enabled=True, evaluator_assignments=[EvaluationRuleEvaluatorAssignmentInput(evaluator_id=evaluateur.id)],
         filter=[EvaluationRuleFilter_StringOptions(column="datasetId", operator=EvaluationRuleOptionsFilterOperator.ANY_OF, value=[d.id]),
@@ -108,7 +111,7 @@ def juger(lf, version, faux):
     fin = time.time() + int(os.environ.get("SECONDES", 540))
     try:
         for debut in range(0, len(restent), 4):  # quatre à la fois : le serveur local ne traite qu'une question à la fois
-            if time.time() > fin - 40:
+            if time.time() > fin - 90:
                 print("morceau fini, à relancer")
                 break
             lot = restent[debut:debut + 4]

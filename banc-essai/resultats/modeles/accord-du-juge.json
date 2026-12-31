@@ -1,12 +1,33 @@
 {
  "sans-reference": {
-  "reponses": 5,
-  "accords": 4,
-  "accord_pourcent": 80.0,
-  "justes_acceptees": "4 sur 4",
-  "fausses_refusees": "0 sur 1",
-  "kappa": 0.0,
+  "reponses": 27,
+  "accords": 23,
+  "accord_pourcent": 85.2,
+  "justes_acceptees": "23 sur 24",
+  "fausses_refusees": "0 sur 3",
+  "kappa": -0.06,
   "desaccords": [
+   {
+    "id": "factures-ligne-100-nov",
+    "juge": true,
+    "correcteur": false,
+    "raison_du_juge": "L'assistant répond correctement à la question. Le tableau de données fournit les éléments nécessaires : le nombre total de factures (100), le nombre de factures ayant une ligne de plus de 60 euros (93) et le pourcentage calculé (93,0). La réponse textuelle est cohérente avec ces données et respecte la consigne d'arrondi à une décimale.",
+    "raison_du_correcteur": "97.9 absent"
+   },
+   {
+    "id": "en-ligne-les-deux",
+    "juge": false,
+    "correcteur": true,
+    "raison_du_juge": "L'assistant fournit deux informations : le nombre de commandes (44) et le chiffre d'affaires (331 499,00 €). Si le chiffre d'affaires correspond parfaitement à la donnée fournie dans le \"Tableau 1\" (ca = 331499.0), le nombre de commandes (44) n'apparaît nulle part dans les données fournies (le tableau ne contient qu'une seule colonne 'ca'). Par conséquent, on ne peut pas confirmer que le chiffre 44 est juste en se basant sur les preuves fournies ; l'assistant semble avoir halluciné cette valeur ou l'a obtenue d'une source non présentée ici.",
+    "raison_du_correcteur": ""
+   },
+   {
+    "id": "classe-puis-age",
+    "juge": true,
+    "correcteur": false,
+    "raison_du_juge": "L'assistant a répondu aux deux parties de la question : il a identifié la classe ayant le meilleur taux de survie (la première classe) et a fourni l'âge moyen de ses survivants (28,34 ans). La valeur de l'âge moyen est directement confirmée par le tableau fourni.",
+    "raison_du_correcteur": "35.37 absent"
+   },
    {
     "id": "panier-une-ligne",
     "juge": true,

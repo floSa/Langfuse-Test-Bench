@@ -12,11 +12,11 @@ Filters
 Environment
 Select
 Text
-sdk-experiment
 langfuse-llm-as-a-judge
+sdk-experiment
 langfuse-code-eval
-default
 production
+default
 Session ID
 User IDs
 Trace Tags
@@ -58,6 +58,82 @@ Traces
 Total Cost
 	
 Usage
+
+
+	
+jugee-04
+	
+2026-12-28 16:02:15
+	
+1m 03s
+	
+production
+	
+	
+farid
+	
+5
+	
+$0.000749
+	
+177,454 → 6,485 (∑ 183,939)
+
+
+	
+jugee-03
+	
+2026-12-28 16:02:15
+	
+25.00s
+	
+production
+	
+	
+elodie
+	
+5
+	
+$0.000533
+	
+152,862 → 3,942 (∑ 156,804)
+
+
+	
+jugee-02
+	
+2026-12-28 16:02:15
+	
+15.00s
+	
+production
+	
+	
+driss
+	
+5
+	
+$0.000361
+	
+119,988 → 2,889 (∑ 122,877)
+
+
+	
+jugee-01
+	
+2026-12-28 16:02:15
+	
+26.00s
+	
+production
+	
+	
+camille
+	
+5
+	
+$0.000449
+	
+140,731 → 3,340 (∑ 144,071)
 
 
 	

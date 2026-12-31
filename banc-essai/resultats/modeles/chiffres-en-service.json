@@ -1,17 +1,17 @@
 {
  "réponses": [
   {
-   "count_count": 120,
-   "p50_latency": 12675,
+   "count_count": 80,
+   "p50_latency": 12540,
    "p95_latency": 25885.99999999999
   }
  ],
  "modèle": [
   {
    "providedModelName": "chat",
-   "sum_inputTokens": 3504086,
-   "sum_outputTokens": 97524,
-   "sum_totalCost": 0.010727304194
+   "sum_inputTokens": 2343078,
+   "sum_outputTokens": 65418,
+   "sum_totalCost": 0.008180311306
   },
   {
    "providedModelName": null,
@@ -22,24 +22,29 @@
  ],
  "notes vrai ou faux": [
   {
+   "name": "avec-avertissement",
+   "count_count": 80,
+   "avg_value": 0.025
+  },
+  {
    "name": "plus-de-30-s",
-   "count_count": 120,
+   "count_count": 60,
    "avg_value": 0.03333333333333333
   },
   {
    "name": "dit-ne-pas-savoir",
-   "count_count": 120,
-   "avg_value": 0.4166666666666667
-  },
-  {
-   "name": "avec-avertissement",
    "count_count": 60,
-   "avg_value": 0.016666666666666666
+   "avg_value": 0.06666666666666667
   },
   {
    "name": "avis-utilisateur",
-   "count_count": 15,
-   "avg_value": 0.7333333333333333
+   "count_count": 13,
+   "avg_value": 0.6153846153846154
+  },
+  {
+   "name": "juge-en-service",
+   "count_count": 8,
+   "avg_value": 0.625
   }
  ]
 }
