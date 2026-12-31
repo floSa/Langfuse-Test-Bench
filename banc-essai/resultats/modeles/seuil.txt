@@ -1,0 +1,4 @@
+langfuse.experiment.RegressionError: Regression on `justes`: 47 (threshold 54)
+code 1
+gemma-4-26b-lite : 57 justes, seuil 54 atteint
+code 0

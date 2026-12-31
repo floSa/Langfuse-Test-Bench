@@ -1,0 +1,293 @@
+assistant-atelier
+30d
+Past 30 days
+Experiments
+Run experiment
+name:*par-le-web*⁠ 
+Press Enter or Space to edit values. Use Left and Right Arrow to return to the query.
+My Views
+0
+Columns
+15/17
+3 selected
+Compare
+Run Evaluator
+Filters
+1
+Name
+Clear
+Dataset
+Select
+Text
+data-analyst-60
+livraisons
+Metadata
+Categorical Scores
+Numeric Scores
+Boolean Scores
+secondes
+observation
+Line
+0
+10
+20
+chat · par-le-web · pa…
+gemma-4-26b-lite · par…
+gemma-4-26b-lite · par…
+gemma-4-e4b · par-le-w…
+															
+
+	
+Name
+	
+Item Count
+	
+Error Count
+	
+Start Time
+sorted descending
+	
+Dataset
+	
+Referenced Prompts
+	
+Latency (s)
+	
+Total Cost ($)
+	
+Trace Scores
+	
+Ⓑ fausse-sans-alerte (api) · Observation
+	
+Ⓑ juste (api) · Observation
+	
+# secondes (api) · Observation
+	
+Ⓒ verdict (api) · Observation
+	
+# justes (api) · Experiment
+	
+# secondes-mediane (api) · Experiment
+
+
+	
+gemma-4-e4b · par-le-web · passage 2
+	
+60
+	
+0
+	
+2026-12-28 14:11:52
+	
+data-analyst-60
+	
+	
+Ø 0.0002s
+	
+not recorded
+	
+	
+false: 47 · true: 13
+	
+false: 17 · true: 43
+	
+Ø 9.22
+	
+faux: 13 · juste: 43 · ne sait pas: 4
+	
+43.00
+	
+8.22
+
+
+	
+gemma-4-e4b · par-le-web · passage 1
+	
+60
+	
+0
+	
+2026-12-28 14:11:48
+	
+data-analyst-60
+	
+	
+Ø 0.0004s
+	
+not recorded
+	
+	
+false: 47 · true: 13
+	
+false: 17 · true: 43
+	
+Ø 9.12
+	
+faux: 13 · juste: 43 · ne sait pas: 4
+	
+43.00
+	
+7.99
+
+
+	
+gemma-4-26b-lite · par-le-web · passage 2
+	
+60
+	
+0
+	
+2026-12-28 14:11:45
+	
+data-analyst-60
+	
+	
+Ø 0.0002s
+	
+not recorded
+	
+	
+false: 57 · true: 3
+	
+false: 3 · true: 57
+	
+Ø 10.97
+	
+faux: 3 · juste: 57
+	
+57.00
+	
+10.70
+
+
+	
+gemma-4-26b-lite · par-le-web · passage 1
+	
+60
+	
+0
+	
+2026-12-28 14:11:39
+	
+data-analyst-60
+	
+	
+Ø 0.0003s
+	
+not recorded
+	
+	
+false: 57 · true: 3
+	
+false: 3 · true: 57
+	
+Ø 11.26
+	
+faux: 3 · juste: 57
+	
+57.00
+	
+11.10
+
+
+	
+chat · par-le-web · passage 2
+	
+60
+	
+0
+	
+2026-12-28 14:11:35
+	
+data-analyst-60
+	
+	
+Ø 0.0002s
+	
+not recorded
+	
+	
+false: 52 · true: 8
+	
+false: 13 · true: 47
+	
+Ø 15.01
+	
+faux: 9 · juste: 47 · ne sait pas: 4
+	
+47.00
+	
+12.53
+
+
+	
+chat · par-le-web · passage 1
+	
+60
+	
+0
+	
+2026-12-28 14:11:32
+	
+data-analyst-60
+	
+	
+Ø 0.0002s
+	
+not recorded
+	
+	
+false: 52 · true: 8
+	
+false: 13 · true: 47
+	
+Ø 15.16
+	
+faux: 9 · juste: 47 · ne sait pas: 4
+	
+47.00
+	
+12.68
+
+Rows per page
+
+50
+Page
+of 1
+Go to first page
+Go to previous page
+Go to next page
+Go to last page
+Atelier Vélo
+Go to...
+Ctrl
+K
+Home
+Dashboards
+Observability
+Tracing
+Sessions
+Users
+Topics
+BETA
+Alerts
+Context management
+Skills
+Prompts
+Evaluation
+Playground
+Scores
+Evaluators
+Human annotation
+Datasets
+Experiments
+Infrastructure
+AI Gateway
+Settings
+Book a call
+Support
+CM
+Camille Martin
+v4.105.0 OSS
+
+Experiments | Langfuse
