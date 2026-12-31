@@ -312,12 +312,18 @@ def mise_en_production(s):
                                         (s.bouton("Save"), "Save")])
     production.click()
     s.pg.wait_for_timeout(500)
-    s.bouton("Save").click()
+    s.bouton("Save and promote to production").click()
     s.pg.wait_for_timeout(2500)
     s.ecran("07-version-3-en-production", [(s.vu("production").last, "production")])
     s.vu("Metrics").first.click()
     s.pg.wait_for_timeout(3000)
     s.ecran("08-mesures-par-version", [(s.vu("Metrics").first, "Metrics")])
+
+
+def ecrire(s, zone, valeur):
+    zone.click()
+    s.pg.keyboard.press("Control+a")
+    s.pg.keyboard.insert_text(valeur)
 
 
 def comparer(s):
@@ -334,10 +340,20 @@ def comparer(s):
                             (s.vu("false").first, "note")])
     ouvrir_trace(s, racines("agent-maison")[0].trace_id)
     s.bouton("Add to").first.click()
-    s.pg.get_by_role("menuitem", name="Dataset").hover()
-    s.pg.get_by_role("menuitem", name="Dataset").press("ArrowRight")
+    jeu = s.pg.get_by_role("menuitem", name="Dataset", exact=True)
+    jeu.hover()
     s.pg.wait_for_timeout(1000)
-    s.ecran("05-ajouter-une-trace", [(s.bouton("Add to").first, "Add to"), (s.pg.get_by_role("menuitem", name="Dataset"), "Dataset")])
+    livraisons = s.vu("livraisons").last
+    s.ecran("05-ajouter-une-trace", [(s.bouton("Add to").first, "Add to"), (jeu, "Dataset"), (livraisons, "livraisons")])
+    livraisons.click()
+    s.pg.wait_for_timeout(2500)
+    d = s.dialogue()
+    ecrire(s, d.locator(".cm-content").nth(0), '{"question": "Où en est la commande C-102, et combien coûte sa livraison à Nantes ?"}')
+    ecrire(s, d.locator(".cm-content").nth(1), '{"prix": 14.6}')
+    s.ecran("06-corriger-la-question", [(d.get_by_text("Target datasets"), "Target datasets"), (d.locator(".cm-content").nth(0), "Input"),
+                                        (d.locator(".cm-content").nth(1), "Expected output"), (d.get_by_role("button", name="Add to dataset"), "Add to dataset")])
+    d.get_by_role("button", name="Add to dataset").click()
+    s.pg.wait_for_timeout(2500)
 
 
 def noter(s):
@@ -348,10 +364,76 @@ def noter(s):
     s.ecran("01-annoter", [(s.bouton("Annotate").first, "Annotate"), (s.bouton("Add score"), "Add score"), (s.vu("pass or fail"), "pass or fail"),
                            (s.vu("Add score config"), "Add score config")])
     s.vu("pass or fail").click()
-    s.pg.keyboard.press("Escape")
+    s.pg.wait_for_timeout(500)
+    s.vu("Annotate").last.click()
     s.pg.wait_for_timeout(1000)
-    s.pg.screenshot(path=str(RACINE / "donnees/annoter.png"))
-    print([(b.inner_text(), b.get_attribute("role")) for b in s.pg.locator("main button").all() if b.is_visible()][-14:])
+    echec = s.pg.get_by_role("radio", name="Fail").or_(s.bouton("Fail", False)).or_(s.vu("Fail")).first
+    s.ecran("02-choisir-la-note", [(s.vu("pass or fail").first, "pass or fail"), (echec, "Fail")])
+    echec.click()
+    s.pg.wait_for_timeout(1500)
+
+
+def commenter(s):
+    ouvrir_trace(s, racines("agent-maison")[0].trace_id)
+    s.bouton("Comment").first.click()
+    s.pg.wait_for_timeout(1500)
+    champ = s.pg.get_by_role("textbox").last
+    champ.fill("Le modèle a inventé le poids : 2,5 kg au lieu de 2,4 kg.")
+    s.ecran("03-commenter", [(s.vu(motif("^pass or fail")).first, "note"), (champ, "commentaire"), (s.bouton("Comment").last, "Comment")])
+    s.bouton("Comment").last.click()
+    s.pg.wait_for_timeout(1500)
+
+
+JUGE = ("Note la politesse de la réponse faite à un client, de 0 (sèche) à 1 (très courtoise).\n\n"
+        "Question : {{input}}\nRéponse : {{output}}")
+
+
+def evaluateur(s):
+    s.page("/evals/new", s.bouton("Create evaluator"))
+    s.pg.wait_for_timeout(2500)
+    s.bouton("Select a model", False).click()
+    s.pg.wait_for_timeout(1200)
+    s.vu("qwen3.5-4b").last.click()
+    s.pg.keyboard.press("Escape")
+    s.pg.wait_for_timeout(800)
+    ecrire(s, s.pg.locator(".cm-content").first, JUGE)
+    nom = s.pg.get_by_placeholder("Evaluator name")
+    nom.fill("politesse-juge")
+    s.pg.wait_for_timeout(1500)
+    s.ecran("07-evaluateur", [(s.vu("LLM-as-a-judge").first, "Method"), (s.bouton("qwen3.5-4b", False).first, "Model"), (s.pg.locator(".cm-content").first, "Prompt"),
+                              (s.vu("Return").first, "Return"), (nom, "Name"), (s.vu(motif("^Matching observations")).first, "Matching observations"), (s.bouton("Run test"), "Run test"),
+                              (s.bouton("Create evaluator"), "Create evaluator")])
+    s.bouton("Run test").click()
+    s.pg.wait_for_timeout(15000)
+    s.ecran("08-essai-de-l-evaluateur", [(s.vu("Test").last, "Test")])
+    s.bouton("Create evaluator").click()
+    s.pg.wait_for_timeout(4000)
+    s.ecran("09-mettre-en-service", [(s.vu("Reuse the configured filters"), "Reuse the configured filters"),
+                                     (s.vu("Run evaluator on past observations matching these filters"), "past observations"),
+                                     (s.vu("Sampling"), "Sampling"), (s.bouton("Execute"), "Execute")])
+    s.bouton("Execute").click()
+    s.pg.wait_for_timeout(4000)
+    s.page("/evals")
+    s.pg.wait_for_timeout(3000)
+    s.pg.screenshot(path=str(RACINE / "donnees/juge.png"))
+
+
+def file_humaine(s):
+    s.page("/annotation-queues", s.bouton("New queue").first)
+    s.bouton("New queue").first.click()
+    d = s.dialogue()
+    d.locator("input").first.fill("reponses-a-relire")
+    d.get_by_role("button", name="Add score").click()
+    s.pg.wait_for_timeout(600)
+    s.vu("pass or fail").last.click()
+    s.pg.wait_for_timeout(400)
+    d.get_by_text("New annotation queue").click()
+    s.pg.wait_for_timeout(600)
+    s.ecran("10-nouvelle-file", [(d.locator("input").first, "Name"), (d.get_by_text("Score configs"), "Score configs"),
+                                 (d.get_by_role("button", name="Create queue"), "Create queue")])
+    d.get_by_role("button", name="Create queue").click()
+    s.pg.wait_for_timeout(2500)
+    s.pg.screenshot(path=str(RACINE / "donnees/file.png"))
 
 
 def notes(s):
@@ -383,17 +465,128 @@ def tableaux(s):
     s.ecran("01-nouveau-tableau", [(d.get_by_text("Agent Dashboard"), "Agent Dashboard"), (d.get_by_text("Cost Dashboard"), "Cost Dashboard"),
                                    (d.get_by_text("Blank dashboard"), "Blank dashboard")])
     d.get_by_text("Agent Dashboard").click()
-    s.pg.wait_for_timeout(7000)
+    s.pg.wait_for_timeout(8000)
     print(s.pg.url)
-    s.ecran("02-tableau-agents", [])
-    s.page("/widgets/new")
+    s.ecran("02-tableau-agents", [(s.vu(motif("^Env$")).first, "Env"), (s.bouton("Filters"), "Filters"), (s.bouton("Past 1 day", False).first, "période")])
+    s.page("/dashboards", s.bouton("New dashboard"))
+    s.bouton("New dashboard").click()
+    s.dialogue().get_by_text("Blank dashboard").click()
+    s.bouton("Add your first widget").click()
+    s.pg.wait_for_timeout(1500)
+    d = s.dialogue()
+    s.ecran("03-choisir-un-graphique", [(s.vu("Bar chart").last, "Bar chart"), (d.get_by_text("Start from a template"), "Start from a template")])
+    d.get_by_text("Bar chart").click()
     s.pg.wait_for_timeout(3000)
-    s.pg.screenshot(path=str(RACINE / "donnees/widget.png"))
+    d = s.dialogue()
+    d.get_by_placeholder("Widget name").fill("Réponses par nom d'observation")
+    d.get_by_role("combobox").filter(has_text="None").click()
+    s.pg.wait_for_timeout(700)
+    s.pg.get_by_role("option", name="Observation Name").or_(s.pg.get_by_role("option", name="Name", exact=True)).first.click()
+    s.pg.wait_for_timeout(2500)
+    s.ecran("04-regler-le-graphique", [(d.get_by_placeholder("Widget name"), "Widget name"), (d.get_by_text("From", exact=True), "From"),
+                                       (d.get_by_text("Aggregate", exact=True), "Aggregate"), (d.get_by_text("Group by", exact=True), "Group by"),
+                                       (d.get_by_role("heading", name="Preview"), "Preview"), (d.get_by_role("button", name="Add widget"), "Add widget")])
+    d.get_by_role("button", name="Add widget").click()
+    s.pg.wait_for_timeout(3500)
+    s.ecran("05-tableau-rempli", [(s.bouton("Add widget"), "Add widget"), (s.vu("Réponses par nom d'observation").first, "graphique")])
 
 
 def alertes(s):
     s.page("/alerts/new", s.bouton("Create Alert"))
-    s.pg.screenshot(path=str(RACINE / "donnees/alerte.png"))
+    s.pg.wait_for_timeout(1500)
+    s.pg.locator("main button").filter(has_text=motif("^Column$")).first.click()
+    s.vu("Status").last.scroll_into_view_if_needed()
+    s.vu("Status").last.click()
+    s.pg.wait_for_timeout(800)
+    s.pg.locator("main button, main [role=combobox]").filter(has_text=motif("^Value$")).first.click()
+    s.pg.wait_for_timeout(800)
+    s.vu("ERROR").last.click()
+    s.pg.keyboard.press("Escape")
+    seuil = s.pg.get_by_placeholder("0", exact=True)
+    seuil.fill("0")
+    titre = s.pg.get_by_placeholder("Count of Observations", exact=False)
+    titre.fill("Une erreur est arrivée")
+    s.pg.wait_for_timeout(1500)
+    s.ecran("06-nouvelle-alerte", [(s.vu("Observations").last, "Metric"), (s.vu("Status").first, "Status"), (seuil, "Threshold"),
+                                   (s.vu("5 minutes").first, "Over the past"), (titre, "Title"), (s.vu("Live Preview"), "Live Preview"),
+                                   (s.bouton("Create Alert"), "Create Alert")])
+    s.bouton("Automation").scroll_into_view_if_needed()
+    s.bouton("Automation").click()
+    s.pg.wait_for_timeout(800)
+    s.ecran("07-prevenir-quelqu-un", [(s.vu("Webhook").last, "Webhook"), (s.vu("Slack").last, "Slack"), (s.vu("PagerDuty").last, "PagerDuty")])
+
+
+def juge_resultat(s):
+    s.page("/evals", s.vu("politesse-juge").first)
+    s.pg.wait_for_timeout(1500)
+    s.ecran("13-evaluateurs", [(s.vu("politesse-juge").first, "politesse-juge"), (s.vu(motif("^healthy$")).first, "Status"), (s.vu("Rules").first, "Rules")])
+    s.vu("Rules").first.click()
+    s.pg.wait_for_timeout(1500)
+    s.ecran("14-regle", [(s.pg.get_by_role("switch").first, "Enabled"), (s.vu(motif("^isRootObservation")).last, "Filters")])
+    s.page("/scores", s.pg.get_by_role("columnheader", name="Value"))
+    s.ecran("15-note-du-juge", [(s.vu("politesse-juge").first, "politesse-juge"), (s.pg.get_by_role("columnheader", name="Comment"), "Comment")])
+
+
+def invitation(s):
+    s.page("/settings/members", s.vu("Membership Invites"))
+    s.ecran("02b-invitation-en-attente", [(s.vu("Membership Invites"), "Membership Invites"), (s.vu("noe@atelier-velo.example"), "adresse"), (s.vu("MEMBER").last, "rôle")])
+
+
+def exporter(s):
+    s.page("/traces", s.bouton("Export"))
+    s.pg.wait_for_timeout(1500)
+    s.bouton("Export").click()
+    s.pg.wait_for_timeout(800)
+    csv = s.pg.get_by_role("menuitem", name=motif("CSV")).first
+    print([x.inner_text() for x in s.pg.get_by_role("menuitem").all()])
+    s.ecran("01-exporter", [(s.bouton("Export"), "Export"), (csv, "CSV")])
+    csv.click()
+    s.pg.wait_for_timeout(15000)
+    s.page("/settings/exports")
+    s.pg.wait_for_timeout(2500)
+    s.ecran("02-exports", [(s.lien("Exports").first, "Exports"), (s.pg.get_by_role("columnheader", name="Status"), "Status")])
+    s.page("/settings")
+    s.pg.wait_for_timeout(2000)
+    supprimer = s.bouton("Delete Project", False)
+    s.ecran("03-supprimer-un-projet", [(s.bouton("Transfer Project"), "Transfer Project"), (supprimer, "Delete Project")])
+
+
+def pannes(s):
+    """Écrans d'erreur provoqués exprès ; le serveur de modèle doit être arrêté."""
+    s.page("/playground", s.bouton("Submit"))
+    s.pg.wait_for_timeout(2000)
+    zones = s.pg.locator(".cm-content")
+    ecrire(s, zones.nth(0), "Réponds en une phrase.")
+    ecrire(s, zones.nth(1), "Bonjour")
+    s.bouton("Submit").click()
+    s.pg.wait_for_timeout(20000)
+    s.pg.screenshot(path=str(RACINE / "donnees/panne-modele.png"))
+    print(s.pg.locator("main").inner_text()[-700:])
+
+
+def file_suite(s):
+    ouvrir_trace(s, racines("agent-maison")[1].trace_id)
+    s.bouton("Add to").first.click()
+    menu = s.pg.get_by_role("menuitem", name="Annotation queue", exact=True)
+    menu.hover()
+    s.pg.wait_for_timeout(1000)
+    file = s.vu("reponses-a-relire").last
+    s.ecran("11-mettre-dans-la-file", [(s.bouton("Add to").first, "Add to"), (menu, "Annotation queue"), (file, "reponses-a-relire")])
+    file.click()
+    s.pg.wait_for_timeout(1500)
+    s.pg.keyboard.press("Escape")
+    s.page("/annotation-queues", s.lien("reponses-a-relire"))
+    s.lien("reponses-a-relire").click()
+    s.pg.wait_for_timeout(2500)
+    s.pg.screenshot(path=str(RACINE / "donnees/file1.png"))
+    s.bouton("Process queue", False).or_(s.lien("Process queue")).first.click()
+    s.pg.wait_for_timeout(3500)
+    s.ecran("12-relire", [(s.vu("Pass").first, "Pass"), (s.bouton("Mark Completed", False), "Mark Completed")])
+    s.vu("Pass").first.click()
+    s.pg.wait_for_timeout(1200)
+    s.bouton("Mark Completed", False).click()
+    s.pg.wait_for_timeout(2500)
+    s.pg.screenshot(path=str(RACINE / "donnees/file2.png"))
 
 
 def comptes(s):
@@ -433,6 +626,10 @@ SCENARIOS = {"04-premiere-trace": premiere_trace, "05-brancher-un-agent": branch
              "11-versions-de-consignes/v2": consignes_v2, "11-versions-de-consignes/v3": consignes_v3,
              "11-versions-de-consignes/production": mise_en_production, "13-jeux-de-donnees": experiences,
              "13-jeux-de-donnees/comparer": comparer, "12-noter-et-evaluer": noter, "12-noter-et-evaluer/types": notes,
+             "12-noter-et-evaluer/evaluateur": evaluateur, "12-noter-et-evaluer/file": file_humaine,
+             "12-noter-et-evaluer/juge": juge_resultat, "15-comptes-et-cles/invitation": invitation,
+             "16-sauvegarder": exporter, "18-en-cas-de-probleme": pannes,
+             "12-noter-et-evaluer/commenter": commenter, "12-noter-et-evaluer/relire": file_suite,
              "14-tableaux-de-bord": tableaux, "14-tableaux-de-bord/alertes": alertes, "15-comptes-et-cles": comptes,
              "15-comptes-et-cles/cles": cles}
 

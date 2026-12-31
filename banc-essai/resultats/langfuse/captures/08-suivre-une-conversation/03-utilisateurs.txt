@@ -13,28 +13,28 @@ Is Root Observation
 Name
 Select
 Text
-OpenAI-generation
-9
 ChatOpenAI
-7
-lire_commande
-7
+13
+OpenAI-generation
+13
 model
-7
-agent-maison
-5
+13
+lire_commande
+11
 calculer_livraison
-5
+9
 tools
-5
+9
+agent-maison
+7
 agent-langgraph
-2
+3
 PatchToolCallsMiddleware.before_agent
-1
+2
 _ParentNotifierMiddleware.after_agent
-1
+2
 agent-deepagents
-1
+2
 devis-livraison
 1
 Show more values
@@ -43,8 +43,9 @@ Environment
 Select
 Text
 default
-53
-Add environments
+87
+sdk-experiment
+60
 Trace Name
 Metadata
 Trace Tags

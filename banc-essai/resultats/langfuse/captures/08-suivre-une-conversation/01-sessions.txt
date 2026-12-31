@@ -12,8 +12,8 @@ Filters
 Environment
 Select
 Text
+sdk-experiment
 default
-Add environments
 Session ID
 User IDs
 Trace Tags

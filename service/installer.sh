@@ -48,6 +48,15 @@ service/compose.sh up -d --quiet-pull
 pret=0
 for _ in $(seq 150); do curl -s -m 5 -o /dev/null -w '%{http_code}' "$URL_UI/api/public/ready" | grep -q '^200$' && { pret=1; break; }; sleep 2; done
 [ $pret = 1 ] || { echo "ÉCHEC : pas de réponse sur $URL_UI après 5 minutes"; service/compose.sh logs --tail 50; exit 1; }
+# Au tout premier lancement, les tâches de fond démarrent avant que l'interface ait créé les tables : les prix des
+# modèles et les modèles de tableaux de bord manquent alors. Un redémarrage du service « worker » les ajoute.
+tableaux() { service/compose.sh exec -T postgres psql -U postgres -tAc "select count(*) from dashboards where project_id is null" 2>/dev/null || echo 0; }
+if [ "$(tableaux)" = 0 ]; then
+  echo "premier lancement : redémarrage des tâches de fond"
+  service/compose.sh restart langfuse-worker >/dev/null 2>&1
+  for _ in $(seq 60); do [ "$(tableaux)" != 0 ] && break; sleep 2; done
+fi
+echo "modèles de tableaux de bord : $(tableaux)"
 echo "santé : $(curl -s "$URL_UI/api/public/health")"
 docker ps --filter "label=com.docker.compose.project=${PREFIXE}-${SOLUTION}" --format '{{.Names}} {{.Ports}}'
 echo "durée : $(( $(date +%s) - t0 )) s"

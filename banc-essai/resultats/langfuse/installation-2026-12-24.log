@@ -65,3 +65,29 @@ banc-langfuse-postgres 5432/tcp
 banc-langfuse-minio 127.0.0.1:3211->9000/tcp
 durée : 94 s
 Langfuse est prêt : ouvrir http://127.0.0.1:3210 dans le navigateur et créer le premier compte.
+=== installation 2026-12-24T20:37:52+01:00
+service/officiel/docker-compose.yml: OK
+ Container banc-langfuse-postgres Running 
+ Container banc-langfuse-worker Running 
+ Container banc-langfuse-web Running 
+ Container banc-langfuse-clickhouse Running 
+ Container banc-langfuse-minio Running 
+ Container banc-langfuse-redis Running 
+ Container banc-langfuse-redis Waiting 
+ Container banc-langfuse-clickhouse Waiting 
+ Container banc-langfuse-minio Waiting 
+ Container banc-langfuse-postgres Waiting 
+ Container banc-langfuse-postgres Healthy 
+ Container banc-langfuse-minio Healthy 
+ Container banc-langfuse-clickhouse Healthy 
+ Container banc-langfuse-redis Healthy 
+modèles de tableaux de bord : 5
+santé : {"status":"OK","version":"4.105.0"}
+banc-langfuse-web 127.0.0.1:3210->3000/tcp
+banc-langfuse-worker 3030/tcp
+banc-langfuse-redis 6379/tcp
+banc-langfuse-clickhouse 8123/tcp, 9000/tcp, 9009/tcp
+banc-langfuse-postgres 5432/tcp
+banc-langfuse-minio 127.0.0.1:3211->9000/tcp
+durée : 3 s
+Langfuse est prêt : ouvrir http://127.0.0.1:3210 dans le navigateur et créer le premier compte.
