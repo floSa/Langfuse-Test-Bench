@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
-# Installation rejouable et idempotente de Langfuse 4.105.0.
-# Journal : banc-essai/resultats/langfuse/installation-<date>.log (chaque erreur rencontrée y reste : elle nourrit le dépannage).
+# Installe Langfuse 4.105.0 : secrets, démarrage, attente. Peut être relancé sans risque.
+# Journal : banc-essai/resultats/langfuse/installation-<date>.log
 set -euo pipefail
 cd "$(dirname "$0")/.."
 set -a; . banc-essai/communs/banc.env; set +a
@@ -11,42 +11,44 @@ exec > >(tee -a "$LOG") 2>&1
 echo "=== installation $(date -Iseconds)"
 t0=$(date +%s)
 
-# 1. compose officiel à la version figée (copie gardée dans le dépôt, empreinte vérifiée)
+# 1. le compose officiel est bien celui de la version décrite
 OFF=service/officiel/docker-compose.yml
-mkdir -p service/officiel
-[ -f "$OFF" ] || curl -sSfL "REPLACE_URL_DU_COMPOSE_OFFICIEL_A_LA_VERSION" -o "$OFF"
-echo "REPLACE_SHA256  $OFF" | sha256sum -c -
+[ -f "$OFF" ] || curl -sSfL "https://raw.githubusercontent.com/langfuse/langfuse/v$VERSION/docker-compose.yml" -o "$OFF"
+echo "a1abd7f9985171529fc61e473bbf447dfb49f3cc1c49a8573fca0427d86357ee  $OFF" | sha256sum -c -
 
-# 2. secrets générés localement, une seule fois (jamais affichés, jamais suivis par git)
+# 2. secrets générés une seule fois, jamais affichés
 if [ ! -f "$D/.env" ]; then
   umask 077
+  PG=$(openssl rand -hex 16); CH=$(openssl rand -hex 16); MI=$(openssl rand -hex 16)
   cat > "$D/.env" <<EOT
-DONNEES=../../donnees/$SOLUTION
-# REPLACE : variables obligatoires de l'application ; secrets générés ici par : openssl rand -hex 32
-EOT
-fi
-. "$D/.env"
-ID=donnees/IDENTIFIANTS-LOCAUX.txt
-if ! grep -q "$NOM" "$ID" 2>/dev/null; then
-  umask 077
-  cat >> "$ID" <<EOT
-== $NOM (identifiants fictifs locaux, générés le $(date +%F)) ==
-Interface : $URL_UI
-# REPLACE : compte et mot de passe de l'application
+NEXTAUTH_URL=$URL_UI
+NEXTAUTH_SECRET=$(openssl rand -hex 32)
+SALT=$(openssl rand -hex 32)
+ENCRYPTION_KEY=$(openssl rand -hex 32)
+POSTGRES_PASSWORD=$PG
+DATABASE_URL=postgresql://postgres:$PG@postgres:5432/postgres
+CLICKHOUSE_PASSWORD=$CH
+REDIS_AUTH=$(openssl rand -hex 16)
+MINIO_ROOT_PASSWORD=$MI
+LANGFUSE_S3_EVENT_UPLOAD_SECRET_ACCESS_KEY=$MI
+LANGFUSE_S3_MEDIA_UPLOAD_SECRET_ACCESS_KEY=$MI
+LANGFUSE_S3_BATCH_EXPORT_SECRET_ACCESS_KEY=$MI
+LANGFUSE_S3_MEDIA_UPLOAD_ENDPOINT=http://127.0.0.1:3211
+LANGFUSE_S3_BATCH_EXPORT_ENABLED=true
+LANGFUSE_S3_BATCH_EXPORT_EXTERNAL_ENDPOINT=http://127.0.0.1:3211
+TELEMETRY_ENABLED=false
+# serveurs de modèles privés que Langfuse a le droit d'appeler (Playground, évaluations)
+LANGFUSE_LLM_CONNECTION_WHITELISTED_HOST=host.docker.internal,banc-modele
 EOT
 fi
 
-# 3. réseau, démarrage, attente de l'état sain
+# 3. réseau, démarrage, attente
 docker network inspect "$RESEAU" >/dev/null 2>&1 || docker network create "$RESEAU" >/dev/null
-service/compose.sh up -d
+service/compose.sh up -d --quiet-pull
 pret=0
-for _ in $(seq 120); do curl -s -m 5 -o /dev/null -w '%{http_code}' "$URL_UI/" | grep -qE '^(200|30[0-9])$' && { pret=1; break; }; sleep 2; done
-[ $pret = 1 ] || { echo "ÉCHEC : pas de réponse sur $URL_UI après 4 minutes"; service/compose.sh logs --tail 50; exit 1; }
-echo "interface : prête sur $URL_UI"
-
-# 4. configuration initiale (REPLACE : compte, réglages, branchements) puis vérification fonctionnelle minimale
-# (importer un document ou créer un objet, obtenir un résultat visible)
-
-# ports : uniquement 127.0.0.1
+for _ in $(seq 150); do curl -s -m 5 -o /dev/null -w '%{http_code}' "$URL_UI/api/public/ready" | grep -q '^200$' && { pret=1; break; }; sleep 2; done
+[ $pret = 1 ] || { echo "ÉCHEC : pas de réponse sur $URL_UI après 5 minutes"; service/compose.sh logs --tail 50; exit 1; }
+echo "santé : $(curl -s "$URL_UI/api/public/health")"
 docker ps --filter "label=com.docker.compose.project=${PREFIXE}-${SOLUTION}" --format '{{.Names}} {{.Ports}}'
 echo "durée : $(( $(date +%s) - t0 )) s"
+echo "Langfuse est prêt : ouvrir $URL_UI dans le navigateur et créer le premier compte."

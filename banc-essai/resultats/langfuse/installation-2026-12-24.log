@@ -1,0 +1,67 @@
+=== installation 2026-12-24T19:48:09+01:00
+service/officiel/docker-compose.yml: OK
+ Network banc-langfuse_default Creating 
+ Network banc-langfuse_default Creating 
+ Volume banc-langfuse_langfuse_clickhouse_data Creating 
+ Volume banc-langfuse_langfuse_clickhouse_data Creating 
+ Volume banc-langfuse_langfuse_clickhouse_logs Creating 
+ Volume banc-langfuse_langfuse_clickhouse_logs Creating 
+ Volume banc-langfuse_langfuse_minio_data Creating 
+ Volume banc-langfuse_langfuse_minio_data Creating 
+ Volume banc-langfuse_langfuse_postgres_data Creating 
+ Volume banc-langfuse_langfuse_postgres_data Creating 
+ Volume banc-langfuse_langfuse_redis_data Creating 
+ Volume banc-langfuse_langfuse_redis_data Creating 
+ Volume banc-langfuse_langfuse_clickhouse_data Created 
+ Volume banc-langfuse_langfuse_clickhouse_data Created 
+ Volume banc-langfuse_langfuse_clickhouse_logs Created 
+ Volume banc-langfuse_langfuse_clickhouse_logs Created 
+ Volume banc-langfuse_langfuse_postgres_data Created 
+ Volume banc-langfuse_langfuse_postgres_data Created 
+ Volume banc-langfuse_langfuse_redis_data Created 
+ Volume banc-langfuse_langfuse_redis_data Created 
+ Volume banc-langfuse_langfuse_minio_data Created 
+ Volume banc-langfuse_langfuse_minio_data Created 
+ Network banc-langfuse_default Created 
+ Network banc-langfuse_default Created 
+ Container banc-langfuse-redis Creating 
+ Container banc-langfuse-minio Creating 
+ Container banc-langfuse-postgres Creating 
+ Container banc-langfuse-clickhouse Creating 
+ Container banc-langfuse-postgres Created 
+ Container banc-langfuse-clickhouse Created 
+ Container banc-langfuse-redis Created 
+ Container banc-langfuse-minio Created 
+ Container banc-langfuse-web Creating 
+ Container banc-langfuse-worker Creating 
+ Container banc-langfuse-web Created 
+ Container banc-langfuse-worker Created 
+ Container banc-langfuse-clickhouse Starting 
+ Container banc-langfuse-postgres Starting 
+ Container banc-langfuse-redis Starting 
+ Container banc-langfuse-minio Starting 
+ Container banc-langfuse-clickhouse Started 
+ Container banc-langfuse-clickhouse Waiting 
+ Container banc-langfuse-postgres Started 
+ Container banc-langfuse-postgres Waiting 
+ Container banc-langfuse-redis Started 
+ Container banc-langfuse-redis Waiting 
+ Container banc-langfuse-minio Started 
+ Container banc-langfuse-minio Waiting 
+ Container banc-langfuse-minio Healthy 
+ Container banc-langfuse-redis Healthy 
+ Container banc-langfuse-clickhouse Healthy 
+ Container banc-langfuse-postgres Healthy 
+ Container banc-langfuse-worker Starting 
+ Container banc-langfuse-web Starting 
+ Container banc-langfuse-worker Started 
+ Container banc-langfuse-web Started 
+santé : {"status":"OK","version":"4.105.0"}
+banc-langfuse-web 127.0.0.1:3210->3000/tcp
+banc-langfuse-worker 3030/tcp
+banc-langfuse-redis 6379/tcp
+banc-langfuse-clickhouse 8123/tcp, 9000/tcp, 9009/tcp
+banc-langfuse-postgres 5432/tcp
+banc-langfuse-minio 127.0.0.1:3211->9000/tcp
+durée : 94 s
+Langfuse est prêt : ouvrir http://127.0.0.1:3210 dans le navigateur et créer le premier compte.

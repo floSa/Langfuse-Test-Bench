@@ -1,23 +1,67 @@
-# Override du docker-compose.yml officiel de Langfuse (copie figée dans service/officiel/, empreinte vérifiée par installer.sh).
-# Règles non négociables, à garder :
-# - versions figées par étiquette exacte ET empreinte @sha256, pull_policy: missing (pas de re-téléchargement) ;
-# - ports publiés sur 127.0.0.1 seulement (`ports: !override` pour remplacer ceux du compose officiel) ;
-# - les services internes (base de données, cache) ne publient aucun port (`ports: !reset []`) ;
-# - données persistantes dans donnees/<solution>/ (variable DONNEES de donnees/<solution>/.env) ou volumes nommés ;
-# - conteneurs, volumes et réseaux préfixés par PREFIXE (banc) ; réseau externe RESEAU créé par installer.sh ;
-# - secrets lus dans l'environnement (--env-file), jamais écrits ici ;
-# - aucune mise à jour automatique (Watchtower ou équivalent) ; restart: unless-stopped.
-name: ${PREFIXE:-banc}-langfuse     # PREFIXE et RESEAU viennent de banc.env (exportés par compose.sh)
-
+# Écarts au docker-compose.yml officiel de Langfuse 4.105.0 (copie figée dans service/officiel/, jamais modifiée).
+# - images figées par étiquette et empreinte ;
+# - deux ports publiés seulement, sur 127.0.0.1 : l'interface et le stockage des pièces jointes ;
+# - bases de données et tâches de fond sans aucun port publié ;
+# - passerelle de modèles (AI Gateway) non démarrée : hors du périmètre de ce manuel (profil « passerelle ») ;
+# - mémoire plafonnée par conteneur, pour qu'un emballement ne fige pas la machine.
+# Les secrets viennent de donnees/langfuse/.env, créé par service/installer.sh.
 services:
-  app:                         # À REMPLACER par les services du compose officiel
-    image: REPLACE/IMAGE:4.105.0@sha256:REPLACE
-    container_name: ${PREFIXE:-banc}-langfuse
+  langfuse-web:
+    image: langfuse/langfuse:4.105.0@sha256:e624f3c74093c8c3824adae1e2aca9e671f4a570fd77a514b83702ae8322a2b7
+    container_name: banc-langfuse-web
     pull_policy: missing
     restart: unless-stopped
     ports: !override
-      - "127.0.0.1:3210:3210"
-    networks: [banc]
+      - "127.0.0.1:${PORT_WEB:-3210}:3000"
+    extra_hosts: ["host.docker.internal:host-gateway"]
+    networks: [default, banc]
+    mem_limit: 3g
+
+  langfuse-worker:
+    image: langfuse/langfuse-worker:4.105.0@sha256:7f25047285bf1dc7f3e76bcf58cf96f8875543499595a4440819983f0d09823a
+    container_name: banc-langfuse-worker
+    pull_policy: missing
+    restart: unless-stopped
+    ports: !reset []
+    extra_hosts: ["host.docker.internal:host-gateway"]
+    networks: [default, banc]
+    mem_limit: 2g
+
+  langfuse-ai-gateway:
+    profiles: [passerelle]
+
+  clickhouse:
+    image: clickhouse/clickhouse-server:26.3.62.3@sha256:de3e47c64078aa196dae2349e048fc98ba81947f651f5c20e06e46baea8ae40a
+    container_name: banc-langfuse-clickhouse
+    pull_policy: missing
+    restart: unless-stopped
+    ports: !reset []
+    mem_limit: 4g
+
+  minio:
+    image: cgr.dev/chainguard/minio@sha256:e9cf6b99c226e9539ed0f14b6f00e37b07da153c7ba1f4f8709c807574b471ec
+    container_name: banc-langfuse-minio
+    pull_policy: missing
+    restart: unless-stopped
+    ports: !override
+      - "127.0.0.1:${PORT_FICHIERS:-3211}:9000"
+    mem_limit: 1g
+
+  redis:
+    image: redis:7.4.12@sha256:2e3eb11462c4e3759e6972678dd051d150ff54b1e60714b3c33b701260172a90
+    container_name: banc-langfuse-redis
+    pull_policy: missing
+    restart: unless-stopped
+    ports: !reset []
+    mem_limit: 512m
+
+  postgres:
+    image: postgres:17.12-alpine@sha256:f9cf3e1f0066f0eb0c48707d864f0ac5941e9ff454a072077d97a4d278d07d73
+    container_name: banc-langfuse-postgres
+    pull_policy: missing
+    restart: unless-stopped
+    ports: !reset []
+    mem_limit: 1g
 
 networks:
   banc:
