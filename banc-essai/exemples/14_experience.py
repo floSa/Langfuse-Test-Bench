@@ -2,6 +2,7 @@
 
 Usage : 14_experience.py <version de la consigne>
 """
+import datetime
 import re
 import sys
 
@@ -29,8 +30,9 @@ def taux(*, item_results, **_):
     return Evaluation(name="taux-de-prix-justes", value=sum(notes) / len(notes))
 
 
+# l'heure rend le nom unique : deux passages du même nom seraient mélangés dans une seule expérience
 resultat = lf.get_dataset("livraisons").run_experiment(
-    name="consigne-atelier", run_name=f"consigne v{version}", task=repondre,
+    name="consigne-atelier", run_name=f"consigne v{version} à {datetime.datetime.now():%H:%M}", task=repondre,
     evaluators=[prix_juste], run_evaluators=[taux], max_concurrency=1)
 print(f"consigne v{version} :", sum(e.value for r in resultat.item_results for e in r.evaluations),
       "prix justes sur", len(resultat.item_results))
