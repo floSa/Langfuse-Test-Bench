@@ -1,0 +1,9 @@
+1 02_agent_langgraph_seul : La commande C-102 est une roue avant de 2,4 kg en préparation. Sa livraison à Lyon coûte 12,50 euros.
+1 04_agent_deepagents_seul : La commande C-102 pour une roue avant est en préparation. La livraison à Lyon coûte 9,50 euros.
+1 06_agent_maison_seul : La commande C-102 pour une roue avant (2,4 kg) est actuellement en préparation. La livraison à Lyon pour ce poids coûte 9,50 €.
+2 02_agent_langgraph_seul : La commande C-102, qui concerne une roue avant de 2,4 kg, est actuellement en préparation. Le coût de la livraison pour cette commande à Lyon s'élève à 12,50 euros.
+2 04_agent_deepagents_seul : La commande C-102 pour une roue avant (119,00 €) est en préparation. La livraison à Lyon pour ce poids de 2,4 kg coûte 12,20 €.
+2 06_agent_maison_seul : La commande C-102, qui concerne une roue avant de 2,4 kg, est actuellement en préparation. Le coût de la livraison à Lyon pour ce poids est de 12,50 euros.
+3 02_agent_langgraph_seul : La commande C-102 pour une roue avant (119,00 €) est actuellement en préparation. La livraison à Lyon pour ce poids de 2,4 kg coûte 12,20 €.
+3 04_agent_deepagents_seul : La commande C-102 pour une roue avant (119,00 €) est actuellement en préparation. La livraison à Lyon pour ce poids de 2,4 kg coûte 12,20 €.
+3 06_agent_maison_seul : La commande C-102 est une roue avant de 2,4 kg en préparation. La livraison à Lyon pour ce poids coûte 12,50 euros.
