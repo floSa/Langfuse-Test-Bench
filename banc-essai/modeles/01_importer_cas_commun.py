@@ -33,6 +33,11 @@ def bilan(*, item_results, **_):
             Evaluation(name="secondes-mediane", value=statistics.median(n["secondes"] for n in notes))]
 
 
+def nommer(modele, dossier, passage, lignes):
+    """Un tri inachevé porte son nombre de questions : complété plus tard, il devient une autre expérience."""
+    return f"{modele} · {dossier} · passage {passage}" + ("" if len(lignes) == len(QUESTIONS) else f" · {len(lignes)} questions")
+
+
 def importer(lf, dossier, modele, passage, lignes):
     par_id = {r["id"]: r for r in lignes}
     items = [i for i in jeu(lf).items if i.metadata["id"] in par_id]
@@ -46,7 +51,7 @@ def importer(lf, dossier, modele, passage, lignes):
         appel.end(end_time=debut + int((r["secondes"] or 0) * 1e9))  # la durée d'origine, pas celle de l'import
         return {c: r.get(c) for c in ("reponse", "tableaux", "erreur", "trace", "secondes")}
 
-    nom = f"{modele} · {dossier} · passage {passage}"
+    nom = nommer(modele, dossier, passage, lignes)
     return nom, lf.run_experiment(
         name=nom, run_name=nom, data=items, task=rejouer, evaluators=[noter], run_evaluators=[bilan], max_concurrency=10,
         metadata={"modele": modele, "passage": str(passage), "dossier": dossier, "application": "979293b"})
@@ -76,7 +81,7 @@ def main():
             passages[r["passage"]].append(r)
         justes = {}
         for passage, lignes in sorted(passages.items()):
-            experience = deja(lf, f"{modele} · {dossier} · passage {passage}")
+            experience = deja(lf, nommer(modele, dossier, passage, lignes))
             if not experience:
                 nom, resultat = importer(lf, dossier, modele, passage, lignes)
                 lf.flush()
