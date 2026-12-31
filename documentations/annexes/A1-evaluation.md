@@ -30,7 +30,7 @@ Script : [`banc.py`](../../banc-essai/langfuse/banc.py). Résultat brut : [`banc
 | Mémoire, pic additionné des six conteneurs pendant le banc | 3 056 Mo | [Vérifié] |
 | Installation, images déjà téléchargées | 94 s | [Vérifié] ([journal](../../banc-essai/resultats/langfuse/installation-2026-12-24.log)) |
 
-Le temps ajouté est négligeable devant un appel au modèle, qui dure ici de 0,8 à 2 secondes.
+Le temps ajouté est négligeable devant un appel au modèle, qui dure ici de 0,6 à 2 secondes.
 
 ## 2. Cas négatifs
 
@@ -61,11 +61,11 @@ La version 3 a été choisie après avoir comparé trois formulations sur ces m�
 
 | Agent | Appels au modèle | Tokens au total | Réponse |
 |---|---|---|---|
-| LangGraph | 3 | environ 2 000 | juste |
-| Deep Agents | 3 | environ 9 000 | juste |
-| Écrit à la main, consigne 1 | 2 | environ 1 000 | fausse |
+| LangGraph | 3 | environ 2 000 | juste sur la capture |
+| Deep Agents | 3 | environ 9 000 | juste sur la capture |
+| Écrit à la main, consigne 1 | 2 | environ 1 000 | fausse sur la capture |
 
-[Vérifié] sur les captures du [chapitre 05](../manuel/05-brancher-un-agent.md). Une question, un essai affiché par agent : ce tableau montre un ordre de grandeur, pas un classement des bibliothèques.
+[Vérifié] sur les captures du [chapitre 05](../manuel/05-brancher-un-agent.md). Une question, un essai affiché par agent ; dans [`sorties_verifiees.txt`](../../banc-essai/exemples/sorties_verifiees.txt), LangGraph donne une fois 12,20 € et une fois 12,50 €. Trois autres essais par agent, avec la même consigne : prix juste 1 fois sur 3 pour LangGraph, 2 sur 3 pour Deep Agents, 0 sur 3 pour l'agent écrit à la main ([`trois-essais-par-agent-2026-12-24.txt`](../../banc-essai/resultats/langfuse/trois-essais-par-agent-2026-12-24.txt)). Aucun n'est fiable avec cette consigne et ce modèle, et trois essais ne permettent pas de les départager. [Vérifié] ce tableau montre un ordre de grandeur, pas un classement des bibliothèques.
 
 ## 5. Fiche de synthèse
 

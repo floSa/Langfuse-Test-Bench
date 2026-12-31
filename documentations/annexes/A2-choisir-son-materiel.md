@@ -40,11 +40,11 @@ Les pics sont [Vérifié] ([banc](../../banc-essai/resultats/langfuse/banc-2026-
 | Carte graphique | aucune | 6 Go pour Qwen3.5-4B en Q4_K_M |
 | Statut | [Estimation] : 3 Go mesurés en pic, plus le système et la marge | [Estimation] : 3,7 Go de mémoire graphique relevés avec un contexte de 24 576 tokens |
 
-Aucun essai n'a été fait sur une machine plus petite. [À tester]
+L'éditeur demande au moins 4 cœurs, 16 Gio de mémoire et 100 Gio de disque pour une installation Docker Compose. [Source] Aucun essai n'a été fait sur une machine plus petite que celle décrite ici. [À tester]
 
 ## 4. Disque
 
-Images : environ 3 Go téléchargés. [Estimation] d'après `docker image ls`. Données : une centaine de traces pèse très peu ; l'essentiel des quelques centaines de Mo du volume ClickHouse vient de ses propres journaux internes. La place prise à long terme n'a pas été mesurée. [À tester]
+Images : environ 3 Go sur le disque, d'après `docker image ls`, et environ 1 Go téléchargé. [Estimation] Données : une centaine de traces pèse très peu ; l'essentiel des quelques centaines de Mo du volume ClickHouse vient de ses propres journaux internes. La place prise à long terme n'a pas été mesurée. [À tester]
 
 ## Dépannage
 

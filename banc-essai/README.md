@@ -9,6 +9,6 @@
 | `communs/verifier_docs.py` | contrôle de la documentation |
 | `resultats/` | résultats bruts |
 
-Les scripts refusent de travailler sur une autre adresse que `http://127.0.0.1:3210`. Les scénarios de `manuel.py` créent des objets : la plupart ne se rejouent que sur une installation neuve.
+`lancer_tous.sh` et `banc.py` refusent de travailler sur une autre adresse que `http://127.0.0.1:3210`. Les scénarios de `manuel.py` créent des objets : la plupart ne se rejouent que sur une installation neuve.
 
 Résultats commentés : [annexe A1](../documentations/annexes/A1-evaluation.md).

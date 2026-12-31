@@ -54,7 +54,7 @@ uv run --env-file banc-essai/exemples/.env python banc-essai/langfuse/lire_trace
 | `POST /api/public/otel/v1/traces` | réception OpenTelemetry | [Vérifié] |
 | `GET /api/public/v2/observations` | lecture des étapes | [Vérifié] |
 | `GET /api/public/v2/metrics` | chiffres agrégés | [Source] |
-| `POST /api/public/ingestion`, `GET /api/public/traces`, `/sessions` | anciennes routes, dépréciées en version 4 | [Source] |
+| `POST /api/public/ingestion`, `GET /api/public/traces`, `/observations`, `/sessions` | anciennes routes, refusées par une installation neuve en version 4 | [Source] [guide de passage à la version 4](https://langfuse.com/self-hosting/upgrade/upgrade-guides/upgrade-v3-to-v4) |
 
 ## 4. Droits des clés
 

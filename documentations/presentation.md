@@ -63,7 +63,7 @@ Langfuse est un logiciel libre, publié par la société ClickHouse. Le code est
 | | Le plus simple | Avec un modèle sur la même machine |
 |---|---|---|
 | Mémoire vive | 16 Go ; Langfuse en occupe un peu plus de 2 au repos | 32 Go |
-| Disque libre | une dizaine de Go | une dizaine de Go, plus le modèle |
+| Disque libre | une dizaine de Go pour un essai ; l'éditeur conseille 100 Go pour un usage durable | la même chose, plus 3 Go pour le modèle |
 | Carte graphique | aucune | 6 Go de mémoire pour le petit modèle de ce manuel |
 | Modèle de langage | un fournisseur en ligne ou un autre ordinateur | LM Studio, Ollama, llama.cpp ou vLLM |
 

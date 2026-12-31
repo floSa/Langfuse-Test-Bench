@@ -13,7 +13,7 @@ Liste de contrôle de la couverture du manuel : chaque page, menu, onglet, fenê
 | Home | menu › Home | période, environnement, Traces, Model costs, Model Usage, Scores | [09](../manuel/09-couts-et-tokens.md) |
 | Home, modifier la page | Home › crayon | choix et disposition des cadres | Non couvert : même principe que les tableaux de bord |
 | Dashboards | menu › Dashboards | New dashboard, modèles, tableau vide, Add widget | [14](../manuel/14-tableaux-de-bord.md) |
-| Widgets | Dashboards › Widgets | liste des graphiques | Non couvert : les graphiques se créent depuis un tableau |
+| Widgets | Dashboards › Widgets | liste des graphiques | Non couvert : même éditeur que depuis un tableau (chapitre 14) |
 | Tracing, liste | menu › Tracing | recherche, période, filtres, colonnes | [04](../manuel/04-premiere-trace.md), [07](../manuel/07-retrouver-une-erreur.md) |
 | Tracing, export | Tracing › flèche vers le bas | CSV, JSON, JSONL | [16](../manuel/16-sauvegarder-mettre-a-jour.md) |
 | Tracing, sélection | Tracing › cases | Delete Traces ; Add to Dataset, Add to Annotation Queue et Evaluate en lot cités sur l'image seulement | [15](../manuel/15-comptes-et-cles.md) |
@@ -47,18 +47,19 @@ Liste de contrôle de la couverture du manuel : chaque page, menu, onglet, fenê
 | Scores Configs | Settings › Scores Configs | types de notes | [12](../manuel/12-noter-et-evaluer.md) |
 | Members | Settings › Members | invitation, rôles | [15](../manuel/15-comptes-et-cles.md) |
 | Groups | Settings › Groups | groupes | Non couvert : licence commerciale |
-| Integrations | Settings › Integrations | PostHog, Mixpanel, stockage, Slack | Non couvert : envoient des données à l'extérieur |
+| Integrations | Settings › Integrations | PostHog, Mixpanel, Slack, stockage externe des médias, appels web | Non couvert : relient Langfuse à des services extérieurs |
 | Exports | Settings › Exports | fichiers préparés | [16](../manuel/16-sauvegarder-mettre-a-jour.md) |
 | Batch Actions | Settings › Batch Actions | suivi des actions groupées | Non couvert : simple journal |
 | Audit Logs | Settings › Audit Logs | journal des actions | Non couvert : licence commerciale |
-| Notifications | Settings › Notifications | courriels de mention, canaux | Non couvert : aucun serveur de courrier |
+| Notifications | Settings › Notifications | courriels de mention, canaux (webhook et autres) | Non couvert : aucun serveur de courrier ; envoi extérieur non essayé |
 | Réglages de l'organisation, General | Organization Settings › General | nom, AI Features, Public sharing, suppression | [15](../manuel/15-comptes-et-cles.md) (partage), [03](../manuel/03-premiers-pas.md) (AI Features) |
 | Feature Previews | Organization Settings › Feature Previews | essais de nouveaux écrans | Non couvert : change à chaque version |
-| LLM Connections, Models, Topics de l'organisation | Organization Settings › … | mêmes réglages, communs à tous les projets | Non couvert : identiques à ceux du projet |
+| LLM Connections, Models, Topics de l'organisation | Organization Settings › … | réglages communs à tous les projets ; pour Topics, limites de la fonction | Non couvert : ceux du projet suffisent |
 | Members de l'organisation | Organization Settings › Members | changement de rôle | [15](../manuel/15-comptes-et-cles.md) |
+| Groups de l'organisation | Organization Settings › Groups | groupes | Non couvert : licence commerciale |
 | Usage | Organization Settings › Usage | volume enregistré, par projet | Non couvert : utile surtout à la version en ligne |
 | Réglages du compte | nom en bas à gauche | nom, mot de passe, sessions, suppression | Non couvert : mot de passe expliqué au chapitre 15 ; le reste se comprend seul |
 
 ## Bilan
 
-52 pages et réglages relevés : 30 couverts par un chapitre, 22 non couverts, avec la raison.
+53 pages et réglages relevés : 30 couverts par un chapitre, 23 non couverts, avec la raison.
