@@ -1,0 +1,51 @@
+# Sorties obtenues le 2026-12-24 20:41, Langfuse {"status":"OK","version":"4.105.0"}
+
+$ uv run --env-file banc-essai/exemples/.env python banc-essai/exemples/01_premiere_trace.py 
+{'article': 'roue avant', 'livraison': 12.2}
+trace envoyée
+
+$ uv run --env-file banc-essai/exemples/.env python banc-essai/exemples/02_agent_langgraph_seul.py 
+La commande C-102 pour une roue avant est actuellement en préparation. Sa livraison à Lyon coûte 12,20 euros.
+
+$ uv run --env-file banc-essai/exemples/.env python banc-essai/exemples/03_agent_langgraph_suivi.py 
+La commande C-102 pour une roue avant (2,4 kg) est actuellement en préparation. La livraison à Lyon pour ce poids coûte 12,50 €.
+
+$ uv run --env-file banc-essai/exemples/.env python banc-essai/exemples/04_agent_deepagents_seul.py 
+La commande C-102 pour une roue avant (119,00 €) est actuellement en préparation. La livraison à Lyon pour ce poids de 2,4 kg coûte 12,20 €.
+
+$ uv run --env-file banc-essai/exemples/.env python banc-essai/exemples/05_agent_deepagents_suivi.py 
+Propagated attribute 'metadata.lc_agent_name' is None. Dropping value.
+La commande C-102 pour une roue avant (119,00 €) est actuellement en préparation. La livraison à Lyon pour ce poids de 2,4 kg coûte 12,20 €.
+
+$ uv run --env-file banc-essai/exemples/.env python banc-essai/exemples/06_agent_maison_seul.py 
+La commande C-102 pour une roue avant est actuellement en préparation. La livraison de ce colis de 2,4 kg à Lyon coûte 9,50 euros.
+
+$ uv run --env-file banc-essai/exemples/.env python banc-essai/exemples/07_agent_maison_suivi.py 
+La commande C-102 est une roue avant de 2,4 kg en préparation. Sa livraison à Lyon coûte 12,50 euros.
+
+$ uv run --env-file banc-essai/exemples/.env python banc-essai/exemples/08_opentelemetry.py 
+livraison : 8.6
+
+$ uv run --env-file banc-essai/exemples/.env python banc-essai/exemples/09_erreur.py 
+échec de l'agent : commande inconnue : C-404
+
+$ uv run --env-file banc-essai/exemples/.env python banc-essai/exemples/10_conversation.py 
+- Bonjour, où en est ma commande C-101 ? 
+  Votre commande C-101 pour un pneu 700x32 est expédiée. Le poids de l'article est de 0,9 kg.
+- Et combien pèse-t-elle ? 
+  Votre commande pèse 0,9 kg.
+- Merci. La livraison à Nantes me coûterait combien ? 
+  La livraison de votre commande à Nantes coûtera 8,60 euros.
+
+$ uv run --env-file banc-essai/exemples/.env python banc-essai/exemples/11_notes.py 
+('La commande C-102, qui concerne une roue avant, est actuellement en préparation. La livraison de cet article à Lyon coûtera 12,50 euros.', False)
+
+$ uv run --env-file banc-essai/exemples/.env python banc-essai/exemples/12_consigne_langfuse.py 
+version utilisée : 3
+La commande C-102 est une roue avant de 2,4 kg en préparation. La livraison à Lyon coûte 12,20 €.
+
+$ uv run --env-file banc-essai/exemples/.env python banc-essai/exemples/13_jeu_de_donnees.py 
+7 questions dans le jeu de données
+
+$ uv run --env-file banc-essai/exemples/.env python banc-essai/exemples/14_experience.py 3
+consigne v3 : 7 prix justes sur 7
