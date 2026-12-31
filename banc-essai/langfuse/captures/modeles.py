@@ -41,7 +41,30 @@ def comparer(s):
                               (s.pg.get_by_role("combobox").filter(has_text=motif(r"^\d+$")).last, "Rows per page")])
 
 
-SCENARIOS = {"20-comparer-des-modeles": comparer}
+def couts(s):
+    champ = chercher(s, "/traces", "name:prix", "Start Time")
+    cout = s.pg.get_by_role("columnheader", name="Cost ($)").first
+    cout.scroll_into_view_if_needed()
+    s.pg.wait_for_timeout(800)
+    s.ecran("01-trois-couts", [(champ, "recherche"), (cout, "Cost ($)")])
+
+
+def en_service(s):
+    s.page("/dashboards", s.vu("Application en service").first)
+    s.vu("Application en service").first.click()
+    s.pg.wait_for_timeout(7000)
+    s.ecran("03-tableau", [(s.vu("Réponses").first, ""), (s.vu("Durée, 95 % des réponses").first, ""), (s.vu("Coût d'électricité").first, ""),
+                           (s.vu("Notes vraies, par type").first, ""), (s.vu("Jetons lus, par modèle").first, "")])
+
+
+def importes(s):
+    champ = chercher(s, "/experiments", "name:*importé*", "Item Count")
+    s.ecran("01-importes", [(champ, "recherche"), (s.pg.get_by_role("columnheader", name="Item Count"), "Item Count"),
+                            (s.pg.get_by_role("columnheader", name="Dataset"), "Dataset")])
+
+
+SCENARIOS = {"20-comparer-des-modeles": comparer, "22-cout-d-un-modele-local": couts, "23-suivre-en-service": en_service,
+             "24-recevoir-d-autres-resultats": importes}
 
 if __name__ == "__main__":
     with sync_playwright() as p:

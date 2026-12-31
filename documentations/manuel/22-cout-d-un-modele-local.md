@@ -61,7 +61,7 @@ uv run --env-file banc-essai/exemples/.env python banc-essai/modeles/prix.py
 ## Lire le coût
 
 *Où* : menu de gauche › « Tracing », recherche `name:prix`.
-Comparer la colonne « Total Cost » (pastille 2) des trois lignes.
+Comparer la colonne « Cost ($) » (pastille 2) des trois lignes.
 
 ![Tracing, trois façons de donner un prix](../img/22-cout-d-un-modele-local/01-trois-couts.png)
 *Écran : Tracing, trois façons de donner un prix.*
@@ -69,7 +69,7 @@ Comparer la colonne « Total Cost » (pastille 2) des trois lignes.
 | N° | Élément | Rôle |
 |---|---|---|
 | 1 | recherche | ne garde que les trois envois |
-| 2 | « Total Cost » | vide sans prix |
+| 2 | « Cost ($) » | vide sans prix |
 
 ## Bon à savoir
 

@@ -1,0 +1,465 @@
+assistant-atelier
+30d
+Past 30 days
+Experiments
+Run experiment
+name:*importé*⁠ 
+Press Enter or Space to edit values. Use Left and Right Arrow to return to the query.
+My Views
+0
+Columns
+16/18
+Filters
+1
+Name
+Clear
+Dataset
+Select
+Text
+data-analyst-60
+livraisons
+Metadata
+Categorical Scores
+Numeric Scores
+Boolean Scores
+secondes
+Line
+0
+20
+40
+autre-ou…
+promptfo…
+deepeval…
+autre-ou…
+autre-ou…
+promptfo…
+promptfo…
+promptfo…
+promptfo…
+evalscop…
+																	
+
+	
+Name
+	
+Item Count
+	
+Error Count
+	
+Start Time
+sorted descending
+	
+Dataset
+	
+Referenced Prompts
+	
+Latency (s)
+	
+Total Cost ($)
+	
+Trace Scores
+	
+# accuracy (api) · Observation
+	
+# Correcteur du socle (api) · Observation
+	
+Ⓑ juste (api) · Observation
+	
+# juste (api) · Observation
+	
+# ne sait pas (api) · Observation
+	
+Ⓑ reussi (api) · Observation
+	
+# secondes (api) · Observation
+	
+Experiment Scores
+
+
+	
+evalscope · gemma-4-26b-lite (enregistrees, passage 2) · passage 1 · importé à 14:24:34
+	
+60
+	
+0
+	
+2026-12-28 14:24:34
+	
+data-analyst-60
+	
+	
+Ø 0.0002s
+	
+not recorded
+	
+	
+Ø 0.95
+	
+	
+	
+	
+	
+	
+Ø 10.60
+	
+
+
+	
+deepeval · chat · passage 2 · importé à 14:24:31
+	
+60
+	
+0
+	
+2026-12-28 14:24:31
+	
+data-analyst-60
+	
+	
+Ø 0.0002s
+	
+not recorded
+	
+	
+	
+Ø 0.77
+	
+	
+	
+	
+	
+Ø 28.62
+	
+
+
+	
+promptfoo · chat, passage 1 · passage 1 · importé à 14:24:27
+	
+60
+	
+0
+	
+2026-12-28 14:24:27
+	
+data-analyst-60
+	
+	
+Ø 0.0002s
+	
+not recorded
+	
+	
+	
+	
+	
+Ø 0.80
+	
+Ø 0.02
+	
+false: 12 · true: 48
+	
+Ø 30.88
+	
+
+
+	
+promptfoo · gemma-4-26b-lite, passage 2 · passage 1 · importé à 14:24:23
+	
+60
+	
+0
+	
+2026-12-28 14:24:23
+	
+data-analyst-60
+	
+	
+Ø 0.0003s
+	
+not recorded
+	
+	
+	
+	
+	
+Ø 0.95
+	
+Ø 0.00
+	
+false: 3 · true: 57
+	
+Ø 10.60
+	
+
+
+	
+promptfoo · gemma-4-26b-lite, passage 1 · passage 1 · importé à 14:24:20
+	
+60
+	
+0
+	
+2026-12-28 14:24:20
+	
+data-analyst-60
+	
+	
+Ø 0.0001s
+	
+not recorded
+	
+	
+	
+	
+	
+Ø 0.95
+	
+Ø 0.00
+	
+false: 3 · true: 57
+	
+Ø 10.69
+	
+
+
+	
+promptfoo · chat, passage 2 · passage 1 · importé à 14:24:16
+	
+60
+	
+0
+	
+2026-12-28 14:24:16
+	
+data-analyst-60
+	
+	
+Ø 0.0002s
+	
+not recorded
+	
+	
+	
+	
+	
+Ø 0.77
+	
+Ø 0.05
+	
+false: 14 · true: 46
+	
+Ø 28.62
+	
+
+
+	
+autre-outil · gemma-4-26b-lite · passage 1 · importé à 14:24:13
+	
+5
+	
+0
+	
+2026-12-28 14:24:13
+	
+data-analyst-60
+	
+	
+Ø 0.0000s
+	
+not recorded
+	
+	
+	
+	
+false: 1 · true: 4
+	
+	
+	
+	
+Ø 11.14
+	
+
+
+	
+autre-outil · chat · passage 1 · importé à 14:24:11
+	
+5
+	
+0
+	
+2026-12-28 14:24:11
+	
+data-analyst-60
+	
+	
+Ø 0.0004s
+	
+not recorded
+	
+	
+	
+	
+false: 2 · true: 3
+	
+	
+	
+	
+Ø 32.60
+	
+
+
+	
+deepeval · chat · passage 2 · importé à 14:23:48
+	
+60
+	
+0
+	
+2026-12-28 14:23:48
+	
+data-analyst-60
+	
+	
+Ø 0.0002s
+	
+not recorded
+	
+	
+	
+Ø 0.77
+	
+	
+	
+	
+	
+Ø 28.62
+	
+
+
+	
+promptfoo · chat, passage 2 · passage 1 · importé à 14:21:45
+	
+60
+	
+0
+	
+2026-12-28 14:21:45
+	
+data-analyst-60
+	
+	
+Ø 0.0003s
+	
+not recorded
+	
+	
+	
+	
+	
+Ø 0.77
+	
+Ø 0.05
+	
+false: 14 · true: 46
+	
+Ø 28.62
+	
+
+
+	
+autre-outil · gemma-4-26b-lite · passage 1 · importé à 14:21:42
+	
+5
+	
+0
+	
+2026-12-28 14:21:42
+	
+data-analyst-60
+	
+	
+Ø 0.0002s
+	
+not recorded
+	
+	
+	
+	
+false: 1 · true: 4
+	
+	
+	
+	
+Ø 11.14
+	
+
+
+	
+autre-outil · chat · passage 1 · importé à 14:21:40
+	
+5
+	
+0
+	
+2026-12-28 14:21:40
+	
+data-analyst-60
+	
+	
+Ø 0.0002s
+	
+not recorded
+	
+	
+	
+	
+false: 2 · true: 3
+	
+	
+	
+	
+Ø 32.60
+	
+
+Rows per page
+
+50
+Page
+of 1
+Go to first page
+Go to previous page
+Go to next page
+Go to last page
+Atelier Vélo
+Go to...
+Ctrl
+K
+Home
+Dashboards
+Observability
+Tracing
+Sessions
+Users
+Topics
+BETA
+Alerts
+Context management
+Skills
+Prompts
+Evaluation
+Playground
+Scores
+Evaluators
+Human annotation
+Datasets
+Experiments
+Infrastructure
+AI Gateway
+Settings
+Book a call
+Support
+CM
+Camille Martin
+v4.105.0 OSS
+
+Experiments | Langfuse

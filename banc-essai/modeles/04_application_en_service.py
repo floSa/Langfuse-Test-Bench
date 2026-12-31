@@ -155,19 +155,23 @@ def chiffres(lf):
 def tableau(lf):
     env = {"column": "environment", "operator": "any of", "type": "stringOptions", "value": ["production"]}
     racine = {"column": "name", "operator": "any of", "type": "stringOptions", "value": [NOM]}
+    appels = {"column": "type", "operator": "any of", "type": "stringOptions", "value": ["GENERATION"]}
     graphiques = [
         ("Réponses", "observations", [], ("count", "count"), [env, racine], "NUMBER"),
         ("Durée, 95 % des réponses", "observations", [], ("latency", "p95"), [env, racine], "NUMBER"),
-        ("Coût d'électricité", "observations", [], ("totalCost", "sum"), [env], "NUMBER"),
+        ("Coût d'électricité", "observations", ["providedModelName"], ("totalCost", "sum"), [env, appels], "HORIZONTAL_BAR"),
         ("Notes vraies, par type", "scores-boolean", ["name"], ("value", "avg"), [env], "HORIZONTAL_BAR"),
-        ("Jetons lus, par modèle", "observations", ["providedModelName"], ("inputTokens", "sum"), [env], "HORIZONTAL_BAR"),
+        ("Jetons lus, par modèle", "observations", ["providedModelName"], ("inputTokens", "sum"), [env, appels], "HORIZONTAL_BAR"),
     ]
+    for ancien in lf.api.unstable.dashboards.list(limit=100).data:
+        if ancien.name == "Application en service":
+            lf.api.unstable.dashboards.delete(ancien.id)
     d = lf.api.unstable.dashboards.create(name="Application en service", description="Créé par programme, chapitre 23")
     for i, (nom, vue, par, (mesure, calcul), filtre, forme) in enumerate(graphiques):
         w = lf.api.unstable.dashboard_widgets.create(name=nom, view=vue, dimensions=[{"field": p} for p in par],
                                                      metrics=[{"measure": mesure, "agg": calcul}], filters=filtre, chart_type=forme)
         lf.api.unstable.dashboards.add_placement(d.id, request={"type": "widget", "widgetId": w.id, "x": 4 * i if i < 3 else 6 * (i - 3),
-                                                                "y": 0 if i < 3 else 4, "width": 4 if i < 3 else 6, "height": 4 if i < 3 else 6})
+                                                                "y": 0 if i < 3 else 6, "width": 4 if i < 3 else 6, "height": 6})
     print("tableau de bord :", d.id)
 
 

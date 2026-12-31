@@ -1,0 +1,92 @@
+# 21. Vérifier un juge avant de lui faire confiance
+
+> Ce chapitre apprend à mesurer si un modèle juge note comme un correcteur sûr, puis à relire leurs désaccords.
+> **Point de départ** : le terminal, dans le dossier du dépôt.
+> **Durée** : environ 20 minutes, dont 10 de carte graphique. **Avant** : chapitres 12 et 20.
+
+## Ce qu'il faut savoir
+
+Le chapitre 12 crée un juge. Rien n'y prouve qu'il a raison. Pour le savoir, on lui donne des réponses dont le verdict est déjà connu, et on compte les accords.
+
+| Choix | Ici | Raison |
+|---|---|---|
+| Réponses | 60 réponses de `chat`, passage 2 | 46 justes, 14 fausses ou sans réponse |
+| Juge | `gemma-4-26b-lite`, sur la machine | une autre famille que `chat` (Qwen) : un modèle ne juge pas les siens |
+| Référence | le correcteur du chapitre 20 | un programme, déjà vérifié |
+
+Deux versions de la consigne du juge sont comparées. Elles ont été écrites avant la mesure et n'ont pas été retouchées ensuite.
+
+| Version | Ce que voit le juge |
+|---|---|
+| 1, sans référence | la question et la réponse, comme en service |
+| 2, avec référence | la bonne réponse en plus, et la consigne d'ignorer le reste du texte |
+
+## Lancer le juge
+
+**Étape 1. Brancher Langfuse sur le serveur de modèles**
+Langfuse appelle lui-même le juge. `service/brancher_modeles.sh` relie ses conteneurs au réseau de LLM-Service. Avec un autre serveur, garder les réglages du chapitre 10.
+
+```bash
+service/brancher_modeles.sh
+```
+
+**Étape 2. Créer la connexion**
+Suivre le chapitre 10, avec le nom `llm-service`, l'adresse `http://llm-central:8080/v1` et le modèle `gemma-4-26b-lite`. La connexion ne se crée pas par programme avec une clé « Developer » : l'API répond 403.
+
+**Étape 3. Juger avec les deux versions**
+
+```bash
+uv run --env-file banc-essai/exemples/.env python banc-essai/modeles/02_juger.py sans-reference
+uv run --env-file banc-essai/exemples/.env python banc-essai/modeles/02_juger.py avec-reference
+uv run --env-file banc-essai/exemples/.env python banc-essai/modeles/02_juger.py bilan
+```
+
+La première commande crée le juge « juge-chiffres » en version 1, la deuxième lui ajoute la version 2. Le programme envoie quatre réponses à la fois, car le serveur local n'en traite qu'une. S'il s'arrête, le relancer : les notes déjà posées sont gardées.
+
+**Étape 4. Voir les versions**
+*Où* : menu de gauche › « Evaluators » › « juge-chiffres ».
+
+![Evaluators, juge-chiffres](../img/21-juge-et-relecture/01-juge.png)
+*Écran : Evaluators, juge-chiffres.*
+
+| N° | Élément | Rôle |
+|---|---|---|
+| 1 | « juge-chiffres » | le juge |
+| 2 | version | la dernière est toujours celle qu'une règle utilise |
+
+## Lire le résultat
+
+@@ACCORD@@
+
+## Relire les désaccords
+
+Relire 60 réponses est long. Relire les seuls désaccords suffit pour savoir qui se trompe.
+
+**Étape 1. Remplir la file de relecture**
+
+```bash
+uv run --env-file banc-essai/exemples/.env python banc-essai/modeles/05_relire.py préparer
+```
+
+**Étape 2. Donner son avis**
+*Où* : menu de gauche › « Human annotation » › « desaccords-du-juge » › « Process queue ».
+Lire la réponse, choisir « True » ou « False » (pastille 1), puis cliquer sur « Complete » (pastille 2).
+
+![file de relecture desaccords-du-juge](../img/21-juge-et-relecture/02-relecture.png)
+*Écran : file de relecture desaccords-du-juge.*
+
+| N° | Élément | Rôle |
+|---|---|---|
+| 1 | « relecture-juste » | l'avis de la personne |
+| 2 | bouton de fin | termine et passe à la suivante |
+
+**Étape 3. Récupérer les avis**
+
+```bash
+uv run --env-file banc-essai/exemples/.env python banc-essai/modeles/05_relire.py lire
+```
+
+@@RELECTURE@@
+
+---
+*Version décrite : Langfuse 4.105.0, essais du 28 décembre 2026. Détails et preuves : [annexe A7](../annexes/A7-choisir-un-modele.md).*
