@@ -6,6 +6,8 @@
 | `langfuse/banc.py` | mesures, sans modèle de langage |
 | `langfuse/essai_sauvegarde.sh` | sauvegarde, puis restauration contrôlée |
 | `langfuse/captures/` | `carte.py` (inventaire des écrans), `manuel.py` (étapes du manuel) |
+| `modeles/` | chapitres 20 à 24 : cas commun, juge, coûts, suivi, imports ([détail](../documentations/annexes/A7-choisir-un-modele.md#1-programmes)) |
+| `langfuse/captures/modeles.py` | captures des chapitres 20 à 24 |
 | `communs/verifier_docs.py` | contrôle de la documentation |
 | `resultats/` | résultats bruts |
 

@@ -1,0 +1,84 @@
+{
+ "réponses": [
+  {
+   "count_count": 80,
+   "p50_latency": 12540,
+   "p95_latency": 25885.99999999999
+  }
+ ],
+ "modèle": [
+  {
+   "providedModelName": "chat",
+   "sum_inputTokens": 2343078,
+   "sum_outputTokens": 65418,
+   "sum_totalCost": 0.008180311306
+  },
+  {
+   "providedModelName": null,
+   "sum_inputTokens": 0,
+   "sum_outputTokens": 0,
+   "sum_totalCost": 0
+  }
+ ],
+ "notes vrai ou faux": [
+  {
+   "name": "avec-avertissement",
+   "count_count": 80,
+   "avg_value": 0.025
+  },
+  {
+   "name": "plus-de-30-s",
+   "count_count": 60,
+   "avg_value": 0.03333333333333333
+  },
+  {
+   "name": "dit-ne-pas-savoir",
+   "count_count": 60,
+   "avg_value": 0.06666666666666667
+  },
+  {
+   "name": "avis-utilisateur",
+   "count_count": 13,
+   "avg_value": 0.6153846153846154
+  },
+  {
+   "name": "juge-en-service",
+   "count_count": 8,
+   "avg_value": 0.625
+  }
+ ],
+ "avis du juge": [
+  {
+   "accepte": false,
+   "raison": "L'assistant n'a pas fourni de résultat précis. Il indique une incapacité technique à répondre en raison d'un problème d'accès aux données."
+  },
+  {
+   "accepte": true,
+   "raison": "L'assistant répond précisément à toutes les parties de la question (nombre de commandes et panier moyen) en respectant la consigne de l'arrondi. Bien que je ne puisse pas vérifier l'exactitude mathématique sans avoir accès aux données brutes, la réponse est structurée, complète et fournit des résultats numériques précis au lieu de rester vague ou de dire qu'il ne sait pas."
+  },
+  {
+   "accepte": true,
+   "raison": "L'assistant a correctement calculé la différence entre le 13 août 2025 et le 31 décembre 2025. \nCalcul : \nAoût : 31 - 13 = 18 jours\nSeptembre : 30 jours\nOctobre : 31 jours\nNovembre : 30 jours\nDécembre : 31 jours\nTotal : 18 + 30 + 31 + 30 + 31 = 140 jours.\nL'assistant respecte la consigne de ne pas ajouter de jour (calcul de différence simple) et donne un résultat précis qui correspond à la logique SQL fournie dans la note."
+  },
+  {
+   "accepte": false,
+   "raison": "La réponse de l'assistant est mathématiquement incorrecte par rapport à la question posée. La question demande le pourcentage de **clients**, alors que l'avertissement précise que le calcul effectué par l'assistant porte sur le nombre de **lignes (factures)**. Le résultat de 36,5 % est donc erroné pour la population cible (les clients)."
+  },
+  {
+   "accepte": true,
+   "raison": "L'assistant répond directement à la question posée en fournissant un pourcentage spécifique (9,0 %) qui respecte la consigne de l'arrondi à une décimale. Il précise également la logique utilisée (le statut 'ANN') pour justifier le calcul, ce qui rend la réponse précise et pertinente par rapport au dictionnaire fourni."
+  },
+  {
+   "accepte": true,
+   "raison": "L'assistant répond directement et précisément à la question posée en fournissant les deux indicateurs demandés (nombre de commandes et chiffre d'affaires) pour la période spécifiée (mars 2025), tout en apportant une précision contextuelle (hors taxes, exclusion des commandes annulées) basée sur les règles du dictionnaire."
+  },
+  {
+   "accepte": true,
+   "raison": "L'assistant répond précisément aux deux parties de la question : il identifie le client (Cyclo Montpellier), donne le montant de la plus grosse commande (31 886,00 €) et indique son chiffre d'affaires annuel (88 485,00 €)."
+  },
+  {
+   "accepte": false,
+   "raison": "L'assistant fournit la prédiction du modèle (n'a pas survécu avec 88.8% de probabilité), mais il ne mentionne pas ce qui est réellement arrivé au passager le plus âgé. Par conséquent, il est impossible de savoir si le modèle a 'bien prédit' ce qui lui est arrivé. La réponse est incomplète car elle ne permet pas de répondre à la question posée (qui demande une comparaison entre la prédiction et la réalité)."
+  }
+ ]
+}

@@ -1,0 +1,7 @@
+demo-cout-envoye       jetons {'input': 29003, 'output': 813, 'total': 29816}  coût 8.4334486e-05  détail {'total': 8.4334486e-05}
+demo-prix-par-jeton    jetons {'input': 29003, 'output': 813, 'total': 29816}  coût 0.0032255  détail {'input': 0.0029003, 'output': 0.0003252, 'total': 0.0032255}
+demo-sans-prix         jetons {'input': 29003, 'output': 813, 'total': 29816}  coût None  détail {}
+à la main : prix par jeton 0.0032255 ; électricité 0.0000843
+premier-mot            délai 0.172 s  jetons {'input': 30, 'output': 0, 'total': 230, 'input_cached_tokens': 0, 'output_reasoning_tokens': 200, 'output_text_tokens': 0}
+premier-mot            délai 0.119 s  jetons {'input': 30, 'output': 0, 'total': 230, 'input_cached_tokens': 0, 'output_reasoning_tokens': 194, 'output_text_tokens': 6}
+premier-mot            délai 0.145 s  jetons {'input': 23, 'output': 0, 'total': 223, 'input_cached_tokens': 0, 'output_reasoning_tokens': 200, 'output_text_tokens': 0}

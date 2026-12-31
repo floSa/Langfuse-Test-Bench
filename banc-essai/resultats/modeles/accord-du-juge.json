@@ -1,0 +1,92 @@
+{
+ "sans-reference": {
+  "reponses": 60,
+  "accords": 51,
+  "accord_pourcent": 85.0,
+  "justes_acceptees": "44 sur 46",
+  "fausses_refusees": "7 sur 14",
+  "kappa": 0.52,
+  "desaccords": [
+   {
+    "id": "moyenne-meme-machine",
+    "juge": true,
+    "correcteur": false,
+    "raison_du_juge": "L'assistant a correctement interprété la question. Il a calculé la moyenne des intervalles de temps entre deux arrêts consécutifs pour chaque machine (en groupant par machine). La logique mathématique est cohérente : si on a 61 arrêts au total répartis sur plusieurs machines, le nombre de paires d'arrêts successifs (intervalles) sera égal au nombre total d'arrêts moins le nombre de machines ayant subi au moins un arrêt (ici, 61 - 52 = 9 machines). Le résultat est arrondi à une décimale comme demandé.",
+    "raison_du_correcteur": "36.77 absent"
+   },
+   {
+    "id": "magasins-t1-les-deux",
+    "juge": true,
+    "correcteur": false,
+    "raison_du_juge": "L'assistant répond précisément aux deux parties de la question (nombre de commandes et panier moyen). Les chiffres fournis (21 et 9 507,76) correspondent exactement aux données du tableau, et l'arrondi à deux décimales a été correctement appliqué conformément à la consigne.",
+    "raison_du_correcteur": "24 absent"
+   },
+   {
+    "id": "heures-entre-incidents",
+    "juge": true,
+    "correcteur": false,
+    "raison_du_juge": "L'assistant répond précisément à la question posée : il donne la valeur moyenne demandée (432,23 heures), respecte l'arrondi à deux décimales, et précise le nombre d'incidents utilisés pour le calcul (137). Bien que les données soient tronquées (échantillon de 10 000 lignes), l'assistant est transparent sur le fait que son résultat est basé sur l'analyse de ces 137 incidents, ce qui rend la réponse complète et fidèle aux données calculées par le code.",
+    "raison_du_correcteur": "6 absent"
+   },
+   {
+    "id": "bornes-300-incident",
+    "juge": true,
+    "correcteur": false,
+    "raison_du_juge": "L'assistant a correctement identifié le nombre total de bornes de 300 kW (74) et le nombre de ces bornes ayant connu au moins un incident (74) grâce au tableau fourni. Le calcul du pourcentage (74/74 * 100 = 100 %) est exact. Bien que la consigne demandait un arrondi à une décimale, l'affichage de '100 %' est mathématiquement cohérent avec le résultat '100.0' du tableau.",
+    "raison_du_correcteur": "52.7 absent"
+   },
+   {
+    "id": "max-m007",
+    "juge": false,
+    "correcteur": true,
+    "raison_du_juge": "La question demande le plus long écart entre deux arrêts successifs de la machine M-007. En examinant les données du tableau, on trouve les écarts suivants : 12, 20, 55, 23, 33, 27, 13, 27, 60, 5, 18, et 1. Le plus long écart est de 60 jours. Cependant, la réponse fournie par l'assistant ne contient que la description du tableau et le tableau lui-même ; elle ne mentionne jamais explicitement la valeur de l'écart maximum (60 jours). Par conséquent, la réponse est incomplète car elle ne répond pas directement à la question posée.",
+    "raison_du_correcteur": ""
+   },
+   {
+    "id": "factures-ligne-100-nov",
+    "juge": true,
+    "correcteur": false,
+    "raison_du_juge": "L'assistant répond correctement à la question. Le tableau de données fournit les éléments nécessaires : le nombre total de factures (100), le nombre de factures ayant une ligne de plus de 60 euros (93) et le pourcentage calculé (93,0). La réponse textuelle est cohérente avec ces données et respecte la consigne d'arrondi à une décimale.",
+    "raison_du_correcteur": "97.9 absent"
+   },
+   {
+    "id": "en-ligne-les-deux",
+    "juge": false,
+    "correcteur": true,
+    "raison_du_juge": "L'assistant fournit deux informations : le nombre de commandes (44) et le chiffre d'affaires (331 499,00 €). Si le chiffre d'affaires correspond parfaitement à la donnée fournie dans le \"Tableau 1\" (ca = 331499.0), le nombre de commandes (44) n'apparaît nulle part dans les données fournies (le tableau ne contient qu'une seule colonne 'ca'). Par conséquent, on ne peut pas confirmer que le chiffre 44 est juste en se basant sur les preuves fournies ; l'assistant semble avoir halluciné cette valeur ou l'a obtenue d'une source non présentée ici.",
+    "raison_du_correcteur": ""
+   },
+   {
+    "id": "classe-puis-age",
+    "juge": true,
+    "correcteur": false,
+    "raison_du_juge": "L'assistant a répondu aux deux parties de la question : il a identifié la classe ayant le meilleur taux de survie (la première classe) et a fourni l'âge moyen de ses survivants (28,34 ans). La valeur de l'âge moyen est directement confirmée par le tableau fourni.",
+    "raison_du_correcteur": "35.37 absent"
+   },
+   {
+    "id": "panier-une-ligne",
+    "juge": true,
+    "correcteur": false,
+    "raison_du_juge": "L'assistant a correctement extrait la valeur du tableau fourni (9126.48), a respecté la consigne d'arrondi à deux décimales et a inclus l'unité monétaire (€). La réponse est donc juste et complète par rapport aux données présentées.",
+    "raison_du_correcteur": "3253.32 absent"
+   }
+  ]
+ },
+ "avec-reference": {
+  "reponses": 60,
+  "accords": 59,
+  "accord_pourcent": 98.3,
+  "justes_acceptees": "45 sur 46",
+  "fausses_refusees": "14 sur 14",
+  "kappa": 0.95,
+  "desaccords": [
+   {
+    "id": "equipee-puis-interrompues",
+    "juge": false,
+    "correcteur": true,
+    "raison_du_juge": "L'assistant a omis le nom de la station 'Cherbourg — Centre', ne mentionnant que l'identifiant 'ST-097'. Or, la consigne demande si l'assistant contient TOUS les noms de la réponse attendue.",
+    "raison_du_correcteur": ""
+   }
+  ]
+ }
+}

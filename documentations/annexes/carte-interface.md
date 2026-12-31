@@ -32,11 +32,11 @@ Liste de contrôle de la couverture du manuel : chaque page, menu, onglet, fenê
 | Playground, Tools et Schema | Playground | outils et format de sortie | Non couvert : un agent réel se teste avec les expériences |
 | Scores | menu › Scores | liste, valeur, commentaire | [12](../manuel/12-noter-et-evaluer.md) |
 | Scores, Analytics | Scores › Analytics | comparaison de notes | Non couvert : cité au chapitre 12, trop peu de notes pour une démonstration |
-| Evaluators | menu › Evaluators | LLM-as-a-judge, essai, mise en service, Rules | [12](../manuel/12-noter-et-evaluer.md) |
-| Evaluators, Code et Decision model | New evaluator | juge écrit en code, modèle de décision | Non couvert : cité au chapitre 12 |
+| Evaluators | menu › Evaluators | LLM-as-a-judge, essai, mise en service, Rules | [12](../manuel/12-noter-et-evaluer.md), [21](../manuel/21-juge-et-relecture.md) |
+| Evaluators, Code et Decision model | New evaluator | juge écrit en code, modèle de décision | [23](../manuel/23-suivre-en-service.md) pour le code ; « Decision model » non couvert : demande un modèle spécialisé |
 | Human annotation | menu › Human annotation | file, notes demandées, relecture | [12](../manuel/12-noter-et-evaluer.md) |
 | Datasets | menu › Datasets | jeu, questions, New item, Upload CSV | [13](../manuel/13-jeux-de-donnees.md) (Upload CSV cité) |
-| Experiments | menu › Experiments | liste, courbe, Compare | [13](../manuel/13-jeux-de-donnees.md) |
+| Experiments | menu › Experiments | liste, courbe, Compare | [13](../manuel/13-jeux-de-donnees.md), [20](../manuel/20-comparer-des-modeles.md) |
 | Run experiment | Experiments › Run experiment | expérience sans programme, webhook | Non couvert : ne fait pas tourner l'agent ; expliqué au chapitre 13 |
 | AI Gateway | menu › AI Gateway | passerelle vers les modèles | Non couvert : service non installé |
 | Réglages du projet, General | Settings › General | nom, transfert, suppression | [16](../manuel/16-sauvegarder-mettre-a-jour.md) |

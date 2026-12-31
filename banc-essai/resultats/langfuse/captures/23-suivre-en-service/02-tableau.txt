@@ -1,0 +1,82 @@
+assistant-atelier
+/
+Dashboards
+1d
+Past 1 day
+ 
+Env
+sdk-experiment
++2
+Filters
+Add widget
+Réponses
+80
+Durée, 95 % des réponses
+26
+s
+Coût d'électricité
+$0.00
+$0.004
+$0.006
+$0.008
+$0.01
+chat
+$0.00818
+Notes vraies, par type
+0
+0.2
+0.4
+0.6
+0.8
+juge-en-service
+0.625
+avis-utilisateur
+0.615385
+dit-ne-pas-savoir
+0.066667
+plus-de-30-s
+0.033333
+avec-avertissement
+0.025
+Jetons lus, par modèle
+0
+500K
+1M
+1.5M
+2M
+2.5M
+chat
+2.343M
+Atelier Vélo
+Go to...
+Ctrl
+K
+Home
+Dashboards
+Observability
+Tracing
+Sessions
+Users
+Topics
+BETA
+Alerts
+Context management
+Skills
+Prompts
+Evaluation
+Playground
+Scores
+Evaluators
+Human annotation
+Datasets
+Experiments
+Infrastructure
+AI Gateway
+Settings
+Book a call
+Support
+CM
+Camille Martin
+v4.105.0 OSS
+
+Dashboards | Langfuse

@@ -1,0 +1,9 @@
+autre-outil · chat · passage 1 · importé à 14:24:11 : 5 réponses, relu dans Langfuse {'juste': 3.0} | jeu commun
+autre-outil · gemma-4-26b-lite · passage 1 · importé à 14:24:13 : 5 réponses, relu dans Langfuse {'juste': 4.0} | jeu commun
+promptfoo · chat, passage 2 · passage 1 · importé à 14:24:16 : 60 réponses, relu dans Langfuse {'juste': 46.0, 'reussi': 46.0, 'ne sait pas': 3.0} | jeu commun
+promptfoo · gemma-4-26b-lite, passage 1 · passage 1 · importé à 14:24:20 : 60 réponses, relu dans Langfuse {'juste': 57.0, 'ne sait pas': 0.0, 'reussi': 57.0} | jeu commun
+promptfoo · gemma-4-26b-lite, passage 2 · passage 1 · importé à 14:24:23 : 60 réponses, relu dans Langfuse {'ne sait pas': 0.0, 'juste': 57.0, 'reussi': 57.0} | jeu commun
+promptfoo · chat, passage 1 · passage 1 · importé à 14:24:27 : 60 réponses, relu dans Langfuse {'ne sait pas': 1.0, 'juste': 48.0, 'reussi': 48.0} | jeu commun
+real	0m14.107s
+deepeval · chat · passage 2 · importé à 14:24:31 : 60 réponses, relu dans Langfuse {'Correcteur du socle': 46.0} | jeu commun
+evalscope · gemma-4-26b-lite (enregistrees, passage 2) · passage 1 · importé à 14:24:34 : 60 réponses, relu dans Langfuse {'accuracy': 57.0} | jeu commun
