@@ -1,0 +1,14 @@
+== 2026-12-24T21:30:05+01:00
+-- ports publiés (docker ps, projet banc-langfuse)
+banc-langfuse-clickhouse  8123/tcp, 9000/tcp, 9009/tcp  banc-langfuse_default
+banc-langfuse-minio  127.0.0.1:3211->9000/tcp  banc-langfuse_default
+banc-langfuse-postgres  5432/tcp  banc-langfuse_default
+banc-langfuse-redis  6379/tcp  banc-langfuse_default
+banc-langfuse-web  127.0.0.1:3210->3000/tcp  banc-langfuse_default,banc-local
+banc-langfuse-web  127.0.0.1:3210->3000/tcp  banc-local,banc-langfuse_default
+banc-langfuse-worker  3030/tcp  banc-langfuse_default,banc-local
+-- adresse du poste : 172.28.171.62
+port 3210 : 127.0.0.1 -> HTTP 200 ; 172.28.171.62 -> HTTP 000 (000 = refusé)
+port 3211 : 127.0.0.1 -> HTTP 403 ; 172.28.171.62 -> HTTP 000 (000 = refusé)
+-- publié ailleurs que sur 127.0.0.1 (doit être vide)
+(aucun)
