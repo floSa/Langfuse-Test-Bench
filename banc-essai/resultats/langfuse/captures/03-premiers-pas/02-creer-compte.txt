@@ -1,0 +1,9 @@
+Create new account
+Name
+Email
+Password
+Sign up
+
+Already have an account? Sign in
+
+Sign up | Langfuse

@@ -1,0 +1,21 @@
+ADRESSE http://127.0.0.1:3210/project/cmy1x4spq0009of0751qckl2v/skills
+BOUTONS ['Collapse sidebar', 'assistant-atelier', 'More information', 'Use skill', 'New skill', 'Import skills']
+ONGLETS []
+
+assistant-atelier
+Skills 
+Automations
+Use skill
+New skill
+Get Started with Skills
+Create, version, and distribute reusable agent skills from one place. Start with a new skill or import the skills your team already uses.
+New skill
+Import skills
+Manage Skills
+Create a new skill directly in the Langfuse UI, upload existing skill files, or push skills from your repository with the CLI.
+Track skill usage
+See which skills your agents actually load and explore the traces where they are used.
+Version and iterate
+Save changes as immutable versions and use labels to control which version your agents receive.
+Use via CLI or SDK
+Install skills into your agent's skills directory with the CLI or fetch them with the Langfuse SDK.

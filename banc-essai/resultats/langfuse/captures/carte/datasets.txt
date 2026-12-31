@@ -1,0 +1,62 @@
+ADRESSE http://127.0.0.1:3210/project/cmy1x4spq0009of0751qckl2v/datasets?pageIndex=0&pageSize=50
+BOUTONS ['Collapse sidebar', 'assistant-atelier', 'More information', 'New dataset', 'My Views 0', 'Search', 'Columns 11/11', '', 'edit', 'delete', 'Go to first page', 'Go to previous page', 'Go to next page', 'Go to last page']
+ONGLETS []
+
+assistant-atelier
+Datasets 
+New dataset
+My Views
+0
+Columns
+11/11
+										
+
+	
+Name
+	
+Description
+	
+Items
+	
+Experiments
+	
+Created
+	
+Last Run
+	
+Input Schema
+	
+Expected Output Schema
+	
+Metadata
+	
+Actions
+
+
+	
+livraisons
+	
+Prix de livraison attendu, commande par commande
+	
+6
+	
+0
+	
+2026-12-24 19:57:49
+	
+	
+	
+	
+—
+No value
+	
+
+Rows per page
+
+50
+Page
+of 1
+Go to first page
+Go to previous page
+Go to next page
+Go to last page

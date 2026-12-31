@@ -1,0 +1,24 @@
+ADRESSE http://127.0.0.1:3210/organization/cmy1x4o470003of076zc9isqr/settings/groups
+BOUTONS ['Collapse sidebar']
+ONGLETS []
+
+Settings
+Account Settings
+General
+Org Settings
+General
+Feature Previews
+LLM Connections
+Models
+Topics
+BETA
+Members
+Groups
+Usage
+Projects
+Groups
+
+Groups are synced from your identity provider through SCIM or created here. Synced groups are locked. You can manage and sync their members in your identity provider.
+
+Not available
+Groups are not available on your plan. Please upgrade to access this feature.

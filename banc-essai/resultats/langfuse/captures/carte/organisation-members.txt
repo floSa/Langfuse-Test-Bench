@@ -1,0 +1,52 @@
+ADRESSE http://127.0.0.1:3210/organization/cmy1x4o470003of076zc9isqr/settings/members
+BOUTONS ['Collapse sidebar', 'Search', 'Columns 5/6', 'Add new member', 'Resize Name column', 'Resize Email column', 'Resize SSO Provider column', 'More information', 'Resize Organization Role column', 'Resize Feature Previews column', '2/2 enabled', 'Open actions menu', 'Go to first page', 'Go to previous page', 'Go to next page', 'Go to last page']
+ONGLETS []
+
+Settings
+Account Settings
+General
+Org Settings
+General
+Feature Previews
+LLM Connections
+Models
+Topics
+BETA
+Members
+Groups
+Usage
+Projects
+Organization Members
+All roles
+Columns
+5/6
+Add new member
+Name
+	
+Email
+	
+SSO Provider
+	
+Organization Role
+	
+Feature Previews
+	
+
+
+CM
+Camille Martin
+	
+camille@atelier-velo.example
+	
+—
+No value
+	
+Owner
+
+	
+2/2 enabled
+	
+Rows per page
+10
+Page
+of 1

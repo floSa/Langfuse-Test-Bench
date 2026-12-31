@@ -1,0 +1,22 @@
+ADRESSE http://127.0.0.1:3210/project/cmy1x4spq0009of0751qckl2v/topics
+BOUTONS ['Collapse sidebar', 'assistant-atelier', 'More information', 'Give feedback', 'Topics actions', 'Set up topics']
+ONGLETS []
+
+assistant-atelier
+Topics 
+Give feedback
+Refunds
+214
+Order status
+154
+Address
+96
+Refund for a double charge
+Package says delivered, not here
+Ship to my office instead
+See what your traces are about
+
+Every trace is labeled by intent, sentiment, outcome and issues, so recurring patterns surface on their own.
+
+Set up topics
+Learn more

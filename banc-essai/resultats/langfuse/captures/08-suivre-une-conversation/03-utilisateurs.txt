@@ -1,0 +1,160 @@
+assistant-atelier
+1d
+Past 1 day
+Users 
+Search — e.g. alice, level:ERROR, -env:dev, traceTags:billing
+Press Enter or Space to edit values. Use Left and Right Arrow to return to the query.
+My Views
+0
+Columns
+8/8
+Filters
+Is Root Observation
+Name
+Select
+Text
+OpenAI-generation
+9
+ChatOpenAI
+7
+lire_commande
+7
+model
+7
+agent-maison
+5
+calculer_livraison
+5
+tools
+5
+agent-langgraph
+2
+PatchToolCallsMiddleware.before_agent
+1
+_ParentNotifierMiddleware.after_agent
+1
+agent-deepagents
+1
+devis-livraison
+1
+Show more values
+Type
+Environment
+Select
+Text
+default
+53
+Add environments
+Trace Name
+Metadata
+Trace Tags
+Session ID
+User ID
+Trace ID
+Status
+Provided Model Name
+Prompt Name
+Latency (s)
+Model ID
+Version
+Release
+Status Message
+API Key
+SDK Name
+SDK Version
+Ingestion Source
+Experiment Dataset ID
+Experiment ID
+Experiment Name
+Time To First Token (s)
+Input Tokens
+Cached Input Tokens
+Output Tokens
+Total Tokens
+Input Cost ($)
+Cached Input Cost ($)
+Output Cost ($)
+Cost ($)
+Tool Names (Available)
+Tool Names (Called)
+Skill Names (Available)
+Skill Names (Loaded)
+Available Tools
+Tool Calls
+							
+
+User ID
+	
+Environment
+	
+First Event
+	
+Last Event
+	
+Trace Count
+	
+Total Events
+	
+Total Tokens
+	
+Total Cost
+
+
+cliente-17
+	
+default
+	
+24/12/2026 19:57:35
+	
+24/12/2026 19:57:39
+	
+3
+	
+10
+	
+2.74K
+	
+$0.00
+
+Rows per page
+
+50
+Page
+of 1
+Go to first page
+Go to previous page
+Go to next page
+Go to last page
+Atelier Vélo
+Go to...
+Ctrl
+K
+Home
+Dashboards
+Observability
+Tracing
+Sessions
+Users
+Topics
+BETA
+Alerts
+Context management
+Skills
+Prompts
+Evaluation
+Playground
+Scores
+Evaluators
+Human annotation
+Datasets
+Experiments
+Infrastructure
+AI Gateway
+Settings
+Book a call
+Support
+CM
+Camille Martin
+v4.105.0 OSS
+
+Langfuse

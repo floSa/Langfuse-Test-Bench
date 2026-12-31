@@ -1,0 +1,478 @@
+ADRESSE http://127.0.0.1:3210/project/cmy1x4spq0009of0751qckl2v/traces
+BOUTONS ['Collapse sidebar', 'assistant-atelier', '1d Past 1 day', '', 'Auto-refresh interval: Off', 'More information', 'Ask AI to build or refine filters', 'Quality', 'Slow', 'Cost', 'My Views 0', 'Columns 16/46', '', 'Export', 'Hide filters', 'Collapse all filters', 'Filter options', 'Search', 'Is Root Observation Clear', 'Clear Is Root Observation filter', 'Select all values', 'Select only False', 'Name', 'Select only agent-maison', 'Select only agent-langgraph', 'Select only agent-deepagents', 'Select only devis-livraison', 'Select only devis-opentelemetry', 'Select only question-notee', 'Type', 'More information', 'Select only AGENT', 'Select only SPAN', 'Environment', 'Select all values', 'Trace Name', 'Metadata', 'Trace Tags', 'Session ID', 'User ID', 'Trace ID', 'Status', 'Provided Model Name', 'Prompt Name', 'Latency (s)', 'Numeric Scores', 'Model ID', 'Version', 'Release', 'Status Message', 'API Key', 'SDK Name', 'SDK Version', 'Ingestion Source', 'Experiment Dataset ID', 'Experiment ID', 'Experiment Name', 'Time To First Token (s)', 'Input Tokens', 'Cached Input Tokens', 'Output Tokens', 'Total Tokens', 'Input Cost ($)', 'Cached Input Cost ($)', 'Output Cost ($)', 'Cost ($)', 'Tool Names (Available)', 'Tool Names (Called)', 'Skill Names (Available)', 'Skill Names (Loaded)', 'Available Tools', 'Tool Calls', 'Categorical Scores', 'Boolean Scores', 'Comment Count', 'Comment Content', 'Topics', 'Chart mode: Count', 'More information', 'More information', 'More information', 'Go to previous page', 'Go to next page']
+ONGLETS ['Table', 'Chart', 'Select', 'Text', 'Select', 'Text', 'Select', 'Text']
+
+assistant-atelier
+1d
+Past 1 day
+Off
+Tracing 
+isRootObservation:true⁠ 
+Ask AI
+Press Enter or Space to edit values. Use Left and Right Arrow to return to the query.
+Quality
+Slow
+Cost
+My Views
+0
+Table
+Chart
+Columns
+16/46
+Filters
+1
+Is Root Observation
+Clear
+True
+10
+False
+43
+Name
+Select
+Text
+agent-maison
+4
+agent-langgraph
+2
+agent-deepagents
+1
+devis-livraison
+1
+devis-opentelemetry
+1
+question-notee
+1
+Type
+Select
+Text
+AGENT
+7
+SPAN
+3
+Environment
+Select
+Text
+default
+10
+Add environments
+Trace Name
+Metadata
+Trace Tags
+Session ID
+User ID
+Trace ID
+Status
+Provided Model Name
+Prompt Name
+Latency (s)
+Numeric Scores
+Model ID
+Version
+Release
+Status Message
+API Key
+SDK Name
+SDK Version
+Ingestion Source
+Experiment Dataset ID
+Experiment ID
+Experiment Name
+Time To First Token (s)
+Input Tokens
+Cached Input Tokens
+Output Tokens
+Total Tokens
+Input Cost ($)
+Cached Input Cost ($)
+Output Cost ($)
+Cost ($)
+Tool Names (Available)
+Tool Names (Called)
+Skill Names (Available)
+Skill Names (Loaded)
+Available Tools
+Tool Calls
+Categorical Scores
+Boolean Scores
+Comment Count
+Comment Content
+Topics
+Count
+22:00
+01:00
+04:00
+07:00
+10:00
+13:00
+16:00
+19:00
+10
+5
+1
+																
+
+	
+Start Time
+sorted descending
+	
+Type
+	
+Name
+	
+Trace Name
+	
+Input
+	
+Output
+	
+Metadata
+	
+Status
+	
+Latency (s)
+	
+Cost ($)
+	
+Time To First Token (s)
+	
+Provided Model Name
+	
+Prompt Name
+	
+Environment
+	
+Trace Tags
+	
+Topics
+
+
+	
+2026-12-24 19:57:43
+	
+	
+question-notee
+	
+question-notee
+	
+{"args": [], "kwargs": {}}
+	
+["La commande C-102 pour une roue avant (2,4 kg) est actuellement en préparation. La livraison à Lyon pour ce poids coûte 12,50 €.", false]
+	
+{"scope.attributes.public_key":"cmy1x4spq0009of0751qckl2v","scope.version":"5.3.0","scope.name":"langfuse-sdk","resourceAttributes.service.name":"unknown_service:python","resourceAttributes.service.instance.id":"da084028-e872-4b04-bedc-e12be94a1c21","resourceAttributes.telemetry.sdk.version":"1.46.2","resourceAttributes.telemetry.sdk.name":"opentelemetry","resourceAttributes.telemetry.sdk.language":"python"}
+	
+default
+	
+3.24s
+	
+—
+	
+—
+No value
+	
+	
+—
+No value
+	
+default
+	
+	
+
+
+	
+2026-12-24 19:57:37
+	
+	
+agent-maison
+	
+agent-maison
+	
+{"args": ["Merci. La livraison à Nantes me coûterait combien ?"], "kwargs": {"historique": [{"role": "user", "content": "Bonjour, où en est ma commande C-101 ?"}, {"role": "assistant",
+	
+La livraison de votre commande à Nantes coûtera 8,60 euros.
+	
+{"scope.attributes.public_key":"cmy1x4spq0009of0751qckl2v","scope.version":"5.3.0","scope.name":"langfuse-sdk","resourceAttributes.service.name":"unknown_service:python","resourceAttributes.service.instance.id":"bb8d7ade-34dc-46f9-860d-37225449a4ab","resourceAttributes.telemetry.sdk.version":"1.46.2","resourceAttributes.telemetry.sdk.name":"opentelemetry","resourceAttributes.telemetry.sdk.language":"python"}
+	
+default
+	
+2.05s
+	
+—
+	
+—
+No value
+	
+	
+—
+No value
+	
+default
+	
+boutique
+	
+
+
+	
+2026-12-24 19:57:37
+	
+	
+agent-maison
+	
+agent-maison
+	
+{"args": ["Et combien pèse-t-elle ?"], "kwargs": {"historique": [{"role": "user", "content": "Bonjour, où en est ma commande C-101 ?"}, {"role": "assistant", "content": "Votre commande C-101
+	
+Votre commande C-101 pèse 0,9 kg.
+	
+{"scope.attributes.public_key":"cmy1x4spq0009of0751qckl2v","scope.version":"5.3.0","scope.name":"langfuse-sdk","resourceAttributes.service.name":"unknown_service:python","resourceAttributes.service.instance.id":"bb8d7ade-34dc-46f9-860d-37225449a4ab","resourceAttributes.telemetry.sdk.version":"1.46.2","resourceAttributes.telemetry.sdk.name":"opentelemetry","resourceAttributes.telemetry.sdk.language":"python"}
+	
+default
+	
+0.62s
+	
+—
+	
+—
+No value
+	
+	
+—
+No value
+	
+default
+	
+boutique
+	
+
+
+	
+2026-12-24 19:57:35
+	
+	
+agent-maison
+	
+agent-maison
+	
+{"args": ["Bonjour, où en est ma commande C-101 ?"], "kwargs": {"historique": []}}
+	
+Votre commande C-101 pour un pneu 700x32 est expédiée. Le poids de l'article est de 0,9 kg.
+	
+{"scope.attributes.public_key":"cmy1x4spq0009of0751qckl2v","scope.version":"5.3.0","scope.name":"langfuse-sdk","resourceAttributes.service.name":"unknown_service:python","resourceAttributes.service.instance.id":"bb8d7ade-34dc-46f9-860d-37225449a4ab","resourceAttributes.telemetry.sdk.version":"1.46.2","resourceAttributes.telemetry.sdk.name":"opentelemetry","resourceAttributes.telemetry.sdk.language":"python"}
+	
+default
+	
+2.18s
+	
+—
+	
+—
+No value
+	
+	
+—
+No value
+	
+default
+	
+boutique
+	
+
+
+	
+2026-12-24 19:57:29
+	
+	
+agent-langgraph
+	
+agent-langgraph
+	
+{"messages": [{"role": "user", "content": "Où en est la commande C-404 ?"}]}
+	
+—
+No value
+	
+{"is_langchain_root":true,"ls_integration":"langchain_create_agent","scope.attributes.public_key":"cmy1x4spq0009of0751qckl2v","scope.version":"5.3.0","scope.name":"langfuse-sdk","resourceAttributes.service.name":"unknown_service:python","resourceAttributes.service.instance.id":"8e6271d1-4007-4757-8c7c-ab142b69359d","resourceAttributes.telemetry.sdk.version":"1.46.2","resourceAttributes.telemetry.sdk.name":"opentelemetry","resourceAttributes.telemetry.sdk.language":"python"}
+	
+error
+	
+1.10s
+	
+—
+	
+—
+No value
+	
+	
+—
+No value
+	
+default
+	
+	
+
+
+	
+2026-12-24 19:57:24
+	
+	
+devis-opentelemetry
+	
+devis-opentelemetry
+	
+{"numero": "C-101", "ville": "Nantes"}
+	
+{"livraison": 8.6}
+	
+{"scope.name":"outil-sans-langfuse","resourceAttributes.service.name":"unknown_service:python","resourceAttributes.service.instance.id":"4c18c758-5d1d-4b20-9dc7-d3777891902d","resourceAttributes.telemetry.sdk.version":"1.46.2","resourceAttributes.telemetry.sdk.name":"opentelemetry","resourceAttributes.telemetry.sdk.language":"python"}
+	
+default
+	
+0.00s
+	
+—
+	
+—
+No value
+	
+	
+—
+No value
+	
+default
+	
+	
+
+
+	
+2026-12-24 19:56:24
+	
+	
+agent-maison
+	
+agent-maison
+	
+{"args": ["Où en est la commande C-102, et combien coûte sa livraison à Lyon ?"], "kwargs": {}}
+	
+La commande C-102, qui concerne une roue avant, est actuellement en préparation. Le coût de la livraison pour ce poids à Lyon s'élève à 12,50 euros.
+	
+{"scope.attributes.public_key":"cmy1x4spq0009of0751qckl2v","scope.version":"5.3.0","scope.name":"langfuse-sdk","resourceAttributes.service.name":"unknown_service:python","resourceAttributes.service.instance.id":"d5469a02-ad62-40c8-a150-f7b322ed1c1e","resourceAttributes.telemetry.sdk.version":"1.46.2","resourceAttributes.telemetry.sdk.name":"opentelemetry","resourceAttributes.telemetry.sdk.language":"python"}
+	
+default
+	
+3.13s
+	
+—
+	
+—
+No value
+	
+	
+—
+No value
+	
+default
+	
+	
+
+
+	
+2026-12-24 19:56:11
+	
+	
+agent-deepagents
+	
+agent-deepagents
+	
+{"messages": [{"role": "user", "content": "Où en est la commande C-102, et combien coûte sa livraison à Lyon ?"}]}
+	
+{"messages": [{"content": "Où en est la commande C-102, et combien coûte sa livraison à Lyon ?", "additional_kwargs": {}, "response_metadata": {}, "type": "human", "name": null, "id": "
+	
+{"is_langchain_root":true,"lc_versions.deepagents":"0.7.56","ls_integration":"deepagents","scope.attributes.public_key":"cmy1x4spq0009of0751qckl2v","scope.version":"5.3.0","scope.name":"langfuse-sdk","resourceAttributes.service.name":"unknown_service:python","resourceAttributes.service.instance.id":"cbb8aa04-60f9-4bfb-a3e7-e90d985e7e65","resourceAttributes.telemetry.sdk.version":"1.46.2","resourceAttributes.telemetry.sdk.name":"opentelemetry","resourceAttributes.telemetry.sdk.language":"python"}
+	
+default
+	
+3.79s
+	
+—
+	
+—
+No value
+	
+	
+—
+No value
+	
+default
+	
+	
+
+
+	
+2026-12-24 19:55:49
+	
+	
+agent-langgraph
+	
+agent-langgraph
+	
+{"messages": [{"role": "user", "content": "Où en est la commande C-102, et combien coûte sa livraison à Lyon ?"}]}
+	
+{"messages": [{"content": "Où en est la commande C-102, et combien coûte sa livraison à Lyon ?", "additional_kwargs": {}, "response_metadata": {}, "type": "human", "name": null, "id": "
+	
+{"is_langchain_root":true,"ls_integration":"langchain_create_agent","scope.attributes.public_key":"cmy1x4spq0009of0751qckl2v","scope.version":"5.3.0","scope.name":"langfuse-sdk","resourceAttributes.service.name":"unknown_service:python","resourceAttributes.service.instance.id":"98fde86b-c046-4e62-a446-bd5e151ed1e5","resourceAttributes.telemetry.sdk.version":"1.46.2","resourceAttributes.telemetry.sdk.name":"opentelemetry","resourceAttributes.telemetry.sdk.language":"python"}
+	
+default
+	
+3.25s
+	
+—
+	
+—
+No value
+	
+	
+—
+No value
+	
+default
+	
+	
+
+
+	
+2026-12-24 19:55:33
+	
+	
+devis-livraison
+	
+devis-livraison
+	
+{"args": ["C-102", "Lyon"], "kwargs": {}}
+	
+{"article": "roue avant", "livraison": 12.2}
+	
+{"scope.attributes.public_key":"cmy1x4spq0009of0751qckl2v","scope.version":"5.3.0","scope.name":"langfuse-sdk","resourceAttributes.service.name":"unknown_service:python","resourceAttributes.service.instance.id":"74b17168-c6bd-4542-b822-2a5d01f156e2","resourceAttributes.telemetry.sdk.version":"1.46.2","resourceAttributes.telemetry.sdk.name":"opentelemetry","resourceAttributes.telemetry.sdk.language":"python"}
+	
+default
+	
+	
+—
+	
+—
+No value
+	
+	
+—
+No value
+	
+default
+	
+	
+Total 10
+
+Rows per page
+
+50
+Page
+1
+Go to previous page
+Go to next page

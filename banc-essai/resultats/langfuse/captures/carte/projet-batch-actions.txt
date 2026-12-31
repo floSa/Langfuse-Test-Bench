@@ -1,0 +1,45 @@
+ADRESSE http://127.0.0.1:3210/project/cmy1x4spq0009of0751qckl2v/settings/batch-actions
+BOUTONS ['Collapse sidebar', 'assistant-atelier', 'Resize Action Type column', 'Resize Table column', 'Resize Status column', 'Resize Progress column', 'Resize Created column', 'Resize Finished column', 'Resize Created By column', 'Resize Log column', 'Go to first page', 'Go to previous page', 'Go to next page', 'Go to last page']
+ONGLETS []
+
+assistant-atelier
+Project Settings
+General
+API Keys
+MCP & CLI
+LLM Connections
+Model Definitions
+Scores Configs
+Members
+Groups
+Integrations
+Exports
+Batch Actions
+Audit Logs
+Notifications
+Organization Settings
+Batch Actions
+
+Track the status of bulk operations performed on tables, such as adding observations to datasets, deleting traces, and adding items to annotation queues. Actions are processed asynchronously in the background.
+
+Action Type
+	
+Table
+	
+Status
+	
+Progress
+	
+Created
+	
+Finished
+	
+Created By
+	
+Log
+
+No results
+Rows per page
+10
+Page
+of 1

@@ -1,0 +1,59 @@
+assistant-atelier
+Tracing 
+Let's trace what your agents are doing
+
+Pick what to trace first, land your first trace within a few minutes.
+
+1
+Pick target
+2
+Set up
+First trace
+Trace your app
+
+See every step your agent or workflow takes. Tool calls, generations, including cost and latency.
+
+100+ integrations, SDKs and frameworks
+
+Set up tracing
+OR
+Trace your coding agent
+
+See every prompt, tool call and token of your Claude Code, Codex, Cursor, OpenCode or Pi sessions.
+
+5 coding agents, from Claude Code to Pi
+
+Set up your agent
+Atelier Vélo
+Go to...
+Ctrl
+K
+Home
+Dashboards
+Observability
+Tracing
+Sessions
+Users
+Topics
+BETA
+Alerts
+Context management
+Skills
+Prompts
+Evaluation
+Playground
+Scores
+Evaluators
+Human annotation
+Datasets
+Experiments
+Infrastructure
+AI Gateway
+Settings
+Book a call
+Support
+CM
+Camille Martin
+v4.105.0 OSS
+
+Langfuse

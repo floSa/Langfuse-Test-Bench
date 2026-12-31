@@ -1,0 +1,25 @@
+ADRESSE http://127.0.0.1:3210/project/cmy1x4spq0009of0751qckl2v/settings/audit-logs
+BOUTONS ['Collapse sidebar', 'assistant-atelier']
+ONGLETS []
+
+assistant-atelier
+Project Settings
+General
+API Keys
+MCP & CLI
+LLM Connections
+Model Definitions
+Scores Configs
+Members
+Groups
+Integrations
+Exports
+Batch Actions
+Audit Logs
+Notifications
+Organization Settings
+Audit Logs
+
+Track who changed what in your project and when. Monitor settings, configurations, and data changes over time. Reach out to the Langfuse team if you require more detailed/filtered audit logs.
+
+Audit logs are an Enterprise feature. Upgrade your plan to track all changes made to your project.

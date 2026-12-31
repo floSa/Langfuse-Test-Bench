@@ -1,0 +1,34 @@
+ADRESSE http://127.0.0.1:3210/account/settings
+BOUTONS ['Collapse sidebar', 'Select organization', 'Save', 'Sign Out of All Sessions', 'Delete Account']
+ONGLETS []
+
+Settings
+Account Settings
+General
+Org Settings
+Select organization
+Email
+
+Your email address: camille@atelier-velo.example
+
+Display Name
+
+Your display name is currently "Camille Martin".
+
+Save
+Password
+
+To change your password, we will email a one-time code to your address. Enter the code together with your new password.
+
+Change Password
+Danger Zone
+Sign out of all sessions
+
+Invalidate every active session for your account, including this device. You will need to sign in again.
+
+Sign Out of All Sessions
+Delete your account
+
+You can delete your account if you are not the last owner of any organization. If you are the last owner, please add another owner or delete the organization and all projects first.
+
+Delete Account

@@ -1,0 +1,20 @@
+ADRESSE http://127.0.0.1:3210/organization/cmy1x4o470003of076zc9isqr/ai-gateway
+BOUTONS ['Collapse sidebar']
+ONGLETS []
+
+AI Gateway isn’t deployed
+
+On self-hosted Langfuse, the AI Gateway runs as a separate service. Deploy it next to your Langfuse instance to configure provider connections, models and gateway keys.
+
+Self-hosting guide
+Claude Code
+Claude Desktop
+Codex
+OpenCode
+Your agents
+Anthropic
+OpenAI
+Google AI
+Bedrock
+Azure
+and more

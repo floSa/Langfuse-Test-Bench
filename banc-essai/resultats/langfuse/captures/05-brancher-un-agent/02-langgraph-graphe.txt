@@ -1,0 +1,122 @@
+assistant-atelier
+/
+Traces
+Trace
+Session
+4d346bf47bac565e88f9da39e24a0e31
+Add to
+Annotate
+Comment
+3.25s
+2k tokens
+Trace
+Messages
+Tree
+Timeline
+Graph
+tools
+(2/2)
+model
+(3/3)
+__start__
+__end__
+Aggregated
+Expanded
+agent-langgraph
+Add to
+Annotate
+Comment
+2026-12-24 19:55:49.979
+3.25s
+2k tokens
+Preview
+Metadata
+Scores
+Log View
+Formatted
+Raw
+User
+Output
+Output
+1.lire_commande
+99qwKuxT9owE9z7GRxD15Aw6OkGeHbok
+Arguments
+Path	Value
+numero
+	
+C-102
+Response
+Path	Value
+article
+	
+roue avant
+
+
+prix
+	
+119
+
+
+poids_kg
+	
+2.4
+
+
+statut
+	
+en préparation
+Output
+2.calculer_livraison
+JQOs1ulD5JLzIbRtLR4ajVboKqHSlNyH
+Arguments
+Path	Value
+ville
+	
+Lyon
+
+
+poids_kg
+	
+2.4
+Response
+Path	Value
+root
+	
+12.2
+Output
+
+La commande C-102 pour une roue avant (119,00 €) est actuellement en préparation. La livraison de cet article à Lyon coûte 12,20 €.
+
+Atelier Vélo
+Go to...
+Ctrl
+K
+Home
+Dashboards
+Observability
+Tracing
+Sessions
+Users
+Topics
+BETA
+Alerts
+Context management
+Skills
+Prompts
+Evaluation
+Playground
+Scores
+Evaluators
+Human annotation
+Datasets
+Experiments
+Infrastructure
+AI Gateway
+Settings
+Book a call
+Support
+CM
+Camille Martin
+v4.105.0 OSS
+
+Tracing | Langfuse

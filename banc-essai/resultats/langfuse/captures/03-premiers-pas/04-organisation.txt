@@ -1,0 +1,25 @@
+/
+Home
+Setup 
+1. Create Organization
+2. Create Project
+New Organization
+
+Organizations are used to manage your projects and teams.
+
+Organization name
+Enable AI powered features
+
+Relevant project data can be sent to the model provider configured by your instance administrator.
+
+Create
+Go to...
+Ctrl
+K
+Star Langfuse
+See the latest releases and help grow the community on GitHub
+Book a call
+Support
+CM
+Camille Martin
+v4.105.0 OSS

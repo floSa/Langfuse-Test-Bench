@@ -1,0 +1,28 @@
+Setup 
+1. Create Organization
+2. Create Project
+New Project
+
+Projects are used to group traces, datasets, evals and prompts. Environments can be separated using the built-in environment feature.
+
+Project name
+
+Create
+Atelier Vélo
+Go to...
+Ctrl
+K
+Projects
+AI Gateway
+Overview
+Connections & Models
+Star Langfuse
+See the latest releases and help grow the community on GitHub
+Settings
+Book a call
+Support
+CM
+Camille Martin
+v4.105.0 OSS
+
+Langfuse

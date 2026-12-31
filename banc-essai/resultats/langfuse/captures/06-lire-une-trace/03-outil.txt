@@ -1,0 +1,101 @@
+assistant-atelier
+/
+Traces
+Trace
+Session
+4d346bf47bac565e88f9da39e24a0e31
+Add to
+Annotate
+Comment
+3.25s
+2k tokens
+Trace
+Messages
+Tree
+Timeline
+Graph
+agent-langgraph
+3.25s
+model
+0.87s
+ChatOpenAI
+0.86s
+478 tokens
+tools
+0.01s
+lire_commande
+0.00s
+model
+1.33s
+ChatOpenAI
+1.33s
+579 tokens
+tools
+0.00s
+calculer_livraison
+0.00s
+model
+1.02s
+ChatOpenAI
+1.02s
+642 tokens
+calculer_livraison
+Add to
+Annotate
+Comment
+2026-12-24 19:55:52.205
+0.00s
+Preview
+Metadata
+Scores
+Log View
+Formatted
+Raw
+Input
+Path	Value
+ville
+	
+Lyon
+
+
+poids_kg
+	
+2.4
+Output
+Path	Value
+root
+	
+12.2
+Atelier Vélo
+Go to...
+Ctrl
+K
+Home
+Dashboards
+Observability
+Tracing
+Sessions
+Users
+Topics
+BETA
+Alerts
+Context management
+Skills
+Prompts
+Evaluation
+Playground
+Scores
+Evaluators
+Human annotation
+Datasets
+Experiments
+Infrastructure
+AI Gateway
+Settings
+Book a call
+Support
+CM
+Camille Martin
+v4.105.0 OSS
+
+Tracing | Langfuse

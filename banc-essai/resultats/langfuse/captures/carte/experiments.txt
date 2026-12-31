@@ -1,0 +1,64 @@
+ADRESSE http://127.0.0.1:3210/project/cmy1x4spq0009of0751qckl2v/experiments
+BOUTONS ['Collapse sidebar', 'assistant-atelier', '30d Past 30 days', 'Run experiment', 'My Views 0', 'Columns 9/11', '', 'Hide filters', 'Collapse all filters', 'Filter options', 'Name', 'Dataset', 'Metadata', 'Categorical Scores', 'Numeric Scores', 'Boolean Scores', 'Chart type', 'Add chart', 'More information', 'Go to first page', 'Go to previous page', 'Go to next page', 'Go to last page']
+ONGLETS []
+
+assistant-atelier
+30d
+Past 30 days
+Experiments
+Run experiment
+Search — e.g. dataset:legal-answer-quality, name:sonnet, scores.groundedness:>0.8
+Press Enter or Space to edit values. Use Left and Right Arrow to return to the query.
+My Views
+0
+Columns
+9/11
+Filters
+Name
+Dataset
+No options found
+Metadata
+Categorical Scores
+Numeric Scores
+Boolean Scores
+Cost ($)
+Line
+No experiments in view
+											
+
+	
+Name
+	
+Item Count
+	
+Error Count
+	
+Start Time
+sorted descending
+	
+Dataset
+	
+Referenced Prompts
+	
+Latency (s)
+	
+Total Cost ($)
+	
+Trace Scores
+	
+Observation Scores
+	
+Experiment Scores
+
+
+No results.
+
+Rows per page
+
+50
+Page
+of 0
+Go to first page
+Go to previous page
+Go to next page
+Go to last page

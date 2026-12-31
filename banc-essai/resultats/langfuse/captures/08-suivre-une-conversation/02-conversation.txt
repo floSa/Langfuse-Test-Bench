@@ -1,0 +1,106 @@
+assistant-atelier
+/
+Sessions
+conversation-0001
+Add to
+Annotate
+Comment
+3 traces
+4.23s
+3k tokens
+user:
+cliente-17
+Session
+Messages
+1
+agent-maison
+System message
+User message
+Tool: lire_commande
+Assistant message
+2
+agent-maison
+User message
+Assistant message
+3
+agent-maison
+User message
+Tool: calculer_livraison
+Assistant message
+1
+agent-maison
+Open trace
+System prompt
+Open observation
+19:57:35
+
+Bonjour, où en est ma commande C-101 ?
+
+19:57:35
+lire_commande
+Open observation
+0.00s
+19:57:36
+
+Votre commande C-101 pour un pneu 700x32 est expédiée. Le poids de l'article est de 0,9 kg.
+
+19:57:36
+2
+agent-maison
+Open trace
+
+Et combien pèse-t-elle ?
+
+19:57:37
+
+Votre commande C-101 pèse 0,9 kg.
+
+19:57:37
+3
+agent-maison
+Open trace
+
+Merci. La livraison à Nantes me coûterait combien ?
+
+19:57:37
+calculer_livraison
+Open observation
+0.62s
+19:57:39
+
+La livraison de votre commande à Nantes coûtera 8,60 euros.
+
+19:57:39
+Atelier Vélo
+Go to...
+Ctrl
+K
+Home
+Dashboards
+Observability
+Tracing
+Sessions
+Users
+Topics
+BETA
+Alerts
+Context management
+Skills
+Prompts
+Evaluation
+Playground
+Scores
+Evaluators
+Human annotation
+Datasets
+Experiments
+Infrastructure
+AI Gateway
+Settings
+Book a call
+Support
+CM
+Camille Martin
+v4.105.0 OSS
+
+Langfuse

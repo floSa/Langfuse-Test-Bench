@@ -1,0 +1,143 @@
+assistant-atelier
+/
+Traces
+Trace
+Session
+3a46f4228857fcb7e9bd6533749e3f34
+Add to
+Annotate
+Comment
+3.79s
+9k tokens
+Trace
+Messages
+Tree
+Timeline
+Graph
+agent-deepagents
+3.79s
+PatchToolCallsMiddleware.before_agent
+0.00s
+model
+0.94s
+ChatOpenAI
+0.92s
+3,026 tokens
+tools
+0.01s
+lire_commande
+0.00s
+model
+1.34s
+ChatOpenAI
+1.34s
+3,127 tokens
+tools
+0.00s
+calculer_livraison
+0.00s
+model
+1.49s
+ChatOpenAI
+1.48s
+3,196 tokens
+_ParentNotifierMiddleware.after_agent
+0.00s
+agent-deepagents
+Add to
+Annotate
+Comment
+2026-12-24 19:56:11.055
+3.79s
+9k tokens
+Preview
+Metadata
+Scores
+Log View
+Formatted
+Raw
+User
+Output
+Output
+1.lire_commande
+MDczTRnQ45XmkC5qpWKRkX7zUst6B3Uf
+Arguments
+Path	Value
+numero
+	
+C-102
+Response
+Path	Value
+article
+	
+roue avant
+
+
+prix
+	
+119
+
+
+poids_kg
+	
+2.4
+
+
+statut
+	
+en préparation
+Output
+2.calculer_livraison
+To81Xb6QZkhmYEDro5cdcZpYaAMq4gef
+Arguments
+Path	Value
+ville
+	
+Lyon
+
+
+poids_kg
+	
+2.4
+Response
+Path	Value
+root
+	
+12.2
+Output
+
+La commande C-102 pour une roue avant (119,00 €) est actuellement en préparation. La livraison à Lyon pour ce poids de 2,4 kg coûte 12,20 €.
+
+Atelier Vélo
+Go to...
+Ctrl
+K
+Home
+Dashboards
+Observability
+Tracing
+Sessions
+Users
+Topics
+BETA
+Alerts
+Context management
+Skills
+Prompts
+Evaluation
+Playground
+Scores
+Evaluators
+Human annotation
+Datasets
+Experiments
+Infrastructure
+AI Gateway
+Settings
+Book a call
+Support
+CM
+Camille Martin
+v4.105.0 OSS
+
+Langfuse

@@ -1,0 +1,78 @@
+assistant-atelier
+/
+Traces
+Trace
+Session
+bb15578333b5b3c453bbe2fe6fbbfda2
+Add to
+Annotate
+Comment
+0.00s
+Trace
+Messages
+Tree
+Timeline
+Graph
+devis-opentelemetry
+0.00s
+lire_commande
+devis-opentelemetry
+Add to
+Annotate
+Comment
+2026-12-24 19:57:24.476
+0.00s
+Preview
+Metadata
+Scores
+Log View
+Formatted
+Raw
+Input
+Path	Value
+numero
+	
+C-101
+
+
+ville
+	
+Nantes
+Output
+Path	Value
+livraison
+	
+8.6
+Atelier Vélo
+Go to...
+Ctrl
+K
+Home
+Dashboards
+Observability
+Tracing
+Sessions
+Users
+Topics
+BETA
+Alerts
+Context management
+Skills
+Prompts
+Evaluation
+Playground
+Scores
+Evaluators
+Human annotation
+Datasets
+Experiments
+Infrastructure
+AI Gateway
+Settings
+Book a call
+Support
+CM
+Camille Martin
+v4.105.0 OSS
+
+Langfuse

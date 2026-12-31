@@ -1,0 +1,23 @@
+ADRESSE http://127.0.0.1:3210/project/cmy1x4spq0009of0751qckl2v/prompts?pageIndex=0&pageSize=50
+BOUTONS ['Collapse sidebar', 'assistant-atelier', 'More information', 'Export', 'Import']
+ONGLETS []
+
+assistant-atelier
+Prompts 
+Automations
+0
+Export
+Import
+New prompt
+Get Started with Prompt Management
+Langfuse Prompt Management helps you centrally manage, version control, and collaboratively iterate on your prompts. Start using prompt management to improve your LLM application's performance and maintainability.
+Create Prompt
+Learn More
+Decoupled from code
+Deploy new prompts without application redeployment, making updates faster and easier
+Edit in UI or programmatically
+Non-technical users can easily edit prompts in the UI. Developers can optionally update prompts programmatically via the API and SDKs
+Performance optimized
+Client-side caching prevents latency or availability issues for your applications
+Compare metrics
+Track latency, cost, and evaluation metrics across different prompt versions

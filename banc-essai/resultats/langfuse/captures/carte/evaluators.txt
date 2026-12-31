@@ -1,0 +1,43 @@
+ADRESSE http://127.0.0.1:3210/project/cmy1x4spq0009of0751qckl2v/evals
+BOUTONS ['Collapse sidebar', 'assistant-atelier', 'More information', 'New evaluator', 'user_correct_agent : 0.81 +6 Detect Conversation S', 'user_disagreement : False Detect User Disagreement', 'quality_criterion : True Judge on One Quality Crit', 'Browse all templates or start from scratch']
+ONGLETS []
+
+assistant-atelier
+Evaluators 
+New evaluator
+Evaluators
+Rules
+Turn traces into quality signals
+
+Score live production traces and experiments with an LLM-as-a-judge, a decision model, or code. How evaluators work.
+
+Recommended starting points
+user_correct_agent
+:
+0.81
++6
+Detect Conversation Signals
+
+Flags seven user-side conversation signals—rephrases, corrections, human handoff, retries, quoted errors, frustration, and success—in one decision-model call.
+
+Decision model
+Observation
+user_disagreement
+:
+False
+Detect User Disagreement
+
+Detects whether the user perceives the assistant as making an error or heading in the wrong direction.
+
+LLM-as-a-judge
+Observation
+quality_criterion
+:
+True
+Judge on One Quality Criterion
+
+Checks whether output follows a defined quality criterion.
+
+LLM-as-a-judge
+Observation
+Browse all templates or start from scratch

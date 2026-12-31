@@ -1,0 +1,71 @@
+ADRESSE http://127.0.0.1:3210/project/cmy1x4spq0009of0751qckl2v/scores
+BOUTONS ['Collapse sidebar', 'assistant-atelier', '1d Past 1 day', 'More information', 'My Views 0', 'Columns 8/20', '', 'Export', 'Show filters', 'Chart mode: Count', 'Go to first page', 'Go to previous page', 'Go to next page', 'Go to last page']
+ONGLETS ['Table', 'Chart']
+
+assistant-atelier
+1d
+Past 1 day
+Scores 
+Scores
+Analytics
+Search — e.g. name:helpfulness, name:("Rouge Score" OR confidence), source:EVAL, value:<0.5
+Press Enter or Space to edit values. Use Left and Right Arrow to return to the query.
+My Views
+0
+Table
+Chart
+Columns
+8/20
+Count
+22:00
+01:00
+04:00
+07:00
+10:00
+13:00
+16:00
+19:00
+1
+1
+0
+							
+
+	
+Timestamp
+sorted descending
+	
+Name
+	
+Value
+	
+Comment
+	
+Trace
+	
+Observation
+	
+Session
+
+
+	
+2026-12-24 19:57:46
+	
+prix-juste
+	
+False
+	
+prix attendu : 12,20 €
+	
+894981dff496bdec8b0d2d4e68a1273a
+	
+	
+
+Rows per page
+
+50
+Page
+of 1
+Go to first page
+Go to previous page
+Go to next page
+Go to last page

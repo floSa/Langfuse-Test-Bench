@@ -1,0 +1,41 @@
+ADRESSE http://127.0.0.1:3210/project/cmy1x4spq0009of0751qckl2v/settings/exports
+BOUTONS ['Collapse sidebar', 'assistant-atelier', 'Resize Name column', 'Resize Status column', 'Resize Expires column', 'Resize Format column', 'Resize Created By column', 'Resize Action column', 'Go to first page', 'Go to previous page', 'Go to next page', 'Go to last page']
+ONGLETS []
+
+assistant-atelier
+Project Settings
+General
+API Keys
+MCP & CLI
+LLM Connections
+Model Definitions
+Scores Configs
+Members
+Groups
+Integrations
+Exports
+Batch Actions
+Audit Logs
+Notifications
+Organization Settings
+Exports
+
+Export large datasets in your preferred format via the export buttons across Langfuse. Exports are processed asynchronously and remain available for download until the expiry shown for each export below. You will receive an email notification once your export is ready.
+
+Name
+	
+Status
+	
+Expires
+	
+Format
+	
+Created By
+	
+Action
+
+No results
+Rows per page
+10
+Page
+of 1

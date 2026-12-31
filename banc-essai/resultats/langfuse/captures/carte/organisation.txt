@@ -1,0 +1,10 @@
+ADRESSE http://127.0.0.1:3210/organization/cmy1x4o470003of076zc9isqr
+BOUTONS ['Collapse sidebar', 'Sort']
+ONGLETS []
+
+Projects
+Sort
+Members
+New project
+assistant-atelier
+Go to project

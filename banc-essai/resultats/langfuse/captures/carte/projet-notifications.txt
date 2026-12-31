@@ -1,0 +1,53 @@
+ADRESSE http://127.0.0.1:3210/project/cmy1x4spq0009of0751qckl2v/settings/notifications
+BOUTONS ['Collapse sidebar', 'assistant-atelier', 'Add channel']
+ONGLETS []
+
+assistant-atelier
+Project Settings
+General
+API Keys
+MCP & CLI
+LLM Connections
+Model Definitions
+Scores Configs
+Members
+Groups
+Integrations
+Exports
+Batch Actions
+Audit Logs
+Notifications
+Organization Settings
+Personal Notifications
+Email Notifications
+
+Manage your personal email notification preferences for this project.
+
+Comment Mentions
+
+Receive an email when someone mentions you in a comment
+
+Project Notifications
+
+Manage project notifications. Channel notifications are sent in addition to the admin emails.
+
+Add channel
+Events
+
+Configure a channel above to enable project notifications.
+
+Blob storage export failed
+
+Sent when a scheduled blob storage export fails.
+
+PostHog export failed
+
+Sent when a PostHog export is disabled after a configuration error, such as an unreachable host.
+
+Mixpanel export failed
+
+Sent when a Mixpanel export is disabled after a configuration error, such as a wrong region or a rejected project token.
+
+Evaluator deactivated
+
+Sent when an evaluator is deactivated due to an unrecoverable error, such as a deleted model or LLM connection.

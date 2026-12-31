@@ -1,0 +1,26 @@
+ADRESSE http://127.0.0.1:3210/project/cmy1x4spq0009of0751qckl2v/settings/groups
+BOUTONS ['Collapse sidebar', 'assistant-atelier']
+ONGLETS []
+
+assistant-atelier
+Project Settings
+General
+API Keys
+MCP & CLI
+LLM Connections
+Model Definitions
+Scores Configs
+Members
+Groups
+Integrations
+Exports
+Batch Actions
+Audit Logs
+Notifications
+Organization Settings
+Project groups
+
+Give your organization's groups a role on this project. Members keep their own role and gain the group role's permissions on top. Groups and their members are managed in the organization settings.
+
+Not available
+Groups are not available on your plan. Please upgrade to access this feature.

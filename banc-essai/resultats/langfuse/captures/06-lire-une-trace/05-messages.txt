@@ -1,0 +1,65 @@
+assistant-atelier
+/
+Traces
+Trace
+Session
+4d346bf47bac565e88f9da39e24a0e31
+Add to
+Annotate
+Comment
+3.25s
+2k tokens
+Trace
+Messages
+System prompt
+Open observation
+19:55:49
+
+Où en est la commande C-102, et combien coûte sa livraison à Lyon ?
+
+19:55:49
+lire_commande
+Open observation
+0.00s
+19:55:50
+calculer_livraison
+Open observation
+0.00s
+19:55:52
+
+La commande C-102 pour une roue avant (119,00 €) est actuellement en préparation. La livraison de cet article à Lyon coûte 12,20 €.
+
+19:55:52
+Atelier Vélo
+Go to...
+Ctrl
+K
+Home
+Dashboards
+Observability
+Tracing
+Sessions
+Users
+Topics
+BETA
+Alerts
+Context management
+Skills
+Prompts
+Evaluation
+Playground
+Scores
+Evaluators
+Human annotation
+Datasets
+Experiments
+Infrastructure
+AI Gateway
+Settings
+Book a call
+Support
+CM
+Camille Martin
+v4.105.0 OSS
+
+Tracing | Langfuse

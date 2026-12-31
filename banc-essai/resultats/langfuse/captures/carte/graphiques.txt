@@ -1,0 +1,30 @@
+ADRESSE http://127.0.0.1:3210/project/cmy1x4spq0009of0751qckl2v/widgets
+BOUTONS ['Collapse sidebar', 'assistant-atelier', 'More information', 'Sort by Name', 'Resize Name column', 'Resize Description column', 'Sort by View Type', 'Resize View Type column', 'Sort by Chart Type', 'Resize Chart Type column', 'Sort by Display Mode', 'Resize Display Mode column', 'Sort by Created At', 'Resize Created At column', 'Sort by Updated At', 'Resize Updated At column', 'Go to first page', 'Go to previous page', 'Go to next page', 'Go to last page']
+ONGLETS []
+
+assistant-atelier
+Widgets 
+New text
+New chart
+Dashboards
+Widgets
+Name
+	
+Description
+	
+View Type
+	
+Chart Type
+	
+Display Mode
+	
+Created At
+	
+Updated At
+	
+
+No results
+Rows per page
+50
+Page
+of 1

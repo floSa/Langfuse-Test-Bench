@@ -1,0 +1,38 @@
+ADRESSE http://127.0.0.1:3210/project/cmy1x4spq0009of0751qckl2v/playground
+BOUTONS ['Collapse sidebar', 'assistant-atelier', 'More information', 'Find in messages', 'Run All Ctrl ↵', 'Reset playground', 'Add LLM Connection', 'Save as prompt', 'New split window', 'Tools', 'Schema', 'Variables', '', 'System', 'Delete message', '', 'User', 'Delete message', 'Message', 'Choose message role', 'Placeholder', 'Submit', 'Response settings']
+ONGLETS []
+
+assistant-atelier
+Playground 
+Find
+1 window
+Run All
+Ctrl
+↵
+Reset playground
+No LLM connection configured
+To use the playground, you need to configure a model first. Go to LLM Connection Settings to add an LLM API key and configure your models.
+LLM connection settings
+
+Model
+
+Add LLM Connection
+Save as prompt
+New split window
+Tools
+Schema
+Variables
+System
+Enter a system message here.
+
+User
+Enter a user message here.
+
+
+Message
+
+Placeholder
+
+Output
+
+Submit

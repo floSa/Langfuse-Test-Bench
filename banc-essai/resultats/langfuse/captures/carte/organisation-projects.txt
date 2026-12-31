@@ -1,0 +1,43 @@
+ADRESSE http://127.0.0.1:3210/organization/cmy1x4o470003of076zc9isqr/settings/projects
+BOUTONS ['Collapse sidebar', 'Save', '', '', 'Delete Organization']
+ONGLETS []
+
+Settings
+Account Settings
+General
+Org Settings
+General
+Feature Previews
+LLM Connections
+Models
+Topics
+BETA
+Members
+Groups
+Usage
+Projects
+Organization Name
+
+Your Organization is currently named "Atelier Vélo".
+
+Save
+Debug Information
+Metadata
+{3 Items
+name: "Atelier Vélo"
+id: "cmy1x4o470003of076zc9isqr"
+instanceId: "Telemetry is disabled"
+}
+AI Features
+Enable AI powered features for your organization
+
+This setting applies to all users and projects. When enabled, Halo can send relevant project data to the model provider configured by your instance administrator.
+
+Public sharing
+Members can share traces and sessions with anyone who has the link. Turning this off requires an Enterprise license.
+Danger Zone
+Delete this organization
+
+Once you delete an organization, there is no going back. Please be certain.
+
+Delete Organization

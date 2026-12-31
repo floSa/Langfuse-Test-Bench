@@ -1,0 +1,76 @@
+assistant-atelier
+Project Settings
+General
+API Keys
+MCP & CLI
+LLM Connections
+Model Definitions
+Scores Configs
+Members
+Groups
+Integrations
+Exports
+Batch Actions
+Audit Logs
+Notifications
+Organization Settings
+Organization connections
+Organization Connection
+
+No organization connections
+
+Organization connections are shared with every project in Atelier Vélo.
+
+Project connections
+Project Connection
+Provider
+	
+Adapter
+	
+Base URL
+	
+API Key
+	
+
+
+modele-local
+	
+OpenAI
+	
+http://banc-modele:8080/v1
+	
+...-cle
+	
+Atelier Vélo
+Go to...
+Ctrl
+K
+Home
+Dashboards
+Observability
+Tracing
+Sessions
+Users
+Topics
+BETA
+Alerts
+Context management
+Skills
+Prompts
+Evaluation
+Playground
+Scores
+Evaluators
+Human annotation
+Datasets
+Experiments
+Infrastructure
+AI Gateway
+Settings
+Book a call
+Support
+CM
+Camille Martin
+v4.105.0 OSS
+
+Langfuse

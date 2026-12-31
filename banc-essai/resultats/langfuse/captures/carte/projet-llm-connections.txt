@@ -1,0 +1,33 @@
+ADRESSE http://127.0.0.1:3210/project/cmy1x4spq0009of0751qckl2v/settings/llm-connections
+BOUTONS ['Collapse sidebar', 'assistant-atelier', 'Organization Connection', 'Project Connection']
+ONGLETS []
+
+assistant-atelier
+Project Settings
+General
+API Keys
+MCP & CLI
+LLM Connections
+Model Definitions
+Scores Configs
+Members
+Groups
+Integrations
+Exports
+Batch Actions
+Audit Logs
+Notifications
+Organization Settings
+Organization connections
+Organization Connection
+
+No organization connections
+
+Organization connections are shared with every project in Atelier Vélo.
+
+Project connections
+Project Connection
+
+No project connections
+
+Project connections are only available in assistant-atelier and take precedence over organization connections with the same provider.

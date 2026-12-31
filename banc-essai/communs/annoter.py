@@ -50,6 +50,9 @@ def _boite(page, loc, n=None, masque=False):
 
 def annoter(page, elements):
     """elements : liste de (locator, libellé). Renvoie les libellés numérotés."""
+    for loc, _ in elements:              # un premier passage : amener un élément à l'écran peut déplacer les précédents
+        _boite(page, loc)
+    page.wait_for_timeout(200)
     boites = [_boite(page, loc, n=i) for i, (loc, _) in enumerate(elements, 1)]
     page.evaluate(_JS, [boites, CLASSE])
     return [(i, lib) for i, (_, lib) in enumerate(elements, 1)]

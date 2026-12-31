@@ -1,0 +1,53 @@
+ADRESSE http://127.0.0.1:3210/project/cmy1x4spq0009of0751qckl2v/settings/mcp
+BOUTONS ['Collapse sidebar', 'assistant-atelier', 'Copy to clipboard', 'Save', '', '', 'Transfer Project', 'Delete Project']
+ONGLETS []
+
+assistant-atelier
+Project Settings
+General
+API Keys
+MCP & CLI
+LLM Connections
+Model Definitions
+Scores Configs
+Members
+Groups
+Integrations
+Exports
+Batch Actions
+Audit Logs
+Notifications
+Organization Settings
+Host Name
+When connecting to Langfuse, use this hostname / baseurl.
+http://127.0.0.1:3210
+Project Name
+
+Your Project is currently named "assistant-atelier".
+
+Project name
+Save
+
+Debug Information
+Metadata
+{2 Items
+project: {2 Items
+name: "assistant-atelier"
+id: "cmy1x4spq0009of0751qckl2v"
+}
+org: {2 Items
+name: "Atelier Vélo"
+id: "cmy1x4o470003of076zc9isqr"
+}
+}
+Danger Zone
+Transfer ownership
+
+Transfer this project to another organization where you have the ability to create projects.
+
+Transfer Project
+Delete this project
+
+Once you delete a project, there is no going back. Deletion time scales with project size and can take multiple days for very large projects.
+
+Delete Project

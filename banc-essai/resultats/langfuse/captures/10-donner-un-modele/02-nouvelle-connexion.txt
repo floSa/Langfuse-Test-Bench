@@ -1,0 +1,123 @@
+assistant-atelier
+Project Settings
+General
+API Keys
+MCP & CLI
+LLM Connections
+Model Definitions
+Scores Configs
+Members
+Groups
+Integrations
+Exports
+Batch Actions
+Audit Logs
+Notifications
+Organization Settings
+Organization connections
+Organization Connection
+
+No organization connections
+
+Organization connections are shared with every project in Atelier Vélo.
+
+Project connections
+Project Connection
+
+No project connections
+
+Project connections are only available in assistant-atelier and take precedence over organization connections with the same provider.
+
+Atelier Vélo
+Go to...
+Ctrl
+K
+Home
+Dashboards
+Observability
+Tracing
+Sessions
+Users
+Topics
+BETA
+Alerts
+Context management
+Skills
+Prompts
+Evaluation
+Playground
+Scores
+Evaluators
+Human annotation
+Datasets
+Experiments
+Infrastructure
+AI Gateway
+Settings
+Book a call
+Support
+CM
+Camille Martin
+v4.105.0 OSS
+New LLM connection
+Close
+LLM adapter
+
+Schema that is accepted at that provider endpoint.
+
+openai
+anthropic
+openai
+azure
+bedrock
+google-vertex-ai
+google-ai-studio
+TypeSafe (System One)
+other model
+Provider name
+
+Key to identify the connection within Langfuse. Cannot contain colons.
+
+API Key
+
+Your API keys are stored encrypted in your database.
+
+Hide advanced settings
+API Base URL
+
+Data residency endpoints need an API key from an OpenAI project with data residency enabled for that region.
+
+Default
+Default
+US data residency
+EU data residency
+Australia data residency
+Japan data residency
+India data residency
+UAE data residency
+Custom URL
+
+https://api.openai.com/v1
+
+Use Responses API
+
+Route OpenAI requests through the Responses API instead of Chat Completions.
+
+Extra Headers
+
+Optional additional HTTP headers to include with requests towards LLM provider. All header values stored encrypted in your database.
+
+Add Header
+Enable default models
+
+Default models for the selected adapter will be available in Langfuse features.
+
+Custom models
+
+Custom model names accepted by given endpoint.
+
+Add custom model name
+Cancel
+Create connection
+
+Langfuse

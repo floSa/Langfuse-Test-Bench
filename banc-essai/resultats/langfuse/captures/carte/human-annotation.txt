@@ -1,0 +1,19 @@
+ADRESSE http://127.0.0.1:3210/project/cmy1x4spq0009of0751qckl2v/annotation-queues
+BOUTONS ['Collapse sidebar', 'assistant-atelier', 'More information', 'New queue', 'New queue', 'Invite teammates']
+ONGLETS []
+
+assistant-atelier
+Annotation Queues 
+New queue
+Get Started with Annotation Queues
+Annotation queues help you manage manual annotation/labeling for your LLM projects. Create queues, define annotation metrics, and track progress.
+New queue
+Learn More
+Manage scoring workflows
+Create and manage annotation queues to streamline your scoring workflows
+Collaborate with annotators
+Invite team members to annotate and evaluate your LLM outputs. Invite teammates
+Track annotation metrics
+Monitor annotation progress and quality metrics across your team
+Baseline evaluation efforts
+Use annotation data as a baseline to evaluate your other evaluation metrics

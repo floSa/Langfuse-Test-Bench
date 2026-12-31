@@ -1,0 +1,59 @@
+ADRESSE http://127.0.0.1:3210/project/cmy1x4spq0009of0751qckl2v/settings/integrations
+BOUTONS ['Collapse sidebar', 'assistant-atelier', 'Configure']
+ONGLETS []
+
+assistant-atelier
+Project Settings
+General
+API Keys
+MCP & CLI
+LLM Connections
+Model Definitions
+Scores Configs
+Members
+Groups
+Integrations
+Exports
+Batch Actions
+Audit Logs
+Notifications
+Organization Settings
+Integrations
+Not configured
+
+We have teamed up with PostHog (OSS product analytics) to make Langfuse Events/Metrics available in your Posthog Dashboards.
+
+Configure
+Integration Docs ↗
+Not configured
+
+Integrate with Mixpanel to sync your Langfuse traces, generations, and scores for advanced product analytics and insights.
+
+Configure
+Integration Docs ↗
+Blob Storage
+Not configured
+
+Configure scheduled exports of your trace data to S3 compatible storages, Azure Blob Storage, or Google Cloud Storage. Set up a scheduled export to your own storage for data analysis or backup purposes.
+
+Configure
+Integration Docs ↗
+External Media Storage
+Not configured
+
+Resolve media referenced by s3:// URIs from your own Amazon S3 or S3-compatible bucket.
+
+Configure
+Integration Docs ↗
+Slack
+Not configured
+
+Connect a Slack workspace and create channel automations to receive Langfuse alerts natively in Slack.
+
+Configure
+Web Callouts
+Not configured
+
+Send backend callouts from trace, observation, and session detail views to your own application.
+
+Configure

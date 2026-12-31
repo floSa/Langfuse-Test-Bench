@@ -1,0 +1,502 @@
+assistant-atelier
+/
+Users
+cliente-17
+Dashboard
+Observations: 10
+Traces: 3
+Total Tokens: 2.74K
+Total Cost: $0.00
+Active: 24/12/2026 19:57:35 - 24/12/2026 19:57:39
+Traces
+Sessions
+Scores
+Search — e.g. level:ERROR, -env:dev, latency:>2, scores.accuracy:>0.8
+Press Enter or Space to edit values. Use Left and Right Arrow to return to the query.
+Quality
+Slow
+Cost
+My Views
+0
+1d
+Past 1 day
+Off
+Columns
+16/43
+Filters
+Is Root Observation
+True
+3
+False
+7
+Name
+Select
+Text
+OpenAI-generation
+5
+agent-maison
+3
+calculer_livraison
+1
+lire_commande
+1
+Type
+Select
+Text
+GENERATION
+5
+AGENT
+3
+TOOL
+2
+Environment
+Select
+Text
+default
+10
+Add environments
+Trace Name
+Metadata
+Trace Tags
+Session ID
+Trace ID
+Status
+Provided Model Name
+Prompt Name
+Latency (s)
+Numeric Scores
+Model ID
+Version
+Release
+Status Message
+API Key
+SDK Name
+SDK Version
+Ingestion Source
+Experiment Dataset ID
+Experiment ID
+Experiment Name
+Time To First Token (s)
+Input Tokens
+Cached Input Tokens
+Output Tokens
+Total Tokens
+Input Cost ($)
+Cached Input Cost ($)
+Output Cost ($)
+Cost ($)
+Tool Names (Available)
+Tool Names (Called)
+Skill Names (Available)
+Skill Names (Loaded)
+Available Tools
+Tool Calls
+Categorical Scores
+Boolean Scores
+Comment Count
+Comment Content
+Topics
+																
+
+	
+Start Time
+sorted descending
+	
+Type
+	
+Name
+	
+Trace Name
+	
+Input
+	
+Output
+	
+Metadata
+	
+Status
+	
+Latency (s)
+	
+Cost ($)
+	
+Time To First Token (s)
+	
+Provided Model Name
+	
+Prompt Name
+	
+Environment
+	
+Trace Tags
+	
+Topics
+
+
+	
+2026-12-24 19:57:39
+	
+	
+OpenAI-generation
+	
+	
+{"tools": [{"type": "function", "function": {"name": "lire_commande", "description": "Donne l'article, le prix, le poids en kilos et le statut d'une commande, par son numéro (exemple : C-101).",
+	
+{"role": "assistant", "content": "La livraison de votre commande à Nantes coûtera 8,60 euros."}
+	
+{"scope.attributes.public_key":"cmy1x4spq0009of0751qckl2v","scope.version":"5.3.0","scope.name":"langfuse-sdk","resourceAttributes.service.name":"unknown_service:python","resourceAttributes.service.instance.id":"bb8d7ade-34dc-46f9-860d-37225449a4ab","resourceAttributes.telemetry.sdk.version":"1.46.2","resourceAttributes.telemetry.sdk.name":"opentelemetry","resourceAttributes.telemetry.sdk.language":"python"}
+	
+default
+	
+0.62s
+	
+—
+	
+—
+No value
+	
+qwen3.5-4b
+	
+—
+No value
+	
+default
+	
+boutique
+	
+
+
+	
+2026-12-24 19:57:39
+	
+	
+calculer_livraison
+	
+	
+{"ville": "Nantes", "poids_kg": 0.9}
+	
+8.6
+	
+{"scope.attributes.public_key":"cmy1x4spq0009of0751qckl2v","scope.version":"5.3.0","scope.name":"langfuse-sdk","resourceAttributes.service.name":"unknown_service:python","resourceAttributes.service.instance.id":"bb8d7ade-34dc-46f9-860d-37225449a4ab","resourceAttributes.telemetry.sdk.version":"1.46.2","resourceAttributes.telemetry.sdk.name":"opentelemetry","resourceAttributes.telemetry.sdk.language":"python"}
+	
+default
+	
+0.00s
+	
+—
+	
+—
+No value
+	
+	
+—
+No value
+	
+default
+	
+boutique
+	
+
+
+	
+2026-12-24 19:57:37
+	
+	
+OpenAI-generation
+	
+	
+{"tools": [{"type": "function", "function": {"name": "lire_commande", "description": "Donne l'article, le prix, le poids en kilos et le statut d'une commande, par son numéro (exemple : C-101).",
+	
+{"role": "assistant", "tool_calls": [{"id": "NhUyMmEGzoQKK0hOH8Jf8VWrdvSUbHbs", "function": {"arguments": "{\"ville\":\"Nantes\",\"poids_kg\":0.9}", "name": "calculer_livraison"}, "type": "function"}]
+	
+{"scope.attributes.public_key":"cmy1x4spq0009of0751qckl2v","scope.version":"5.3.0","scope.name":"langfuse-sdk","resourceAttributes.service.name":"unknown_service:python","resourceAttributes.service.instance.id":"bb8d7ade-34dc-46f9-860d-37225449a4ab","resourceAttributes.telemetry.sdk.version":"1.46.2","resourceAttributes.telemetry.sdk.name":"opentelemetry","resourceAttributes.telemetry.sdk.language":"python"}
+	
+default
+	
+1.43s
+	
+—
+	
+—
+No value
+	
+qwen3.5-4b
+	
+—
+No value
+	
+default
+	
+boutique
+	
+
+
+	
+2026-12-24 19:57:37
+	
+	
+agent-maison
+	
+agent-maison
+	
+{"args": ["Merci. La livraison à Nantes me coûterait combien ?"], "kwargs": {"historique": [{"role": "user", "content": "Bonjour, où en est ma commande C-101 ?"}, {"role": "assistant",
+	
+La livraison de votre commande à Nantes coûtera 8,60 euros.
+	
+{"scope.attributes.public_key":"cmy1x4spq0009of0751qckl2v","scope.version":"5.3.0","scope.name":"langfuse-sdk","resourceAttributes.service.name":"unknown_service:python","resourceAttributes.service.instance.id":"bb8d7ade-34dc-46f9-860d-37225449a4ab","resourceAttributes.telemetry.sdk.version":"1.46.2","resourceAttributes.telemetry.sdk.name":"opentelemetry","resourceAttributes.telemetry.sdk.language":"python"}
+	
+default
+	
+2.05s
+	
+—
+	
+—
+No value
+	
+	
+—
+No value
+	
+default
+	
+boutique
+	
+
+
+	
+2026-12-24 19:57:37
+	
+	
+OpenAI-generation
+	
+	
+{"tools": [{"type": "function", "function": {"name": "lire_commande", "description": "Donne l'article, le prix, le poids en kilos et le statut d'une commande, par son numéro (exemple : C-101).",
+	
+{"role": "assistant", "content": "Votre commande C-101 pèse 0,9 kg."}
+	
+{"scope.attributes.public_key":"cmy1x4spq0009of0751qckl2v","scope.version":"5.3.0","scope.name":"langfuse-sdk","resourceAttributes.service.name":"unknown_service:python","resourceAttributes.service.instance.id":"bb8d7ade-34dc-46f9-860d-37225449a4ab","resourceAttributes.telemetry.sdk.version":"1.46.2","resourceAttributes.telemetry.sdk.name":"opentelemetry","resourceAttributes.telemetry.sdk.language":"python"}
+	
+default
+	
+0.62s
+	
+—
+	
+—
+No value
+	
+qwen3.5-4b
+	
+—
+No value
+	
+default
+	
+boutique
+	
+
+
+	
+2026-12-24 19:57:37
+	
+	
+agent-maison
+	
+agent-maison
+	
+{"args": ["Et combien pèse-t-elle ?"], "kwargs": {"historique": [{"role": "user", "content": "Bonjour, où en est ma commande C-101 ?"}, {"role": "assistant", "content": "Votre commande C-101
+	
+Votre commande C-101 pèse 0,9 kg.
+	
+{"scope.attributes.public_key":"cmy1x4spq0009of0751qckl2v","scope.version":"5.3.0","scope.name":"langfuse-sdk","resourceAttributes.service.name":"unknown_service:python","resourceAttributes.service.instance.id":"bb8d7ade-34dc-46f9-860d-37225449a4ab","resourceAttributes.telemetry.sdk.version":"1.46.2","resourceAttributes.telemetry.sdk.name":"opentelemetry","resourceAttributes.telemetry.sdk.language":"python"}
+	
+default
+	
+0.62s
+	
+—
+	
+—
+No value
+	
+	
+—
+No value
+	
+default
+	
+boutique
+	
+
+
+	
+2026-12-24 19:57:36
+	
+	
+lire_commande
+	
+	
+{"numero": "C-101"}
+	
+{"article": "pneu 700x32", "prix": 34.9, "poids_kg": 0.9, "statut": "expédiée"}
+	
+{"scope.attributes.public_key":"cmy1x4spq0009of0751qckl2v","scope.version":"5.3.0","scope.name":"langfuse-sdk","resourceAttributes.service.name":"unknown_service:python","resourceAttributes.service.instance.id":"bb8d7ade-34dc-46f9-860d-37225449a4ab","resourceAttributes.telemetry.sdk.version":"1.46.2","resourceAttributes.telemetry.sdk.name":"opentelemetry","resourceAttributes.telemetry.sdk.language":"python"}
+	
+default
+	
+	
+—
+	
+—
+No value
+	
+	
+—
+No value
+	
+default
+	
+boutique
+	
+
+
+	
+2026-12-24 19:57:36
+	
+	
+OpenAI-generation
+	
+	
+{"tools": [{"type": "function", "function": {"name": "lire_commande", "description": "Donne l'article, le prix, le poids en kilos et le statut d'une commande, par son numéro (exemple : C-101).",
+	
+{"role": "assistant", "content": "Votre commande C-101 pour un pneu 700x32 est expédiée. Le poids de l'article est de 0,9 kg."}
+	
+{"scope.attributes.public_key":"cmy1x4spq0009of0751qckl2v","scope.version":"5.3.0","scope.name":"langfuse-sdk","resourceAttributes.service.name":"unknown_service:python","resourceAttributes.service.instance.id":"bb8d7ade-34dc-46f9-860d-37225449a4ab","resourceAttributes.telemetry.sdk.version":"1.46.2","resourceAttributes.telemetry.sdk.name":"opentelemetry","resourceAttributes.telemetry.sdk.language":"python"}
+	
+default
+	
+1.09s
+	
+—
+	
+—
+No value
+	
+qwen3.5-4b
+	
+—
+No value
+	
+default
+	
+boutique
+	
+
+
+	
+2026-12-24 19:57:35
+	
+	
+OpenAI-generation
+	
+	
+{"tools": [{"type": "function", "function": {"name": "lire_commande", "description": "Donne l'article, le prix, le poids en kilos et le statut d'une commande, par son numéro (exemple : C-101).",
+	
+{"role": "assistant", "tool_calls": [{"id": "4lKmV3U7WNNqIqaqMNs6nU2F1YQI54Gv", "function": {"arguments": "{\"numero\":\"C-101\"}", "name": "lire_commande"}, "type": "function"}], "content": ""}
+	
+{"scope.attributes.public_key":"cmy1x4spq0009of0751qckl2v","scope.version":"5.3.0","scope.name":"langfuse-sdk","resourceAttributes.service.name":"unknown_service:python","resourceAttributes.service.instance.id":"bb8d7ade-34dc-46f9-860d-37225449a4ab","resourceAttributes.telemetry.sdk.version":"1.46.2","resourceAttributes.telemetry.sdk.name":"opentelemetry","resourceAttributes.telemetry.sdk.language":"python"}
+	
+default
+	
+1.09s
+	
+—
+	
+—
+No value
+	
+qwen3.5-4b
+	
+—
+No value
+	
+default
+	
+boutique
+	
+
+
+	
+2026-12-24 19:57:35
+	
+	
+agent-maison
+	
+agent-maison
+	
+{"args": ["Bonjour, où en est ma commande C-101 ?"], "kwargs": {"historique": []}}
+	
+Votre commande C-101 pour un pneu 700x32 est expédiée. Le poids de l'article est de 0,9 kg.
+	
+{"scope.attributes.public_key":"cmy1x4spq0009of0751qckl2v","scope.version":"5.3.0","scope.name":"langfuse-sdk","resourceAttributes.service.name":"unknown_service:python","resourceAttributes.service.instance.id":"bb8d7ade-34dc-46f9-860d-37225449a4ab","resourceAttributes.telemetry.sdk.version":"1.46.2","resourceAttributes.telemetry.sdk.name":"opentelemetry","resourceAttributes.telemetry.sdk.language":"python"}
+	
+default
+	
+2.18s
+	
+—
+	
+—
+No value
+	
+	
+—
+No value
+	
+default
+	
+boutique
+	
+Total 10
+
+Rows per page
+
+50
+Page
+1
+Go to previous page
+Go to next page
+Atelier Vélo
+Go to...
+Ctrl
+K
+Home
+Dashboards
+Observability
+Tracing
+Sessions
+Users
+Topics
+BETA
+Alerts
+Context management
+Skills
+Prompts
+Evaluation
+Playground
+Scores
+Evaluators
+Human annotation
+Datasets
+Experiments
+Infrastructure
+AI Gateway
+Settings
+Book a call
+Support
+CM
+Camille Martin
+v4.105.0 OSS
+
+Users | Langfuse

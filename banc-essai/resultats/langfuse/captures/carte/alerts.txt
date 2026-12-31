@@ -1,0 +1,23 @@
+ADRESSE http://127.0.0.1:3210/project/cmy1x4spq0009of0751qckl2v/alerts
+BOUTONS ['Collapse sidebar', 'assistant-atelier', 'More information', 'Connect Slack', 'Connect Webhooks', 'Connect Github Actions', 'Connect PagerDuty']
+ONGLETS []
+
+assistant-atelier
+Alerts 
+Catch issues before they impact your users
+Get notified when cost, quality, latency, or other key metrics move outside of expected ranges.
+1
+Choose where alerts should go
+
+Send alerts to Slack, Webhooks, GitHub Actions, or PagerDuty so your team and your workflows can respond automatically.
+
+Connect Slack
+Connect Webhooks
+Connect Github Actions
+Connect PagerDuty
+2
+Decide what to monitor
+
+Create alerts for sudden cost spikes, quality drops, latency changes, or other important changes.
+
+Create Alert

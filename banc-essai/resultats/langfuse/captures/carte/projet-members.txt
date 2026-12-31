@@ -1,0 +1,53 @@
+ADRESSE http://127.0.0.1:3210/project/cmy1x4spq0009of0751qckl2v/settings/members
+BOUTONS ['Collapse sidebar', 'assistant-atelier', 'Search', 'Columns 5/6', 'Add new member', 'Resize Name column', 'Resize Email column', 'Resize SSO Provider column', 'More information', 'Resize Organization Role column', 'More information', 'Resize Project Role column', 'Open actions menu', 'Go to first page', 'Go to previous page', 'Go to next page', 'Go to last page']
+ONGLETS []
+
+assistant-atelier
+Project Settings
+General
+API Keys
+MCP & CLI
+LLM Connections
+Model Definitions
+Scores Configs
+Members
+Groups
+Integrations
+Exports
+Batch Actions
+Audit Logs
+Notifications
+Organization Settings
+Project Members
+All roles
+Columns
+5/6
+Add new member
+Name
+	
+Email
+	
+SSO Provider
+	
+Organization Role
+	
+Project Role
+	
+
+
+CM
+Camille Martin
+	
+camille@atelier-velo.example
+	
+—
+No value
+	
+Owner
+	
+N/A on plan
+	
+Rows per page
+10
+Page
+of 1

@@ -1,0 +1,212 @@
+assistant-atelier
+1d
+Past 1 day
+Off
+Tracing 
+isRootObservation:true⁠  level:ERROR⁠ 
+Ask AI
+Press Enter or Space to edit values. Use Left and Right Arrow to return to the query.
+Quality
+Slow
+Cost
+My Views
+0
+Table
+Chart
+Columns
+16/46
+Filters
+2
+Is Root Observation
+Clear
+True
+1
+False
+2
+Status
+Clear
+Select
+Text
+DEFAULT
+9
+ERROR
+1
+Name
+Select
+Text
+agent-langgraph
+1
+Type
+Select
+Text
+AGENT
+1
+Environment
+Select
+Text
+default
+1
+Add environments
+Trace Name
+Metadata
+Trace Tags
+Session ID
+User ID
+Trace ID
+Provided Model Name
+Prompt Name
+Latency (s)
+Numeric Scores
+Model ID
+Version
+Release
+Status Message
+API Key
+SDK Name
+SDK Version
+Ingestion Source
+Experiment Dataset ID
+Experiment ID
+Experiment Name
+Time To First Token (s)
+Input Tokens
+Cached Input Tokens
+Output Tokens
+Total Tokens
+Input Cost ($)
+Cached Input Cost ($)
+Output Cost ($)
+Cost ($)
+Tool Names (Available)
+Tool Names (Called)
+Skill Names (Available)
+Skill Names (Loaded)
+Available Tools
+Tool Calls
+Categorical Scores
+Boolean Scores
+Comment Count
+Comment Content
+Topics
+Count
+22:00
+01:00
+04:00
+07:00
+10:00
+13:00
+16:00
+19:00
+1
+0.5
+0.1
+																
+
+	
+Start Time
+sorted descending
+	
+Type
+	
+Name
+	
+Trace Name
+	
+Input
+	
+Output
+	
+Metadata
+	
+Status
+	
+Latency (s)
+	
+Cost ($)
+	
+Time To First Token (s)
+	
+Provided Model Name
+	
+Prompt Name
+	
+Environment
+	
+Trace Tags
+	
+Topics
+
+
+	
+2026-12-24 19:57:29
+	
+	
+agent-langgraph
+	
+agent-langgraph
+	
+{"messages": [{"role": "user", "content": "Où en est la commande C-404 ?"}]}
+	
+—
+No value
+	
+{"is_langchain_root":true,"ls_integration":"langchain_create_agent","scope.attributes.public_key":"cmy1x4spq0009of0751qckl2v","scope.version":"5.3.0","scope.name":"langfuse-sdk","resourceAttributes.service.name":"unknown_service:python","resourceAttributes.service.instance.id":"8e6271d1-4007-4757-8c7c-ab142b69359d","resourceAttributes.telemetry.sdk.version":"1.46.2","resourceAttributes.telemetry.sdk.name":"opentelemetry","resourceAttributes.telemetry.sdk.language":"python"}
+	
+error
+	
+1.10s
+	
+—
+	
+—
+No value
+	
+	
+—
+No value
+	
+default
+	
+	
+Total 1
+
+Rows per page
+
+50
+Page
+1
+Go to previous page
+Go to next page
+Atelier Vélo
+Go to...
+Ctrl
+K
+Home
+Dashboards
+Observability
+Tracing
+Sessions
+Users
+Topics
+BETA
+Alerts
+Context management
+Skills
+Prompts
+Evaluation
+Playground
+Scores
+Evaluators
+Human annotation
+Datasets
+Experiments
+Infrastructure
+AI Gateway
+Settings
+Book a call
+Support
+CM
+Camille Martin
+v4.105.0 OSS
+
+Tracing | Langfuse

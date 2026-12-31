@@ -1,0 +1,85 @@
+assistant-atelier
+/
+Traces
+Trace
+Session
+593255128bb5a54db30111a49576db86
+Add to
+Annotate
+Comment
+1.10s
+470 tokens
+Trace
+Messages
+Tree
+Timeline
+Graph
+agent-langgraph
+Error
+1.10s
+model
+1.10s
+ChatOpenAI
+1.09s
+470 tokens
+tools
+Error
+0.00s
+lire_commande
+Error
+0.00s
+lire_commande
+Error
+Add to
+Annotate
+Comment
+2026-12-24 19:57:30.925
+0.00s
+Preview
+Metadata
+Scores
+Log View
+Formatted
+Raw
+Error
+commande inconnue : C-404
+Input
+Path	Value
+numero
+	
+C-404
+Output
+undefined
+Atelier Vélo
+Go to...
+Ctrl
+K
+Home
+Dashboards
+Observability
+Tracing
+Sessions
+Users
+Topics
+BETA
+Alerts
+Context management
+Skills
+Prompts
+Evaluation
+Playground
+Scores
+Evaluators
+Human annotation
+Datasets
+Experiments
+Infrastructure
+AI Gateway
+Settings
+Book a call
+Support
+CM
+Camille Martin
+v4.105.0 OSS
+
+Tracing | Langfuse
