@@ -133,7 +133,7 @@ uv run --env-file banc-essai/exemples/.env python banc-essai/modeles/01_importer
 Pour finir le tri, une fois le quota revenu (commande **à faire**, non exécutée ce jour) :
 
 ```bash
-bash ../Socle-Bancs-Modeles/application/trier-gratuits.sh recursive/flint-v1.1:free
+REFLEXION=basse bash ../Socle-Bancs-Modeles/application/trier-gratuits.sh recursive/flint-v1.1:free
 cp ../Socle-Bancs-Modeles/reponses/gratuits/flint-v1.1.jsonl banc-essai/modeles/socle/reponses/gratuits/
 uv run --env-file banc-essai/exemples/.env python banc-essai/modeles/01_importer_cas_commun.py gratuits
 ```
