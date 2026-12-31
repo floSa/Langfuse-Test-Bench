@@ -51,8 +51,10 @@ La première commande crée le juge « juge-chiffres » en version 1, la deuxiè
 
 | N° | Élément | Rôle |
 |---|---|---|
-| 1 | « juge-chiffres » | le juge |
-| 2 | version | la dernière est toujours celle qu'une règle utilise |
+| 1 | modèle | la connexion et le modèle qui juge |
+| 2 | « Prompt » | la consigne du juge, dernière version |
+| 3 | « maps to » | d'où vient chaque morceau : question, réponse attendue, réponse |
+| 4 | « Version history » | les versions précédentes ; une règle utilise toujours la dernière |
 
 ## Lire le résultat
 

@@ -84,7 +84,7 @@ Les 240 verdicts connus sont retrouvés un par un. Fiche complète, avec les lig
 | 9 | une trace supprimée reste comptée quelques minutes | suppression différée, « up to 24 hours » selon l'écran | attendre avant de compter |
 | 10 | `output` vaut 0 alors que le modèle a écrit 200 jetons | les jetons de réflexion sont rangés à part, dans `output_reasoning_tokens` | lire « total » |
 | 11 | créer un juge par programme échoue avec `ReadTimeout`, mais le juge existe | Langfuse interroge le modèle à la création ; il n'était pas encore chargé | charger le modèle avant, `LANGFUSE_TIMEOUT=90` |
-| 12 | un juge en service accepté, mais aucune note sur 20 réponses | la connexion au modèle n'existait pas encore ; rien ne le signale | créer la connexion d'abord, puis vérifier qu'une note arrive |
+| 12 | un juge en service accepté, mais aucune note sur 20 réponses | la connexion au modèle n'existait pas encore ; l'API ne dit rien, l'écran « Evaluators » affiche « BLOCKED » | créer la connexion d'abord, supprimer le juge bloqué, le recréer |
 
 [Vérifié] pour les douze, pendant les essais ; les pièges 1, 7 et 9 se voient à l'écran, les autres dans les réponses de l'API.
 

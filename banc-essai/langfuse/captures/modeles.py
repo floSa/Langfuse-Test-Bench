@@ -49,11 +49,26 @@ def couts(s):
     s.ecran("01-trois-couts", [(champ, "recherche"), (cout, "Cost ($)")])
 
 
+def juge(s):
+    s.page("/evals", s.vu("juge-chiffres").first)
+    s.vu(motif("^juge-chiffres$")).first.click()
+    s.pg.wait_for_timeout(4000)
+    s.ecran("01-juge", [(s.pg.get_by_text("llm-service / gemma-4-26b-lite").first, "Model"), (s.vu("Prompt").first, "Prompt"),
+                        (s.vu(motif("maps to")).first, "Map variables"), (s.bouton("Version history", False), "Version history")])
+
+
 def en_service(s):
+    s.page("/sessions", s.vu("conversation-02").first)
+    s.vu("conversation-02").first.click()
+    s.pg.wait_for_timeout(2500)
+    s.pg.get_by_role("tab", name="Session").first.click()
+    s.pg.wait_for_timeout(3000)
+    s.ecran("01-conversation", [(s.vu("Messages").last, "Messages"), (s.vu("Session").last, "Session"),
+                                (s.vu(motif("^avec-avertisseme")).first, "note"), (s.vu(motif("user:")).first, "user")])
     s.page("/dashboards", s.vu("Application en service").first)
     s.vu("Application en service").first.click()
     s.pg.wait_for_timeout(7000)
-    s.ecran("03-tableau", [(s.vu("Réponses").first, ""), (s.vu("Durée, 95 % des réponses").first, ""), (s.vu("Coût d'électricité").first, ""),
+    s.ecran("02-tableau", [(s.vu("Réponses").first, ""), (s.vu("Durée, 95 % des réponses").first, ""), (s.vu("Coût d'électricité").first, ""),
                            (s.vu("Notes vraies, par type").first, ""), (s.vu("Jetons lus, par modèle").first, "")])
 
 
@@ -63,7 +78,8 @@ def importes(s):
                             (s.pg.get_by_role("columnheader", name="Dataset"), "Dataset")])
 
 
-SCENARIOS = {"20-comparer-des-modeles": comparer, "22-cout-d-un-modele-local": couts, "23-suivre-en-service": en_service,
+SCENARIOS = {"20-comparer-des-modeles": comparer, "21-juge-et-relecture": juge, "22-cout-d-un-modele-local": couts,
+              "23-suivre-en-service": en_service,
              "24-recevoir-d-autres-resultats": importes}
 
 if __name__ == "__main__":

@@ -70,7 +70,7 @@ uv run --env-file banc-essai/exemples/.env python banc-essai/modeles/prix.py
 |---|---|
 | sans prix | aucun |
 | prix par jeton | 0,003226 $ |
-| coût d'électricité envoyé | 0,000084 $, soit environ un demi-centime pour 60 questions |
+| coût d'électricité envoyé | 0,000084 $, et 0,006 $ pour les 60 réponses du chapitre 23 |
 
 Les deux coûts sont égaux au calcul fait à la main. Le prix par jeton est inventé pour l'exemple.
 

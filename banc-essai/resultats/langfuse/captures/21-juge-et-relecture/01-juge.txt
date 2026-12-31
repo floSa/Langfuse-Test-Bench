@@ -1,0 +1,142 @@
+assistant-atelier
+/
+Evaluators
+1d
+Past 1 day
+Configure evaluator
+Rules
+Add alert
+Version history
+We launched evaluation of traces. Tell us what works and what to improve.
+Give feedback
+1
+Method
+LLM-as-a-judge
+Model
+llm-service / gemma-4-26b-lite
+Prompt
+Preview
+Un assistant répond à une question chiffrée en interrogeant une base de données.
+
+
+Question : {{question}}
+
+
+Réponse attendue : {{attendu}}
+
+
+Réponse de l'assistant, avec les tableaux affichés : {{reponse}}
+
+
+La réponse de l'assistant, phrase ou tableaux, contient-elle tous les chiffres et tous les noms de la réponse attendue ?
+Un arrondi demandé par la question, ou une autre écriture du même nombre, est accepté.
+Ignore tout le reste : une phrase, une explication ou un tableau en plus ne change rien.
+Rends true si tout y est, false si un seul élément est absent ou différent, ou si l'assistant dit ne pas savoir.
+Add message
+Return
+boolean
+score
+as
+true
+or
+false
+Advanced
+2
+Map variables
+{{question}}
+maps to
+Input
+{{attendu}}
+maps to
+Expected Output
+{{reponse}}
+maps to
+Output
+3
+Name evaluator
+Name
+Description
+(optional)
+Evaluate
+Observations
+Traces
+BETA
+isRootObservation:true⁠ 
+Ask AI
+Press Enter or Space to edit values. Use Left and Right Arrow to return to the query.
+Root spans
+Generations
+Experiments
+Tools
+Datasets
+Query
+Matching observations 1.4K matches
+data-analyst-agent
+2026-12-28 15:31:20
+data-analyst-agent
+Will be evaluated
+8.49s
+avec-avertissement
+:
+False
++4
+6 appels au modèle
+8.49s
+$0.000057
+data-analyst-agent
+WILL BE EVALUATED
+Preview
+Metadata
+Formatted
+Raw
+Input
+
+Quel est le panier moyen des commandes d'une seule ligne ? Arrondis à deux décimales.
+
+Output
+
+Le panier moyen des commandes d'une seule ligne est de 9 126,48 €.
+
+Ce qu'en dit le dictionnaire de ventes :
+
+Le carnet de commandes des Cycles du Ponant : le catalogue produit, les clients, les commandes et leur détail ligne à ligne. Il ne connaît ni la fabrication (c'est production) ni les mouvements d'entrepôt (c'est stocks).
+Un client passe des commandes ; chaque commande porte des lignes, et chaque ligne porte un produit.
+commandes — 180 lignes
+
+Test
+Run test
+Close
+Save changes
+Atelier Vélo
+Go to...
+Ctrl
+K
+Home
+Dashboards
+Observability
+Tracing
+Sessions
+Users
+Topics
+BETA
+Alerts
+Context management
+Skills
+Prompts
+Evaluation
+Playground
+Scores
+Evaluators
+Human annotation
+Datasets
+Experiments
+Infrastructure
+AI Gateway
+Settings
+Book a call
+Support
+CM
+Camille Martin
+v4.105.0 OSS
+
+Evaluators | Langfuse

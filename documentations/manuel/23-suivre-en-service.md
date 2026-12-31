@@ -60,15 +60,17 @@ uv run --env-file banc-essai/exemples/.env python banc-essai/modeles/04_applicat
 
 **Étape 4. Lire une conversation**
 *Où* : menu de gauche › « Sessions » › « conversation-02 ».
-Lire les réponses et leurs notes à la suite.
+Cliquer sur « Session » (pastille 2) pour voir les notes ; « Messages » (pastille 1) montre la conversation en clair.
 
 ![Sessions, une conversation notée](../img/23-suivre-en-service/01-conversation.png)
 *Écran : Sessions, une conversation notée.*
 
 | N° | Élément | Rôle |
 |---|---|---|
-| 1 | « conversation-02 » | cinq questions de la même personne |
-| 2 | notes | posées par la règle, par l'application et par le programme de la partie suivante |
+| 1 | « Messages » | questions et réponses, à lire comme une discussion |
+| 2 | « Session » | les cinq réponses, avec durée et coût |
+| 3 | « avec-avertissement » | la note posée par la règle ; « +3 » ou « +4 » cache les autres |
+| 4 | « user » | la personne, ici inventée |
 
 ## Noter après coup, par un programme à soi
 
