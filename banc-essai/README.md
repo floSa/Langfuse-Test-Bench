@@ -1,0 +1,14 @@
+# Banc d'essai
+
+| Dossier | Contenu |
+|---|---|
+| `exemples/` | programmes du manuel ; `lancer_tous.sh` les relance et écrit `sorties_verifiees.txt` |
+| `langfuse/banc.py` | mesures, sans modèle de langage |
+| `langfuse/essai_sauvegarde.sh` | sauvegarde, puis restauration contrôlée |
+| `langfuse/captures/` | `carte.py` (inventaire des écrans), `manuel.py` (étapes du manuel) |
+| `communs/verifier_docs.py` | contrôle de la documentation |
+| `resultats/` | résultats bruts |
+
+Les scripts refusent de travailler sur une autre adresse que `http://127.0.0.1:3210`. Les scénarios de `manuel.py` créent des objets : la plupart ne se rejouent que sur une installation neuve.
+
+Résultats commentés : [annexe A1](../documentations/annexes/A1-evaluation.md).

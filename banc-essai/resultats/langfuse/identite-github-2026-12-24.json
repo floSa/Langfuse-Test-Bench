@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-24T20:51:48",
+  "depot": "https://github.com/langfuse/langfuse",
+  "description": "🪢 Open source AI engineering platform: AI Gateway, agent observability, evals, and prompt/skill management, built on OpenTelemetry. One open platform for every AI call and every agent. Self-host or use Langfuse Cloud.",
+  "site": "https://langfuse.com",
+  "etoiles": 39021,
+  "forks": 4526,
+  "licence": "NOASSERTION",
+  "langage": "TypeScript",
+  "cree_le": "2023-05-18T17:47:09Z",
+  "dernier_push": "2026-12-24T19:10:50Z",
+  "archive": false,
+  "issues_et_pr_ouvertes": 1475,
+  "commits_total_branche_defaut": 12855,
+  "commits_90_derniers_jours": 3247,
+  "contributeurs": 256,
+  "versions_recentes": [
+    {
+      "tag": "v4.105.0",
+      "date": "2026-12-24",
+      "prerelease": false
+    },
+    {
+      "tag": "v4.104.0",
+      "date": "2026-12-23",
+      "prerelease": false
+    },
+    {
+      "tag": "v4.103.0",
+      "date": "2026-12-22",
+      "prerelease": false
+    },
+    {
+      "tag": "v4.102.0",
+      "date": "2026-12-22",
+      "prerelease": false
+    },
+    {
+      "tag": "v4.101.0",
+      "date": "2026-12-17",
+      "prerelease": false
+    },
+    {
+      "tag": "v4.100.0",
+      "date": "2026-12-17",
+      "prerelease": false
+    },
+    {
+      "tag": "v4.99.0",
+      "date": "2026-12-15",
+      "prerelease": false
+    },
+    {
+      "tag": "v4.98.0",
+      "date": "2026-12-11",
+      "prerelease": false
+    },
+    {
+      "tag": "v4.97.0",
+      "date": "2026-12-10",
+      "prerelease": false
+    },
+    {
+      "tag": "v4.96.0",
+      "date": "2026-12-10",
+      "prerelease": false
+    }
+  ]
+}
